@@ -31,6 +31,25 @@ function load() {
 }
 
 // Bir dersi etkin yap. Sınav tarihi derse özeldir, ayarlar ekranında state.settings.examDate olarak görünür.
+// Soru kimliği, sıra numarasından değil ünite + soru metninden üretilir.
+// Böylece araya yeni soru eklemek öğrencinin kayıtlı cevaplarını kaydırmaz.
+function qId(r) {
+  let h = 2166136261;
+  for (const ch of `${r[0]}|${r[3]}`) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); }
+  return `q${r[0]}-${(h >>> 0).toString(36)}`;
+}
+// Eski sürüm soruları "d0, d1…" diye sıra ile saklıyordu. O sırada liste ünite 1-7 ile başlıyordu
+// ve yeni sorular hep sona eklendi; bu yüzden eski sıra numarası bugün de aynı soruyu gösterir.
+function migrateIndexIds(rows) {
+  for (const k of Object.keys(state.qs)) {
+    const m = /^d(\d+)$/.exec(k);
+    if (!m) continue;
+    const r = rows[Number(m[1])];
+    if (r && !state.qs[qId(r)]) state.qs[qId(r)] = state.qs[k];
+    delete state.qs[k];
+  }
+}
+
 export function useCourse(id) {
   const c = D.setCourse(id || state.course);
   ({ units, allCards, cardById, course } = D);
@@ -38,10 +57,11 @@ export function useCourse(id) {
   const d = (state.data[c.id] ||= emptyCourse());
   for (const k of ['cards', 'qs', 'days', 'finals']) state[k] = d[k];
   state.settings.examDate = d.examDate || c.exam || '';
-  questions = c.rows.map((r, i) => ({
-    id: `d${i}`, unit: Number(r[0]), page: Number(r[1]), topic: r[2],
+  questions = c.rows.map(r => ({
+    id: qId(r), unit: Number(r[0]), page: Number(r[1]), topic: r[2],
     q: r[3], correct: r[4], wrong: [r[5], r[6], r[7]], expl: r[8],
   }));
+  migrateIndexIds(c.rows);
   save();
   return c;
 }

@@ -1,13 +1,25 @@
-// Medya Tarihi (MI107) dersi: üniteler, ek ayrıntı kartları ve soru bankası bir araya gelir.
+// Medya Tarihi (MI107) dersi, 14 ünite: üniteler, ek ayrıntı kartları ve soru bankası bir araya gelir.
 import { units } from './units.js';
 import { extraCards, extraRows } from './extra.js';
 import { detailRows } from './details.js';
+import * as u08 from './u08.js';
+import * as u09 from './u09.js';
+import * as u10 from './u10.js';
+import * as u11 from './u11.js';
+import * as u12 from './u12.js';
+import * as u13 from './u13.js';
+import * as u14 from './u14.js';
+
+// Ünite 8-14 kendi dosyalarında (kartlar + sorular birlikte).
+const later = [u08, u09, u10, u11, u12, u13, u14];
 
 // Ayrıntı kartları, ünitenin kendi kartları arasına sayfa sırasına göre yerleşir.
 for (const u of units) {
   const more = extraCards[u.n] || [];
   u.cards = [...u.cards, ...more].sort((a, b) => a.p - b.p);
 }
+for (const m of later) units.push(m.unit);
+const laterRows = later.flatMap(m => m.rows.trim().split('\n').map(r => r.split('|')));
 
 export default {
   id: 'medya-tarihi',
@@ -20,5 +32,5 @@ export default {
   // PDF'ler bu klasörde durur ama herkese açık GitHub'a yüklenmez (.gitignore).
   pdf: (unit, page) => `./courses/medya-tarihi/pdf/MI107_unite${unit}.pdf#page=${page}`,
   units,
-  rows: [...detailRows, ...extraRows],
+  rows: [...detailRows, ...extraRows, ...laterRows], // yeni soruları hep SONA ekle
 };

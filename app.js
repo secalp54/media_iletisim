@@ -354,14 +354,16 @@ const breath = () => ({
 // ======================================================================
 function page(...kids) { $main.replaceChildren(h('div', { class: 'page' }, ...kids)); window.scrollTo({ top: 0 }); }
 
-// Günlük yeni kart sayısı: bütün kartlar sınavdan 5 gün önce görülmüş olsun.
-// Kalan 5 gün yalnız tekrar ve prova içindir. Sınır 4-12 kart; 5'erli gruplar arasında mola verilir.
-const FINISH_BEFORE = 5;
+// Günlük yeni kart sayısı: bütün kartlar sınavdan 3 gün önce görülmüş olsun.
+// Kalan 3 gün yalnız tekrar ve prova içindir. Sınır 4-18 kart; 5'erli gruplar arasında mola verilir.
+const FINISH_BEFORE = 3; // son 3 gün yalnız tekrar ve deneme sınavı
+const MAX_NEW = 18;
 function newPerDay() {
   const left = S.daysUntilExam();
   const unseen = allCards.filter(c => !S.state.cards[c.id]).length;
   if (left == null || left <= 0) return 4;
-  return Math.max(4, Math.min(12, Math.ceil(unseen / Math.max(1, left - FINISH_BEFORE))));
+  // 18 üst sınır: 14 ünitelik ders (285 kart) 21 günde bitsin diye. Kartlar 5'li gruplar ve nefes molalarıyla gelir.
+  return Math.max(4, Math.min(MAX_NEW, Math.ceil(unseen / Math.max(1, left - FINISH_BEFORE))));
 }
 const unseenInOrder = () => allCards.filter(c => !S.state.cards[c.id]);
 
