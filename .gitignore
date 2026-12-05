@@ -1,0 +1,3 @@
+# Ders PDF'leri hocaya aittir; herkese açık depoya yüklenmez. Yerelde kullanılır.
+courses/*/pdf/
+.DS_Store
