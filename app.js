@@ -187,6 +187,19 @@ function glossBox(...texts) {
     h('dl', {}, hits.flatMap(k => [h('dt', {}, k), h('dd', {}, g[k])])));
 }
 
+// Kartın örnekleri: kuralı somut bir cümleyle gösterir. "✅"/"❌" ile başlayan örnek doğru/yanlış kullanımdır.
+function exampleBox(card, { compact = false } = {}) {
+  const xs = card.x || [];
+  if (!xs.length) return null;
+  const list = compact ? xs.slice(0, 2) : xs;
+  return h('div', { class: 'examples' },
+    h('p', { class: 'examples-t' }, h('span', { 'aria-hidden': 'true' }, '✏️ '), list.length > 1 ? 'Örnekler' : 'Örnek'),
+    h('ul', {}, list.map(x => {
+      const ok = x.startsWith('✅'), bad = x.startsWith('❌');
+      return h('li', { class: ok ? 'ok' : bad ? 'bad' : '' }, rich(x));
+    })));
+}
+
 function storyView(card, { onNext, nextLabel = 'Anladım →' } = {}) {
   const u = unitOf(card.unit);
   const lines = card.s.map((l, k) => h('li', { style: { animationDelay: `${k * 0.35}s` } }, rich(l)));
@@ -195,10 +208,11 @@ function storyView(card, { onNext, nextLabel = 'Anladım →' } = {}) {
       h('div', { class: 'emoji-badge', 'aria-hidden': 'true' }, card.e),
       h('div', {}, unitChip(card.unit), h('h2', { tabindex: -1, 'data-focus': '' }, card.t))),
     h('ul', { class: 'lines' }, lines),
+    exampleBox(card),
     card.h && h('p', { class: 'hook' }, h('span', { 'aria-hidden': 'true' }, '🧠 '), h('strong', {}, 'Hafıza ipucu: '), card.h),
     glossBox(card.t, ...card.s, card.h),
     h('div', { class: 'row' },
-      listenBtn([card.t, ...card.s, card.h ? `Hafıza ipucu: ${card.h}` : ''].filter(Boolean), () => [null, ...lines]),
+      listenBtn([card.t, ...card.s, ...(card.x || []).map(x => `Örnek: ${x.replace(/^[✅❌]\s*/, '')}`), card.h ? `Hafıza ipucu: ${card.h}` : ''].filter(Boolean), () => [null, ...lines]),
       pdfA(card.unit, card.p, `📄 Kaynak s. ${card.p}`),
       onNext && btn(nextLabel, onNext, 'primary grow', { 'data-primary': '' })));
 }
@@ -217,6 +231,7 @@ const flip = (card, label = 'Hatırla') => ({
     const answer = h('div', { class: 'flip-back' },
       h('p', { class: 'back-q' }, card.q),
       h('p', { class: 'answer' }, card.a),
+      exampleBox(card, { compact: true }),
       card.h && h('p', { class: 'hook' }, '🧠 ', card.h),
       glossBox(card.q, card.a));
     const cardEl = h('div', { class: 'flip', style: { '--unit': u.color } },

@@ -164,6 +164,13 @@ a.stat:hover { border-color: var(--muted); }
 @keyframes line-in { from { opacity: 0; transform: translateX(-8px); } }
 .reading { background: var(--hl) !important; }
 .hook { background: var(--hook); border-radius: 14px; padding: .7rem 1rem; margin: .6rem 0; }
+/* Örnek kutusu: kuralın somut cümlesi; doğru/yanlış örnekler renkli kenarla ayrılır */
+.examples { border: 2px dashed color-mix(in srgb, var(--unit, #888) 55%, transparent); border-radius: 14px; padding: .6rem 1rem; margin: .6rem 0; background: var(--surface); }
+.examples-t { font-weight: 700; margin: 0 0 .3rem; }
+.examples ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
+.examples li { font-size: 1.12rem; line-height: 1.5; padding: .25rem .6rem; border-left: 4px solid color-mix(in srgb, var(--unit, #888) 60%, transparent); border-radius: 6px; }
+.examples li.ok { border-left-color: #2E8B57; background: color-mix(in srgb, #2E8B57 9%, transparent); }
+.examples li.bad { border-left-color: #C0392B; background: color-mix(in srgb, #C0392B 9%, transparent); }
 
 /* Kart çevirme */
 .flip { display: grid; perspective: 1200px; transform-style: preserve-3d; transition: transform .55s cubic-bezier(.2,.7,.2,1); margin: .6rem 0 1rem; }
