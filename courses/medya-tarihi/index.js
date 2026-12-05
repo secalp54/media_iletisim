@@ -2,6 +2,7 @@
 import { units } from './units.js';
 import { extraCards, extraRows } from './extra.js';
 import { detailRows } from './details.js';
+import { glossary } from './glossary.js';
 import * as u08 from './u08.js';
 import * as u09 from './u09.js';
 import * as u10 from './u10.js';
@@ -32,5 +33,6 @@ export default {
   // PDF'ler bu klasörde durur ama herkese açık GitHub'a yüklenmez (.gitignore).
   pdf: (unit, page) => `./courses/medya-tarihi/pdf/MI107_unite${unit}.pdf#page=${page}`,
   units,
+  glossary, // az bilinen kelimelerin açıklaması
   rows: [...detailRows, ...extraRows, ...laterRows], // yeni soruları hep SONA ekle
 };

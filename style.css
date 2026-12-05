@@ -316,3 +316,18 @@ a.stat:hover { border-color: var(--muted); }
 .course-tile.soon { border-style: dashed; cursor: default; opacity: .75; }
 .course-e { font-size: 1.8rem; }
 .course-on { margin-left: auto; font-size: .8rem; font-weight: 700; color: var(--unit); align-self: flex-start; }
+
+/* Dönem seçimi: ana sayfada derslerin üstünde. */
+.terms { display: flex; gap: .4rem; flex-wrap: wrap; margin-bottom: .6rem; }
+.term { font: inherit; font-weight: 600; padding: .45rem .9rem; border-radius: 999px; border: 2px solid var(--line);
+  background: var(--surface); color: inherit; cursor: pointer; min-height: 44px; }
+.term.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.term:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* Az bilinen kelimelerin açıklaması (kart, kart arkası ve soru açıklaması altında). */
+.gloss { margin-top: .8rem; padding: .7rem .9rem; border-radius: 12px; background: var(--surface-2); border-left: 4px solid var(--accent); }
+.gloss-t { margin: 0 0 .3rem; font-weight: 700; font-size: .9rem; }
+.gloss dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: .25rem .8rem; }
+.gloss dt { font-weight: 700; }
+.gloss dd { margin: 0; color: var(--muted); }
+@media (max-width: 520px) { .gloss dl { grid-template-columns: 1fr; } .gloss dd { margin-bottom: .3rem; } }

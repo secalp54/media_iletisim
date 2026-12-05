@@ -172,6 +172,21 @@ function unitChip(n) {
   return h('span', { class: 'chip', style: { '--unit': u.color } }, `${u.e} Ünite ${n}`);
 }
 
+// Az bilinen kelimeler: dersin sözlüğünde olup metinde geçen kelimeler kartın altında açıklanır.
+// Eşleşme kelimenin başından yapılır; "bröve" anahtarı "brövelerin" kelimesini de yakalar.
+function glossBox(...texts) {
+  const g = S.course.glossary || {};
+  const text = ' ' + texts.filter(Boolean).join(' ').replace(/\*\*/g, '').toLocaleLowerCase('tr') + ' ';
+  const hits = Object.keys(g).filter(k => {
+    const i = text.indexOf(k.toLocaleLowerCase('tr'));
+    return i > 0 && !/[a-zçğıöşüâîû]/.test(text[i - 1]);
+  }).slice(0, 5);
+  if (!hits.length) return null;
+  return h('div', { class: 'gloss' },
+    h('p', { class: 'gloss-t' }, h('span', { 'aria-hidden': 'true' }, '📘 '), 'Kelimeler'),
+    h('dl', {}, hits.flatMap(k => [h('dt', {}, k), h('dd', {}, g[k])])));
+}
+
 function storyView(card, { onNext, nextLabel = 'Anladım →' } = {}) {
   const u = unitOf(card.unit);
   const lines = card.s.map((l, k) => h('li', { style: { animationDelay: `${k * 0.35}s` } }, rich(l)));
@@ -181,6 +196,7 @@ function storyView(card, { onNext, nextLabel = 'Anladım →' } = {}) {
       h('div', {}, unitChip(card.unit), h('h2', { tabindex: -1, 'data-focus': '' }, card.t))),
     h('ul', { class: 'lines' }, lines),
     card.h && h('p', { class: 'hook' }, h('span', { 'aria-hidden': 'true' }, '🧠 '), h('strong', {}, 'Hafıza ipucu: '), card.h),
+    glossBox(card.t, ...card.s, card.h),
     h('div', { class: 'row' },
       listenBtn([card.t, ...card.s, card.h ? `Hafıza ipucu: ${card.h}` : ''].filter(Boolean), () => [null, ...lines]),
       pdfA(card.unit, card.p, `📄 Kaynak s. ${card.p}`),
@@ -201,7 +217,8 @@ const flip = (card, label = 'Hatırla') => ({
     const answer = h('div', { class: 'flip-back' },
       h('p', { class: 'back-q' }, card.q),
       h('p', { class: 'answer' }, card.a),
-      card.h && h('p', { class: 'hook' }, '🧠 ', card.h));
+      card.h && h('p', { class: 'hook' }, '🧠 ', card.h),
+      glossBox(card.q, card.a));
     const cardEl = h('div', { class: 'flip', style: { '--unit': u.color } },
       h('div', { class: 'flip-front' },
         h('div', { class: 'emoji-badge sm', 'aria-hidden': 'true' }, card.e),
@@ -248,6 +265,7 @@ const mcq = (q, label = 'Soru', { feedback = true } = {}) => ({
       after.append(
         h('p', { class: `verdict ${ok ? 'good' : 'bad'}`, role: 'status' }, ok ? '✅ Doğru!' : `💡 Doğru cevap: ${q.correct}`),
         h('p', { class: 'expl' }, q.expl),
+        glossBox(q.q, q.correct, q.expl),
         h('div', { class: 'row' },
           pdfA(q.unit, q.page, `📄 Ünite ${q.unit}, s. ${q.page}`),
           btn('Devam →', () => next({ ok, q, picked: o }), 'primary grow', { 'data-primary': '' })));
@@ -261,6 +279,9 @@ const mcq = (q, label = 'Soru', { feedback = true } = {}) => ({
       list, after);
   },
 });
+
+// Dil bilgisi gibi derslerde her ünitenin tarihi yoktur; sıralama oyunu en az 4 tarih ister.
+const hasTimeline = u => (u.timeline || []).length >= 4;
 
 const match = (pairs, label = 'Eşleştir') => ({
   label: `🧩 ${label}`,
@@ -391,7 +412,7 @@ function buildMission() {
   S.pickQuestions(seenUnits, 4, new Set(wrongs.map(q => q.id)), q => q.page <= reach[q.unit])
     .forEach(q => steps.push(mcq(q, 'Soru')));
   const gameUnit = unitOf(quizUnit);
-  steps.push(new Date().getDate() % 2 ? match(gameUnit.pairs, 'Oyun: eşleştir') : order(gameUnit.timeline, 'Oyun: sırala'));
+  steps.push(new Date().getDate() % 2 || !hasTimeline(gameUnit) ? match(gameUnit.pairs, 'Oyun: eşleştir') : order(gameUnit.timeline, 'Oyun: sırala'));
   return { steps, un, fresh, gameUnit };
 }
 
@@ -476,9 +497,17 @@ function home() {
   page(h('p', { class: 'hello' }, `Merhaba${st.name ? `, ${st.name}` : ''}! 👋`), courseRow(), mission, chips, path, tools);
   if (!done) mission.querySelector('[data-primary]').focus({ preventScroll: true });
 }
-// Ana sayfadaki ders seçimi. Seçili ders vurgulanır; dokununca o derse geçilir.
+// Ana sayfadaki dönem ve ders seçimi. Önce dönem seçilir, altında o dönemin dersleri çıkar.
+// Seçili ders vurgulanır; dokununca o derse geçilir.
+const TERMS = ['1. dönem', '2. dönem', '3. dönem', '4. dönem'];
 function courseRow() {
-  const list = S.courses.map(c => {
+  const term = S.state.settings.term || S.course.term;
+  const termBar = h('div', { class: 'terms', role: 'group', 'aria-label': 'Dönem seç' },
+    TERMS.map(t => h('button', {
+      type: 'button', class: `term${t === term ? ' on' : ''}`, 'aria-pressed': String(t === term),
+      onclick: () => { S.state.settings.term = t; S.save(); route(); },
+    }, t)));
+  const list = S.courses.filter(c => c.term === term).map(c => {
     const total = c.units.reduce((s, u) => s + u.cards.length, 0);
     const seen = Object.keys(S.state.data[c.id]?.cards || {}).length;
     const on = c.id === S.course.id;
@@ -492,8 +521,10 @@ function courseRow() {
   });
   list.push(h('div', { class: 'course-tile soon' },
     h('span', { class: 'course-e', 'aria-hidden': 'true' }, '➕'),
-    h('span', {}, h('strong', {}, 'Yeni ders'), h('small', {}, 'PDF’ler eklenince burada çıkar'))));
-  return h('section', { 'aria-label': 'Derslerim' }, h('h2', { class: 'sr-only' }, 'Derslerim'), h('div', { class: 'courses' }, list));
+    h('span', {}, h('strong', {}, list.length ? 'Yeni ders' : 'Bu dönemin dersleri yok'),
+      h('small', {}, 'PDF’ler eklenince burada çıkar'))));
+  return h('section', { 'aria-label': 'Derslerim' }, h('h2', { class: 'sr-only' }, 'Derslerim'),
+    termBar, h('div', { class: 'courses' }, list));
 }
 async function switchCourse(id) {
   S.useCourse(id); syncCourse(); applySettings(); await checkPdf();
@@ -514,11 +545,11 @@ function unitPage(n) {
   const modes = [
     ['📖', 'Öğren', 'Kartları sırayla oku', () => runFlow({ title: u.title, color: u.color, steps: u.cards.map(c => story(c, `Kart`)), onFinish: () => unitPage(n) })],
     ['🔁', 'Kart çevir', 'Hafızanı yokla', () => runFlow({ title: u.title, color: u.color, steps: shuffle(u.cards).slice(0, 10).map(c => flip(c, 'Hatırla')), onFinish: () => unitPage(n) })],
-    ['🧩', 'Eşleştir', 'Kişi ve eserler', () => runFlow({ title: u.title, color: u.color, steps: [match(u.pairs), match(u.pairs)], onFinish: () => unitPage(n) })],
-    ['⏳', 'Sırala', 'Tarihleri diz', () => runFlow({ title: u.title, color: u.color, steps: [order(u.timeline), order(u.timeline)], onFinish: () => unitPage(n) })],
+    ['🧩', 'Eşleştir', 'Kavram ve eşi', () => runFlow({ title: u.title, color: u.color, steps: [match(u.pairs), match(u.pairs)], onFinish: () => unitPage(n) })],
+    hasTimeline(u) && ['⏳', 'Sırala', 'Tarihleri diz', () => runFlow({ title: u.title, color: u.color, steps: [order(u.timeline), order(u.timeline)], onFinish: () => unitPage(n) })],
     ['❓', 'Kısa test', '10 soru', () => quizFlow([n], 10, u)],
     ['🏁', 'Ünite sonu testi', `${Math.min(30, pr.qTotal)} soru · 4 şık`, () => unitExam(n)],
-  ];
+  ].filter(Boolean);
   page(
     h('a', { class: 'back', href: '#/' }, '← Ana sayfa'),
     h('header', { class: 'unit-head', style: { '--unit': u.color } },
@@ -609,18 +640,18 @@ function cardPage(id) {
 }
 
 function timelinePage() {
-  const all = units.flatMap(u => u.timeline.map(ev => ({ ev, u }))).sort((a, b) => a.ev[0] - b.ev[0]);
+  const all = units.flatMap(u => (u.timeline || []).map(ev => ({ ev, u }))).sort((a, b) => a.ev[0] - b.ev[0]);
   let filter = 0;
   const list = h('ol', { class: 'timeline' });
   const draw = () => list.replaceChildren(...all.filter(x => !filter || x.u.n === filter).map(({ ev, u }) =>
     h('li', { style: { '--unit': u.color } }, h('span', { class: 'year' }, ev[1]), h('span', { class: 'what' }, ev[2]), h('span', { class: 'chip sm' }, `${u.e} ${u.n}`))));
   const chips = h('div', { class: 'chips', role: 'group', 'aria-label': 'Ünite filtresi' },
-    [0, ...units.map(u => u.n)].map(n => h('button', {
+    [0, ...units.filter(u => u.timeline?.length).map(u => u.n)].map(n => h('button', {
       class: `chip-btn ${n === 0 ? 'on' : ''}`, type: 'button',
       onclick: e => { filter = n; chips.querySelectorAll('.chip-btn').forEach(b => b.classList.toggle('on', b === e.currentTarget)); draw(); },
     }, n ? `${unitOf(n).e} ${n}` : 'Hepsi')));
   draw();
-  const mixed = units.flatMap(u => u.timeline);
+  const mixed = units.flatMap(u => u.timeline || []);
   page(h('a', { class: 'back', href: '#/' }, '← Ana sayfa'),
     h('h1', { tabindex: -1 }, '⏳ Zaman şeridi'),
     h('p', { class: 'lead' }, 'Tarihler sınavda en çok karışan bilgilerdir. Önce şeride göz at, sonra oyunla dene.'),
@@ -732,7 +763,7 @@ function settingsPage() {
       h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: s.motion, onchange: e => set('motion', e.target.checked) }), ' Hareketli efektler')),
     h('section', { class: 'panel' }, h('h2', {}, 'Sesli okuma'),
       speech.supported ? [h('p', { class: 'label' }, 'Okuma hızı'), radio('Okuma hızı', 'rate', [[0.75, 'Yavaş'], [0.9, 'Normal'], [1.05, 'Hızlı']]),
-        h('div', { class: 'row' }, btn('🔊 Sesi dene', () => speech.read(['Merhaba! Medya tarihine hazırız.']), 'ghost'))]
+        h('div', { class: 'row' }, btn('🔊 Sesi dene', () => speech.read([`Merhaba! ${S.course.title} dersine hazırız.`]), 'ghost'))]
         : h('p', {}, 'Bu tarayıcı sesli okumayı desteklemiyor.')),
     h('section', { class: 'panel danger' }, h('h2', {}, 'Sıfırla'),
       h('p', { class: 'muted' }, 'Bütün ilerleme bu tarayıcıda saklanır. Sıfırlarsan geri gelmez.'),
