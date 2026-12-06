@@ -166,6 +166,8 @@ const REVIEW = {
 };
 const WD = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
 const wd = d => WD[new Date(2026, 11, d).getDay()];
+const WS = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
+const ws = d => WS[new Date(2026, 11, d).getDay()];
 const now = new Date();
 const todayD = now.getFullYear() === 2026 && now.getMonth() === 11 ? now.getDate() : 0;
 const units = it => it[2] - it[1] + 1;
@@ -187,7 +189,7 @@ g += '<div class="ph" style="grid-column:span 4">3 ders</div>';
 g += '<div class="ph" style="grid-column:span 13">7 ders</div>';
 g += '<div class="ph" style="grid-column:span 3">Tekrar</div>';
 g += '<div class="ph exam">Sınav</div>';
-g += '<div></div>' + DAYS.map(d => `<div class="dh${tcls(d)}"><b>${d}</b>${wd(d).slice(0, 3)}</div>`).join('');
+g += '<div></div>' + DAYS.map(d => `<div class="dh${tcls(d)}"><b>${d}</b>${ws(d)}</div>`).join('');
 for (const k of ORDER) {
   g += `<div class="rl">${C[k][0]}</div>`;
   g += DAYS.map(d => {
