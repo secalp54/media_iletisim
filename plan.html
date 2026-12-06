@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final Çalışma Programı</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, calm and very easy to read: a dyslexic student uses it daily
+   IDEA the wall planner taped above a desk: one strip for the whole run, one row per day to tick
+   PICTURE a 21-day x 7-course wall chart, coloured cells where a course is studied, today marked
+   COLOUR white ground, deep ink-blue header field, one colour per course, yellow marker for today
+   TYPE Lexend throughout (dyslexia-friendly), 18px body
+   LAYOUT header band, wall chart full width, then one column of days; phone: same order, chart scrolls sideways */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121722);--ink:light-dark(#18202e,#eef1f6);--soft:light-dark(#5a6475,#a9b2c2);--line:light-dark(#dfe3ea,#2c3445);--panel:light-dark(#f4f6fa,#1a2130);--head:light-dark(#1b3a7a,#0d1d40);--mark:light-dark(#ffe15a,#e7c63a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+header{background:var(--head);color:#fff}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+header p{margin:4px 0;font-size:18px;color:#dfe7ff}
+header strong{color:#fff}
+h2{font-size:26px;line-height:1.2;margin:0 0 14px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 14px;padding:0;list-style:none;font-size:16px}
+.legend li{display:flex;align-items:center;gap:8px}
+.sw{width:16px;height:16px;border-radius:4px;flex:none}
+.scroll{overflow-x:auto;padding-bottom:6px}
+.chart{display:grid;grid-template-columns:150px repeat(21,minmax(30px,1fr));gap:3px;min-width:820px;font-size:14px}
+.chart .rl{display:flex;align-items:center;font-weight:600;padding-right:6px;line-height:1.2}
+.chart .ph{text-align:center;font-weight:600;font-size:14px;padding:4px 0;border-radius:6px;background:var(--panel)}
+.chart .dh{text-align:center;line-height:1.15;padding:4px 0;border-radius:6px}
+.chart .dh b{display:block;font-size:16px}
+.chart .c{height:30px;border-radius:5px;background:var(--panel);display:grid;place-items:center;font-size:13px;font-weight:700;color:#fff}
+.chart .today{outline:3px solid var(--mark);outline-offset:1px}
+.chart .dh.today{background:var(--mark);color:#18202e;outline:0}
+.chart .exam{background:var(--ink);color:var(--bg)}
+.days{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.day{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:18px;border:2px solid var(--line);border-radius:14px}
+.day.is-today{border-color:var(--mark);box-shadow:0 0 0 4px color-mix(in srgb,var(--mark) 45%,transparent)}
+.day.past{opacity:.72}
+.date b{display:block;font-size:34px;line-height:1}
+.date span{display:block;font-size:16px;color:var(--soft)}
+.tag{display:inline-block;margin-top:8px;padding:2px 10px;border-radius:99px;background:var(--mark);color:#18202e;font-size:14px;font-weight:700}
+.meta{margin:0 0 10px;color:var(--soft);font-size:16px}
+.items{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.items label{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 12px;border-radius:10px;background:color-mix(in srgb,var(--k) 12%,var(--bg));border-left:6px solid var(--k);cursor:pointer}
+.items input{width:24px;height:24px;flex:none;accent-color:var(--k)}
+.items input:focus-visible{outline:3px solid var(--k);outline-offset:2px}
+.items .name{font-weight:600}
+.items input:checked~span{text-decoration:line-through;opacity:.6}
+.note{margin:10px 0 0;font-size:16px;color:var(--soft)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.tip{background:var(--panel);border-radius:14px;padding:20px}
+.tip h3{font-size:20px;margin:0 0 8px}
+.tip ol,.tip ul{margin:0;padding-left:22px}
+.tip li{margin:4px 0}
+.small{font-size:15px;color:var(--soft)}
+.progress{height:14px;border-radius:99px;background:rgba(255,255,255,.25);overflow:hidden;margin-top:14px;max-width:520px}
+.progress i{display:block;height:100%;width:0;background:var(--mark)}
+@media(max-width:600px){.day{grid-template-columns:minmax(0,1fr);gap:8px}.date b{display:inline;font-size:28px}.date span{display:inline;margin-left:8px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <p style="margin:0 0 14px"><a href="./" style="color:#fff;font-weight:600">← Siteye dön</a></p>
+    <h1>Finale kadar çalışma programı</h1>
+    <p>Sınav günü: <strong>26 Aralık 2026, Cumartesi</strong>.</p>
+    <p>7 ders var. Her derste 14 ünite var.</p>
+    <p id="prog-text">Bitirdiğin ünite: 0 / 98</p>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Duvar şeridi</h2>
+    <ul class="legend" id="legend"></ul>
+    <div class="scroll"><div class="chart" id="chart" role="img" aria-label="Hangi gün hangi derse çalışılacağını gösteren şerit"></div></div>
+    <p class="note">Renkli kutudaki sayı, o gün çalışılacak ünite sayısıdır. Sarı çerçeve bugünü gösterir.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Gün gün plan</h2>
+    <ol class="days" id="days"></ol>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap tips">
+    <div class="tip">
+      <h3>Her gün aynı düzen</h3>
+      <ol>
+        <li>Önce 15 dakika tekrar yap. Sitede “Bugünkü görev”i aç.</li>
+        <li>Sonra iki ünite çalış. Bu yaklaşık 1 saat sürer.</li>
+        <li>15 dakika mola ver. Kalk, su iç, yürü.</li>
+        <li>Sonra iki ünite daha çalış. Yine mola ver.</li>
+        <li>Kalan üniteleri bitir. Bitince kutuyu işaretle.</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <h3>Bir gün kaçarsa</h3>
+      <ul>
+        <li>Planı bırakma. Kalan üniteleri bir sonraki hafif güne ekle.</li>
+        <li>Hafif günler 5 ünitelik günlerdir: 11, 19, 21 ve 22 Aralık.</li>
+        <li>23 Aralık sabahı da yedek zamandır.</li>
+        <li>Önce eski dersin ünitesini bitir. Sonra yeni derse geç.</li>
+      </ul>
+    </div>
+    <div class="tip">
+      <h3>Bilmen gerekenler</h3>
+      <ul>
+        <li>Dört ders çarşamba günü siteye eklenecek: İletişime Giriş, İnsan Kaynakları, Sosyoloji, Temel Gazetecilik.</li>
+        <li>Bu dersler 10 Aralık perşembe günü başlar.</li>
+        <li>Bir ünite yaklaşık 30 dakika sürer. Süreler tahmindir.</li>
+        <li>İşaretlediğin kutular sadece bu cihazda kalır.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+const C = {
+  mt: ['Medya Tarihi', '#2f6fdb'],
+  td: ['Türk Dili', '#d6453d'],
+  it: ['İnkılap Tarihi', '#b8660b'],
+  ig: ['İletişime Giriş', '#0f8a78'],
+  ik: ['İnsan Kaynakları', '#7b4fd0'],
+  so: ['Sosyoloji', '#c23d77'],
+  tg: ['Temel Gazetecilik', '#3d5266']
+};
+const ORDER = ['mt', 'td', 'it', 'ig', 'ik', 'so', 'tg'];
+const OLD = ['mt', 'td', 'it'], NEW = ['ig', 'ik', 'so', 'tg'];
+// Her gün: [ders, ilk ünite, son ünite]. Eski dersler önce gelir.
+const U = (k, a, b = a) => [k, a, b];
+const PLAN = [
+  [6,  [U('mt',1,2), U('td',1,2), U('it',1,2)]],
+  [7,  [U('mt',3,4), U('td',3,4), U('it',3,4)]],
+  [8,  [U('mt',5,6), U('td',5,6), U('it',5,6)]],
+  [9,  [U('mt',7,8), U('td',7,8), U('it',7,8)]],
+  [10, [U('mt',9), U('td',9), U('ig',1), U('ik',1), U('so',1), U('tg',1)]],
+  [11, [U('it',9), U('ig',2), U('ik',2), U('so',2), U('tg',2)]],
+  [12, [U('mt',10), U('ig',3,4), U('ik',3), U('so',3), U('tg',3)]],
+  [13, [U('td',10), U('it',10), U('ig',5), U('ik',4), U('so',4), U('tg',4)]],
+  [14, [U('mt',11), U('ig',6), U('ik',5,6), U('so',5), U('tg',5)]],
+  [15, [U('td',11), U('it',11), U('ig',7), U('ik',7), U('so',6), U('tg',6)]],
+  [16, [U('mt',12), U('ig',8), U('ik',8), U('so',7,8), U('tg',7)]],
+  [17, [U('td',12), U('it',12), U('ig',9), U('ik',9), U('so',9), U('tg',8)]],
+  [18, [U('mt',13), U('ig',10), U('ik',10), U('so',10), U('tg',9,10)]],
+  [19, [U('td',13), U('ig',11), U('ik',11), U('so',11), U('tg',11)]],
+  [20, [U('mt',14), U('it',13), U('ig',12), U('ik',12), U('so',12), U('tg',12)]],
+  [21, [U('td',14), U('ig',13), U('ik',13), U('so',13), U('tg',13)]],
+  [22, [U('it',14), U('ig',14), U('ik',14), U('so',14), U('tg',14)]]
+];
+const REVIEW = {
+  23: { ks: OLD, title: 'Tekrar ve prova', lines: ['Sitede zor kartları ve hata kutusunu çöz.', 'Her ders için bir prova sınavı yap.'] },
+  24: { ks: NEW, title: 'Tekrar ve prova', lines: ['Sitede zor kartları ve hata kutusunu çöz.', 'Her ders için bir prova sınavı yap.'] },
+  25: { ks: ORDER, title: 'Son gün özeti', lines: ['Her dersin “Son gün özeti” sayfasını bir kez oku.', 'Yeni konu çalışma. Erken uyu.'] }
+};
+const WD = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+const wd = d => WD[new Date(2026, 11, d).getDay()];
+const now = new Date();
+const todayD = now.getFullYear() === 2026 && now.getMonth() === 11 ? now.getDate() : 0;
+const units = it => it[2] - it[1] + 1;
+const label = it => it[1] === it[2] ? `Ünite ${it[1]}` : `Ünite ${it[1]} ve ${it[2]}`;
+
+let done = {};
+try { done = JSON.parse(localStorage.getItem('final-plan-2026') || '{}'); } catch (e) { done = {}; }
+const save = () => { try { localStorage.setItem('final-plan-2026', JSON.stringify(done)); } catch (e) {} };
+
+// Lejant
+document.getElementById('legend').innerHTML = ORDER.map(k => `<li><span class="sw" style="background:${C[k][1]}"></span>${C[k][0]}</li>`).join('');
+
+// Duvar şeridi
+const DAYS = Array.from({ length: 21 }, (_, i) => 6 + i);
+const byDay = Object.fromEntries(PLAN);
+const tcls = d => d === todayD ? ' today' : '';
+let g = '<div></div>';
+g += '<div class="ph" style="grid-column:span 4">3 ders</div>';
+g += '<div class="ph" style="grid-column:span 13">7 ders</div>';
+g += '<div class="ph" style="grid-column:span 3">Tekrar</div>';
+g += '<div class="ph exam">Sınav</div>';
+g += '<div></div>' + DAYS.map(d => `<div class="dh${tcls(d)}"><b>${d}</b>${wd(d).slice(0, 3)}</div>`).join('');
+for (const k of ORDER) {
+  g += `<div class="rl">${C[k][0]}</div>`;
+  g += DAYS.map(d => {
+    const it = (byDay[d] || []).find(x => x[0] === k);
+    const rv = REVIEW[d] && REVIEW[d].ks.includes(k);
+    if (d === 26) return `<div class="c exam${tcls(d)}"></div>`;
+    if (it) return `<div class="c${tcls(d)}" style="background:${C[k][1]}">${units(it)}</div>`;
+    if (rv) return `<div class="c${tcls(d)}" style="background:color-mix(in srgb,${C[k][1]} 40%,var(--panel))"></div>`;
+    return `<div class="c${tcls(d)}"></div>`;
+  }).join('');
+}
+document.getElementById('chart').innerHTML = g;
+
+// Gün listesi
+const dayHead = d => `<div class="date"><b>${d} Aralık</b><span>${wd(d)}</span>${d === todayD ? '<span class="tag">Bugün</span>' : ''}</div>`;
+const cls = d => 'day' + (d === todayD ? ' is-today' : '') + (todayD && d < todayD ? ' past' : '');
+let out = PLAN.map(([d, items]) => {
+  const n = items.reduce((s, it) => s + units(it), 0);
+  const min = n * 30 + 15;
+  const h = Math.floor(min / 60), m = min % 60;
+  return `<li class="${cls(d)}" id="gun-${d}">${dayHead(d)}<div>
+    <p class="meta">${n} ünite. Yaklaşık ${h} saat${m ? ` ${m} dakika` : ''}, tekrar dahil.</p>
+    <ul class="items">${items.map(it => {
+      const id = `${it[0]}-${it[1]}-${it[2]}`;
+      return `<li><label style="--k:${C[it[0]][1]}"><input type="checkbox" id="cb-${id}" data-id="${id}" data-n="${units(it)}"${done[id] ? ' checked' : ''}><span><span class="name">${C[it[0]][0]}</span>: ${label(it)}</span></label></li>`;
+    }).join('')}</ul></div></li>`;
+}).join('');
+out += [23, 24, 25].map(d => {
+  const r = REVIEW[d];
+  return `<li class="${cls(d)}" id="gun-${d}">${dayHead(d)}<div>
+    <p class="meta">${r.title}. Yeni ünite yok.</p>
+    <ul class="items">${r.ks.map(k => {
+      const id = `r${d}-${k}`;
+      return `<li><label style="--k:${C[k][1]}"><input type="checkbox" id="cb-${id}" data-id="${id}"${done[id] ? ' checked' : ''}><span><span class="name">${C[k][0]}</span></span></label></li>`;
+    }).join('')}</ul>
+    <p class="note">${r.lines.join(' ')}</p></div></li>`;
+}).join('');
+out += `<li class="${cls(26)}" id="gun-26">${dayHead(26)}<div><p class="meta" style="color:var(--ink);font-weight:600">Sınav günü. Başarılar!</p></div></li>`;
+const list = document.getElementById('days');
+list.innerHTML = out;
+
+// İlerleme
+const prog = () => {
+  let n = 0;
+  list.querySelectorAll('input[data-n]').forEach(cb => { if (cb.checked) n += +cb.dataset.n; });
+  document.getElementById('prog-text').textContent = `Bitirdiğin ünite: ${n} / 98`;
+  document.getElementById('bar').style.width = `${(n / 98) * 100}%`;
+};
+list.addEventListener('change', e => {
+  const cb = e.target;
+  if (!cb.dataset.id) return;
+  if (cb.checked) done[cb.dataset.id] = 1; else delete done[cb.dataset.id];
+  save(); prog();
+});
+prog();
+if (todayD >= 7 && todayD <= 26) document.getElementById(`gun-${todayD}`)?.scrollIntoView({ block: 'start' });
+}
+</script>
+</body>
+</html>

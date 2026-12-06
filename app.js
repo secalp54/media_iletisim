@@ -504,6 +504,7 @@ function home() {
   const tools = h('section', {},
     h('h2', {}, 'Sınava hazırlık'),
     h('div', { class: 'tools' },
+      tool('plan.html', '📅', 'Çalışma programı', 'Sınava kadar gün gün plan'),
       tool('#/deneme', '🎯', 'Final provası', '21 soru, her üniteden 3'),
       tool('#/zaman', '⏳', 'Zaman şeridi', 'Bütün tarihler tek yerde'),
       tool('#/ozet', '📝', 'Son gün özeti', 'Bütün kartlar tek sayfada'),
