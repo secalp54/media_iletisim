@@ -13,8 +13,9 @@ import * as u10 from './u10.js';
 import * as u11 from './u11.js';
 import * as u12 from './u12.js';
 import * as u13 from './u13.js';
+import * as u14 from './u14.js';
 
-const all = [u01, u02, u03, u04, u05, u06, u07, u08, u09, u10, u11, u12, u13];
+const all = [u01, u02, u03, u04, u05, u06, u07, u08, u09, u10, u11, u12, u13, u14];
 
 // Kartlar her ünitede PDF sayfa sırasına göre dizilir.
 const units = all.map(m => ({ ...m.unit, cards: [...m.unit.cards].sort((a, b) => a.p - b.p) }));
