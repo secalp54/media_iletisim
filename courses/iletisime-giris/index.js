@@ -1,8 +1,9 @@
 // İletişime Giriş (MI101) dersi. Her ünite kendi dosyasında: kartlar + soru satırları. "p" her zaman PDF sayfasıdır.
 // Bu dosya üretilir: yeni ünite eklenince listeye kendiliğinden girer.
 import * as u01 from './u01.js';
+import * as u02 from './u02.js';
 
-const all = [u01];
+const all = [u01, u02];
 
 // Kartlar her ünitede PDF sayfa sırasına göre dizilir.
 const units = all.map(m => ({ ...m.unit, cards: [...m.unit.cards].sort((a, b) => a.p - b.p) }));
