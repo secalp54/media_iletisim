@@ -5,5 +5,9 @@
 import medyaTarihi from './courses/medya-tarihi/index.js';
 import turkDili from './courses/turk-dili/index.js';
 import inkilapTarihi from './courses/inkilap-tarihi/index.js';
+import iletisimeGiris from './courses/iletisime-giris/index.js';
+import temelGazetecilik from './courses/temel-gazetecilik/index.js';
+import sosyoloji from './courses/sosyoloji/index.js';
+import insanKaynaklari from './courses/insan-kaynaklari/index.js';
 
-export const courses = [medyaTarihi, turkDili, inkilapTarihi];
+export const courses = [medyaTarihi, turkDili, inkilapTarihi, iletisimeGiris, temelGazetecilik, sosyoloji, insanKaynaklari];
