@@ -7,8 +7,9 @@ import * as u04 from './u04.js';
 import * as u05 from './u05.js';
 import * as u06 from './u06.js';
 import * as u07 from './u07.js';
+import * as u08 from './u08.js';
 
-const all = [u01, u02, u03, u04, u05, u06, u07];
+const all = [u01, u02, u03, u04, u05, u06, u07, u08];
 
 // Kartlar her ünitede PDF sayfa sırasına göre dizilir.
 const units = all.map(m => ({ ...m.unit, cards: [...m.unit.cards].sort((a, b) => a.p - b.p) }));
