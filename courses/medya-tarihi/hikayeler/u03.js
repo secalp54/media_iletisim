@@ -1,0 +1,123 @@
+// Kart kimliği, üç sahne ve sınav ipucu.
+export default {
+  "3-pecevi": [
+    "📕 Arşiv: Ada Tarih-i Peçevi’yi açar.",
+    "🔎 Görüş: Matbaanın kabulünü savunan satırları bulur.",
+    "✍️ Yazar: Tarihçi İbrahim Peçevi’yi not eder.",
+    "Peçevi matbaanın gerekliliğini yazan tarihçidir.",
+  ],
+  "3-musevi": [
+    "🚢 Göç: İspanya’dan Museviler gelir.",
+    "🖨️ Kuruluş: Osmanlı topraklarında matbaa kurarlar.",
+    "📅 Kayıt: Ada ilk matbaayı 1493’e yerleştirir.",
+    "Osmanlı’daki ilk matbaa ile ilk Türk matbaasını ayır.",
+  ],
+  "3-ermeni": [
+    "📍 Kent: Ada İstanbul’daki matbaaları araştırır.",
+    "📅 Yıl: 1565 tarihli Ermeni matbaasını bulur.",
+    "🏷️ Ad: Kurucusu Abgar’ı etikete yazar.",
+    "Abgar Ermeni matbaasıyla anılır.",
+  ],
+  "3-yurtdisi": [
+    "🖨️ İzin: Bir matbaa açılabilir.",
+    "📜 Sınır: Ada iznin dil koşulunu okur.",
+    "📚 Sonuç: Türkçe ve Arapça basımın kapsam dışında kaldığını görür.",
+    "Matbaa kurma izni her dilde basım izni değildir.",
+  ],
+  "3-x-musevi": [
+    "📚 İz: Ada eski Musevi baskılarını arar.",
+    "🏛️ Londra: British Museum kayıtlarına bakar.",
+    "📖 Paris: Bibliothèque Nationale’de de iz bulur.",
+    "Baskı yeriyle eserin bugün saklandığı yeri ayır.",
+  ],
+  "3-x-ermeni": [
+    "📄 Risale: Ada Museviler aleyhine bir risale başlığını okur.",
+    "✍️ İmza: Metaksas adını bulur.",
+    "🖨️ Raf: Eseri Rum matbaası bölümüne koyar.",
+    "Metaksas ile Abgar farklı matbaa örnekleridir.",
+  ],
+  "3-lale": [
+    "🌷 Dönem: Ada Lale Devri sergisini gezer.",
+    "👑 Saray: Padişah olarak III. Ahmed’i görür.",
+    "📜 Yönetim: Sadrazam Nevşehirli Damat İbrahim Paşa’yı yanına yazar.",
+    "Lale Devri’nde padişah ve sadrazam rollerini ayır.",
+  ],
+  "3-paris": [
+    "🗼 Paris: Elçilik heyeti Batı’daki yenilikleri inceler.",
+    "🖨️ Gözlem: Matbaa Said Mehmed Efendi’nin ilgisini çeker.",
+    "🤝 Dönüş: Adı Türk matbaası girişiminde yeniden görünür.",
+    "Paris gözlemini matbaaya taşıyan Said Mehmed Efendi’dir.",
+  ],
+  "3-vesile": [
+    "✍️ Metin: Müteferrika basımın yararlarını yazar.",
+    "📜 Başlık: Ada metnin adını Vesiletü’t-Tıbaa olarak okur.",
+    "📅 Tarih: 1726’yı kuruluş tarihinden ayrı tutar.",
+    "Vesiletü’t-Tıbaa matbaayı savunan metindir.",
+  ],
+  "3-gerekce": [
+    "📕 Nüsha: Bir kitap çoğaltılır.",
+    "🪙 Fiyat: Daha ucuza satılabilir.",
+    "📦 Dağıtım: Taşradaki okur da okunaklı nüshaya ulaşır.",
+    "Müteferrika ucuzluk ve erişimi birlikte savunur.",
+  ],
+  "3-x-gerekce": [
+    "📦 Satış: Basılan kitap başka pazarlara gider.",
+    "🪙 Kazanç: Satış maddi yarar sağlar.",
+    "🌍 Tanınma: Yayıncı İslam dünyasında tanınır.",
+    "Ekonomik yarar ile tanınırlık ayrı gerekçelerdir.",
+  ],
+  "3-fetva": [
+    "📚 Seçim: Matbaacı sözlük ve tefsir getirir.",
+    "📜 İzin: Basım izninin sınırını okur.",
+    "📖 Ayrım: Tefsiri basılacak eserlerden ayırır.",
+    "İzin dinî kitapları kapsamıyordu.",
+  ],
+  "3-sonuc": [
+    "🖨️ Baskı: Bir eserin nüshaları çoğalır.",
+    "📚 Raf: Kütüphaneye daha çok eser girer.",
+    "🏛️ Sonuç: Yeni raflara ihtiyaç doğar.",
+    "Kitap üretimi kütüphanelerin büyümesini destekler.",
+  ],
+  "3-x-kitap": [
+    "🗺️ Harita: Ada 300 kent işaretler.",
+    "🖨️ Sayım: Matbaa sayısı 1700’ü aşar.",
+    "📊 Yorum: Bir kentte birden çok matbaa bulunduğunu fark eder.",
+    "Kent sayısı ile matbaa sayısını karıştırma.",
+  ],
+  "3-gecikme": [
+    "📅 Çizelge: Ada dersin karşılaştırdığı iki basım dönemini işaretler.",
+    "📏 Aralık: Aralarında yaklaşık dört yüzyıl sayar.",
+    "📝 Not: Bu değeri yaklaşık süre olarak yazar.",
+    "Karttaki gecikme hesabı yaklaşık 400 yıldır.",
+  ],
+  "3-din": [
+    "📜 Arşiv: Ada 1594 fermanını bulur.",
+    "👑 İmza: Fermanı III. Murat dönemine bağlar.",
+    "🔍 Yorum: Her basımın engellendiği iddiasını sorgular.",
+    "1594 fermanı III. Murat dönemindedir.",
+  ],
+  "3-hattat": [
+    "✍️ İş: Hattat geçimini kitap kopyalayarak sağlar.",
+    "🖨️ Değişim: Matbaa aynı eseri hızla çoğaltır.",
+    "🪙 Kaygı: Hattat sipariş kaybetmekten korkar.",
+    "Hattatların kaygısı ekonomik bir gerekçedir.",
+  ],
+  "3-x-once": [
+    "✉️ Haber: Bir kişi mektup yazar.",
+    "📬 Teslim: Haber yalnız alıcıya ulaşır.",
+    "📰 Fark: Gazete aynı haberi pek çok okura taşır.",
+    "Özel mektubun erişimi alıcıyla sınırlıdır.",
+  ],
+  "3-1728": [
+    "🖨️ Başlangıç: Ada ilk Türk matbaasını inceler.",
+    "📜 Olay: Patrona Halil ayaklanmasını okur.",
+    "🔍 Yorum: Matbaanın hedef olmamasını dersin din tartışmasıyla ilişkilendirir.",
+    "Ders bu örneği dinî engel tezini sorgulamak için kullanır.",
+  ],
+  "3-x-sonra": [
+    "📚 Baskı: Matbaa kitap üretmeye başlar.",
+    "👥 Okur: Kitap alanların sayısı sınırlı kalır.",
+    "📰 Gecikme: Haber yayıncılığı hemen gelişmez.",
+    "Matbaanın kurulması gazetenin de başladığı anlamına gelmez.",
+  ],
+};

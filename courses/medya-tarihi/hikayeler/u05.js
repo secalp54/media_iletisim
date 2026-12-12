@@ -1,0 +1,117 @@
+// Kart kimliği, üç sahne ve sınav ipucu.
+export default {
+  "5-muhbir": [
+    "📰 Gazete: Ada Muhbir’in eski sayısını açar.",
+    "🔍 Yönetim: Gazeteyi kimin fiilen yönettiğini araştırır.",
+    "✍️ Sonuç: Ali Suavi’nin görevini işaretler.",
+    "Muhbir’in fiilî yöneticisi Ali Suavi’dir.",
+  ],
+  "5-suavi": [
+    "📚 Dosya: Ada Ali Suavi’nin gazeteciliğini okur.",
+    "📅 Dönüm: 1878’deki başarısız girişime ulaşır.",
+    "📜 Sonuç: Suavi’nin Abdülhamit’i devirme girişiminde öldüğünü öğrenir.",
+    "Ali Suavi’nin sonunu 1878 girişimiyle bağla.",
+  ],
+  "5-basiret": [
+    "🧾 Hesap: Ada gazete gelirlerine bakar.",
+    "🌍 Kaynak: Bir ödemenin yabancı devletten geldiğini görür.",
+    "🗞️ Başlık: Belgenin ait olduğu gazeteyi Basiret olarak kaydeder.",
+    "Yabancı devlet desteği Basiret’i düşündürür.",
+  ],
+  "5-x-muhbir": [
+    "📚 Cilt: Ada Muhbir sayılarını dizer.",
+    "🔢 Sayım: Son nüshada 55 yazar.",
+    "📕 Kapanış: Diziyi orada tamamlar.",
+    "55 sayısı Muhbir’in toplam yayın sayısıdır.",
+  ],
+  "5-x-basiret": [
+    "✍️ Yazı: Ali Suavi’nin yazıları gazeteye gelir.",
+    "🖨️ Baskı: Basiretçi Ali Efendi bunları yayımlar.",
+    "📜 Sonuç: Yayın nedeniyle tutuklanıp sürülür.",
+    "Yazar Ali Suavi, yazıyı basan Ali Efendi’dir.",
+  ],
+  "5-ibret": [
+    "🗞️ Kapanış: İbret’in yayını durur.",
+    "🧳 Sürgün: Namık Kemal sürgüne gönderilir.",
+    "📍 Harita: Ada varış yeri olarak Magosa’yı bulur.",
+    "İbret sonrasındaki sürgün yeri Magosa’dır.",
+  ],
+  "5-kemal": [
+    "📰 Olay: Gazetenin kapatılması gündeme gelir.",
+    "⚖️ Soru: Ada dosyada mahkeme kararı arar.",
+    "✍️ Görüş: Namık Kemal’in yargı kararı olmadan kapatmaya karşı çıktığını okur.",
+    "Belirleyici ayrıntı mahkeme kararının bulunmamasıdır.",
+  ],
+  "5-cevaib": [
+    "🗞️ Raf: Ada El Cevaib’i bulur.",
+    "🔤 Dil: Yazının dilini katalogdan kontrol eder.",
+    "📚 Sınıf: Gazeteyi Arapça yayınlara ekler.",
+    "El Cevaib Arapça yayımlandı.",
+  ],
+  "5-ilkler": [
+    "📖 Kapak: Ada Mümeyyiz’in özel sayısını açar.",
+    "🧒 Okur: İçeriğin çocuklara seslendiğini görür.",
+    "🏷️ Kayıt: Çocuk basını bölümüne yerleştirir.",
+    "İlk çocuk gazetesi sayılan örnek Mümeyyiz’in özel sayısıdır.",
+  ],
+  "5-x-ibret": [
+    "🗓️ Tarih: Ada Temmuz 1872 sayfasını açar.",
+    "⏸️ Ara: İbret’in ilk kapatma kararını bulur.",
+    "📆 Süre: Takvimde dört ay işaretler.",
+    "İbret’in ilk kapatılma süresi dört aydır.",
+  ],
+  "5-x-adlar": [
+    "📰 İlk ad: Ada Ayine-i Vatan kaydını bulur.",
+    "🔍 İz: Değişen adları aynı dosyada izler.",
+    "🏷️ Son ad: Son etikete İstanbul yazar.",
+    "İstanbul burada gazetenin son adıdır.",
+  ],
+  "5-diger": [
+    "🎭 Mizah: Ada mizah basınını araştırır.",
+    "✍️ İsim: Teodor Kasab’ın adını bulur.",
+    "🗞️ Bağ: İstikbal gazetesini de onun dosyasına ekler.",
+    "Ders Türk mizahının kurucusu olarak Teodor Kasab’ı gösterir.",
+  ],
+  "5-vilayet": [
+    "🏛️ Merkez: Hükümet bir karar alır.",
+    "🖨️ Vilayet: Yerel gazete kararı basar.",
+    "📖 Okur: Taşradaki okur gelişmeyi öğrenir.",
+    "Vilayet gazeteleri hükümet kararlarını taşraya duyurur.",
+  ],
+  "5-mithat": [
+    "🗺️ Harita: Ada Rusçuk’u işaretler.",
+    "📰 Baskı: Tuna gazetesinin burada çıktığını görür.",
+    "👤 Bağ: Gazeteyi Mithat Paşa ile eşleştirir.",
+    "Tuna’nın yayın yeri Rusçuk’tur.",
+  ],
+  "5-x-vilayet": [
+    "📄 Sayfa: Ada Lübnan gazetesini açar.",
+    "🔤 Dil: Arapça bölümü bulur.",
+    "📖 Karşılaştırma: Fransızca bölümü de işaretler.",
+    "Lübnan gazetesi Arapça ve Fransızca çıktı.",
+  ],
+  "5-bulletin": [
+    "📍 Yer: Ada Türkiye’de çıkan ilk gazeteyi arar.",
+    "🏛️ Kurum: Fransız elçiliğine ulaşır.",
+    "📰 Bulgu: Karşısına Bulletin des Nouvelles çıkar.",
+    "Türkiye’de çıkmak ile Türkçe çıkmak farklı ölçütlerdir.",
+  ],
+  "5-blacque": [
+    "⚓ İzmir: Ada Blacque’ın yayınını inceler.",
+    "🗞️ Ad: Le Spectateur Oriental başlığını okur.",
+    "🏛️ Ayrım: Gazetenin Fransız elçiliğine bağlı olmadığını öğrenir.",
+    "Elçilikten bağımsız Fransızca örnek İzmir’dedir.",
+  ],
+  "5-x-fransizca": [
+    "🏛️ Elçilik: Ada Fransızca gazete arşivine girer.",
+    "📜 Başlık: Gazette Française de Constantinople’ı seçer.",
+    "✍️ Yayıncı: Elçi Aubert-Dubayet adını kaydeder.",
+    "Aubert-Dubayet’yi Gazette Française ile eşleştir.",
+  ],
+  "5-moniteur": [
+    "📰 İki gazete: Ada Takvim-i Vakayi ile Le Moniteur Ottoman’ı açar.",
+    "🔎 Metin: İçerikler birebir örtüşmez.",
+    "🏛️ Görüş: Fransızca yayın da hükümetin görüşünü yansıtır.",
+    "Ortak görüş doğrudan çeviri anlamına gelmez.",
+  ],
+};

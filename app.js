@@ -1,4 +1,5 @@
 import * as S from './store.js';
+import mediaStories from './courses/medya-tarihi/hikayeler/index.js';
 
 // Etkin dersin içeriği; ders değişince syncCourse() ile yenilenir.
 let units, allCards, cardById;
@@ -200,6 +201,25 @@ function exampleBox(card, { compact = false } = {}) {
     })));
 }
 
+function mediaStory(card) {
+  if (S.course.id !== 'medya-tarihi') return null;
+  const entry = mediaStories[card.id];
+  if (!entry) return null;
+  const frames = entry.slice(0, 3).map((scene, i) => {
+    const split = scene.indexOf(': ');
+    const [icon, ...label] = scene.slice(0, split).split(' ');
+    return h('li', {},
+      h('h3', {}, h('span', { 'aria-hidden': 'true' }, icon), ' ', (i + 1) + '. ', label.join(' ')),
+      h('p', {}, rich(scene.slice(split + 2))));
+  });
+  return h('details', { class: 'media-story' },
+    h('summary', {}, 'Hikâyeyle öğren'),
+    h('div', { class: 'media-frames' },
+      h('p', { class: 'media-note' }, 'Ders bilgileriyle kurgulanmış sahneler'),
+      h('ol', { role: 'list' }, frames),
+      h('p', { class: 'media-tip' }, h('strong', {}, 'Sınavda ayırt et'), h('br'), entry[3])));
+}
+
 function storyView(card, { onNext, nextLabel = 'Anladım →' } = {}) {
   const u = unitOf(card.unit);
   const lines = card.s.map((l, k) => h('li', { style: { animationDelay: `${k * 0.35}s` } }, rich(l)));
@@ -211,6 +231,7 @@ function storyView(card, { onNext, nextLabel = 'Anladım →' } = {}) {
     exampleBox(card),
     card.h && h('p', { class: 'hook' }, h('span', { 'aria-hidden': 'true' }, '🧠 '), h('strong', {}, 'Hafıza ipucu: '), card.h),
     glossBox(card.t, ...card.s, card.h),
+    mediaStory(card),
     h('div', { class: 'row' },
       listenBtn([card.t, ...card.s, ...(card.x || []).map(x => `Örnek: ${x.replace(/^[✅❌]\s*/, '')}`), card.h ? `Hafıza ipucu: ${card.h}` : ''].filter(Boolean), () => [null, ...lines]),
       pdfA(card.unit, card.p, `📄 Kaynak s. ${card.p}`),

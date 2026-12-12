@@ -1,0 +1,117 @@
+// Kart kimliği, üç sahne ve sınav ipucu.
+export default {
+  "11-fuze": [
+    "📚 Arşiv: Ada internetin kökeniyle ilgili yorumları okur.",
+    "📆 Dönem: Platt’ın anlatısını Soğuk Savaş bölümünde bulur.",
+    "🏷️ Ad: Dersin erken ağ örneğini SAGE olarak kaydeder.",
+    "Platt’ın tarihsel anlatısındaki erken ağ SAGE’dir.",
+  ],
+  "11-yayilma": [
+    "🌍 Harita: Ada ilk ağların yayılımını karşılaştırır.",
+    "🔎 İz: BITNET ve UUCP’nin izini sürer.",
+    "📊 Fark: Dersin anlattığı dönemde ikisi de internetten hızlı yayılır.",
+    "Erken yayılım sorusunda BITNET ile UUCP birlikte anılır.",
+  ],
+  "11-minitel": [
+    "🇫🇷 Fransa: Ada eski bir terminal görür.",
+    "⌨️ Ekran: Minitel adını okur.",
+    "🏢 Sağlayıcı: 1982 kaydında France Telecom’u bulur.",
+    "Minitel hizmet, France Telecom sağlayıcıdır.",
+  ],
+  "11-eposta": [
+    "⌨️ Yazı: Bir araştırmacı kısa bir mesaj yazar.",
+    "📨 Gönderim: Mesajı ARPANET üzerinden yollar.",
+    "📥 Alıcı: Meslektaşı elektronik postayı okur.",
+    "ARPANET’in başlıca iletişim biçimi e-postaydı.",
+  ],
+  "11-www": [
+    "📄 Belge: Ada bir web sayfasını açar.",
+    "🔗 Bağlantı: Bağlantıya basınca başka belgeye geçer.",
+    "📚 Köken: Bu düzenin tasarımını 1989’da Tim Berners-Lee ile eşleştirir.",
+    "Berners-Lee’nin tasarımı World Wide Web’dir.",
+  ],
+  "11-bbs": [
+    "👥 Grup: Benzer ilgi alanları olan öğrenciler bir araya gelir.",
+    "📰 Paylaşım: İçlerinden biri gruba haber gönderir.",
+    "💻 Ağ: Ada bu örneğin 1980’deki karşılığını Usenet News’te bulur.",
+    "Usenet News ilgi grupları arasında haber taşır.",
+  ],
+  "11-1995": [
+    "📅 Ayrım: Ada ilk ağlarla kitlesel kullanımı ayrı inceler.",
+    "🌐 Tarayıcı: Internet Explorer’ın ortaya çıktığı yılı bulur.",
+    "👥 Yorum: Castells’in çoğu insan için başlangıç dediği yıl da 1995’tir.",
+    "1995 kitlesel deneyime ilişkin bir yorumdur.",
+  ],
+  "11-yahoo": [
+    "🔎 Arama: Ada bir konu için arama yapar.",
+    "📃 Sonuç: Birçok sayfa arasından bazıları üstte görünür.",
+    "📊 Sıra: Google’ın sıralama yeniliğini PageRank adıyla öğrenir.",
+    "PageRank sonuçları sıralamayla ilgilidir.",
+  ],
+  "11-motor1": [
+    "🔍 Sözcük: Ada başlıkta geçmeyen bir kelime arar.",
+    "📄 Metin: Kelime sayfanın ortasında bulunur.",
+    "💻 Araç: Bu tam metin aramasını WebCrawler ile eşleştirir.",
+    "WebCrawler başlığın ötesinde metni tarar.",
+  ],
+  "11-motor2": [
+    "⌨️ Giriş: Ada arama kutusuna gündelik bir soru yazar.",
+    "💬 Dil: Anahtar sözcük yerine tam cümle kullanır.",
+    "🔍 Eşleşme: Dersin doğal dil örneği Altavista’dır.",
+    "Doğal dil aramasını tam metin aramasından ayır.",
+  ],
+  "11-50m": [
+    "📊 Hedef: Ada üç araç için aynı hedefi belirler. Hedef 50 milyon kişidir.",
+    "📻 Kıyas: Ders tablosunda radyo 30, televizyon 13 yıl alır.",
+    "🌐 Sonuç: İnternet dört yılda hedefe varır.",
+    "Karşılaştırmada kitle aynı, geçen süre farklıdır.",
+  ],
+  "11-web": [
+    "✍️ Taslak: Ada bir yazı hazırlar.",
+    "🖥️ Yayın: Yazıyı kendi sitesinde doğrudan paylaşır.",
+    "👁️ Okur: Metin bir gazete editöründen geçmeden okunur.",
+    "Örnekte eşik bekçisi olan editör aradan çıkar.",
+  ],
+  "11-email": [
+    "📢 Seçim: Ada bütün sınıfa duyuru yapmak istemez.",
+    "📧 Adres: Yalnız ilgili kişinin adresini seçer.",
+    "📥 Teslim: Mesaj seçilen kutuya gider.",
+    "Belirli adrese doğrudan gönderim nokta atışı iletişimdir.",
+  ],
+  "11-web2": [
+    "📄 Okuma: Ada önce yalnız haber okur.",
+    "💬 Katılım: Sonra yorumunu yayımlar.",
+    "🔄 Etkileşim: Başka okurlar ona yanıt verir.",
+    "Web 2.0’da okur da içerik üretir.",
+  ],
+  "11-genc": [
+    "📋 Araştırma: Ada 12 ile 17 yaş grubunun tablosunu açar.",
+    "📅 Sıklık: Her gün çevrimiçi olanları ayırır.",
+    "📊 Pay: Bu satırda yüzde 63 görür.",
+    "Dersin araştırmasında günlük kullanım ile genel erişim farklıdır.",
+  ],
+  "11-araclar": [
+    "✍️ Yazı: Ada günlüğünü blogda paylaşır.",
+    "🎧 Ses: Aynı konuyu podcast olarak kaydeder.",
+    "💬 Tartışma: Dinleyiciler forumda görüş alışverişi yapar.",
+    "Aracı ayırmak için yapılan işe bak.",
+  ],
+  "11-ag": [
+    "📄 Profil: Ada özgeçmişini hazırlar.",
+    "💼 Ağ: LinkedIn’e yükleyip iş bağlantısı kurar.",
+    "🔍 Benzerleri: Xing ve Coroflot’u aynı grupta bulur.",
+    "Profesyonel ağın belirgin amacı iş bağlantısıdır.",
+  ],
+  "11-podcast": [
+    "🎙️ Kayıt: Bir program kaydedilir.",
+    "📲 Abonelik: Ada yeni bölümü telefonuna alır.",
+    "🎧 Dinleme: Akşam istediği anda kaydı açar.",
+    "Ders podcast kullanımının başlangıcını 2004’e yerleştirir.",
+  ],
+  "11-mikro": [
+    "📱 Taslak: Ada eski Twitter örneği için kısa metin yazar.",
+    "🔢 Sayaç: Metin 143 karakter tutar.",
+    "✂️ Düzenleme: Üç karakter silince dönemin sınırına iner.",
+    "Eski örnekte sınır 140 karakterdir.",
+  ],
+};

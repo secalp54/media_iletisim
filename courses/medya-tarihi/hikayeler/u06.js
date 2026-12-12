@@ -1,0 +1,117 @@
+// Kart kimliği, üç sahne ve sınav ipucu.
+export default {
+  "6-baslangic": [
+    "📜 Dönem: Ada Cumhuriyet’in ilk yıllarını inceler.",
+    "🗞️ Tartışma: Saltanat ve hilafeti savunan yazılarla karşılaşır.",
+    "⚖️ Sonuç: Basın sınırlamalarını rejimin yerleşme süreciyle birlikte okur.",
+    "Ders sınırlamaları yeni rejim tartışmalarıyla ilişkilendirir.",
+  ],
+  "6-takrir": [
+    "📅 Başlangıç: Ada 1925’i takvimde işaretler.",
+    "📜 Kanun: Takrir-i Sükûn bu tarihte yürürlüğe girer.",
+    "🗓️ Son: 1929’da kaldırılınca çizgiyi bitirir.",
+    "1925 başlangıç, 1929 kaldırılış yılıdır.",
+  ],
+  "6-peker": [
+    "📰 Arşiv: Ada İstanbul basını hakkındaki tartışmayı okur.",
+    "💬 İfade: Yılan yuvaları benzetmesini işaretler.",
+    "👤 Kaynak: Bu sözün Recep Peker’e ait olduğunu görür.",
+    "Basına yönelik bu benzetme Peker’in görüşüdür.",
+  ],
+  "6-matbuat": [
+    "📜 Karar: Hükümet bir gazeteyi kapatır.",
+    "⚖️ Arama: Ada dosyada yargı kararı arar.",
+    "🔎 Yetki: 1931 düzenlemesinin hükümete verdiği yetkiyi fark eder.",
+    "1931 örneğinde kapatma için yargı kararı aranmaması belirleyicidir.",
+  ],
+  "6-x-1931": [
+    "📝 Kadro: Gazete yönetimi çalışanları listeler.",
+    "📷 Ek: Fotoğrafçı ve ressamların adları da girer.",
+    "📨 Bildirim: Liste hükümete gönderilir.",
+    "Bildirim yalnız yazarları değil diğer çalışanları da kapsar.",
+  ],
+  "6-ataturk": [
+    "📰 Haber: Okur yanlış bir yazı görür.",
+    "✍️ Yanıt: Başka bir yazar yanlışı belgelerle düzeltir.",
+    "📖 Sonuç: Okur iki görüşü karşılaştırabilir.",
+    "Atatürk’ün yaklaşımında basın özgürlüğünün zararını yine basın özgürlüğü giderir.",
+  ],
+  "6-cumhuriyet": [
+    "📆 Arşiv: Ada 1924 dosyasını açar.",
+    "🗞️ Nüsha: Cumhuriyet gazetesinin kuruluşuna ulaşır.",
+    "✍️ Kurucu: Yunus Nadi’yi kaydeder.",
+    "Cumhuriyet gazetesini Yunus Nadi kurdu.",
+  ],
+  "6-tan": [
+    "📰 Başlık: Ada Tan gazetesini araştırır.",
+    "📅 Tarih: 1935 kuruluş kaydını seçer.",
+    "🏦 Kurum: Kurucu olarak İş Bankasını bulur.",
+    "Tan’ın kuruluşunda aranan cevap bir bankadır.",
+  ],
+  "6-x-kadro": [
+    "📈 Sermaye: Cumhuriyet sermayesini artırır.",
+    "🪙 Pay: Zekeriya Sertel artışa katılamaz.",
+    "🧳 Sonuç: Gazeteden ayrılır.",
+    "Sertel’in ayrılışında sermaye artışı belirleyicidir.",
+  ],
+  "6-ulus": [
+    "📄 Yazı: Ada Hatay üzerine başyazıyı açar.",
+    "✍️ İmza: Vakit’te Asım Us adını görür.",
+    "🔍 Yazar: Ders kaydı yazının Atatürk’e ait olduğunu açıklar.",
+    "Vakit’teki bu yazıda imza Asım Us’a aittir.",
+  ],
+  "6-x-adzinciri": [
+    "📰 İlk yayın: Ada Zaman’ı rafa koyar.",
+    "🔄 Değişim: Yerini Açık Söz alır.",
+    "🏷️ Yeni ad: Açık Söz 1937’de Son Telgraf olur.",
+    "Zaman ile Son Telgraf arasındaki ad Açık Söz’dür.",
+  ],
+  "6-dergi": [
+    "📚 Raf: Ada 1932 yayınlarını ayırır.",
+    "📖 Okuma: Kadro’daki fikir tartışmalarını inceler.",
+    "🏷️ Tür: Dergiyi düşünce yayınlarına yerleştirir.",
+    "Kadro bir düşünce dergisidir.",
+  ],
+  "6-1938": [
+    "📝 Eski yol: Yayıncı gazete için bildirim hazırlar.",
+    "📅 Değişim: 1938 düzenlemesini okur.",
+    "📜 Yeni yol: Artık ruhsat alması gerektiğini görür.",
+    "Bildirimden ruhsatnameye geçiş 1938’dedir.",
+  ],
+  "6-yasak": [
+    "📨 Kaynak: Editör dış haberi resmî kaynaktan alır.",
+    "📰 Sayfa: Haberi tek sütuna sığdırır.",
+    "🔠 Başlık: Başlığı 12 puntoyu aşmadan dizer.",
+    "Savaş dönemi dış haberinde resmî kaynak, tek sütun ve en çok 12 punto aranır.",
+  ],
+  "6-x-savas": [
+    "🧳 Yol: Türk gazeteciler geziye çıkar.",
+    "🇫🇷 Varış: Fransa’daki cepheyi görürler.",
+    "🗺️ Not: Ada Şubat 1940 gezisini Maginot ile eşleştirir.",
+    "Gazetecilerin ziyaret ettiği Fransız cephesi Maginot’dur.",
+  ],
+  "6-savas": [
+    "📰 İnceleme: Ada savaş yıllarının gazetelerini karşılaştırır.",
+    "🔎 Niteleme: Dersteki Alman yanlısı ifadesini bulur.",
+    "📋 Eşleşme: Bu nitelemeyi Cumhuriyet’in o dönemine yazar.",
+    "Cumhuriyet hakkındaki bu değerlendirme savaş dönemiyle sınırlıdır.",
+  ],
+  "6-x-sonra": [
+    "📚 Yaşam: Ada Yunus Nadi’nin yaşam çizelgesini izler.",
+    "📍 Yer: Son durakta Cenevre’yi bulur.",
+    "📅 Tarih: Ölüm kaydına 28 Haziran 1945 yazar.",
+    "Yunus Nadi’nin son durağı Cenevre’dir.",
+  ],
+  "6-hurriyet": [
+    "📰 Sayı: Ada Hürriyet’in ilk sayısını inceler.",
+    "📅 Yıl: Arşivde 1948’i bulur.",
+    "👤 Kurucu: Sedat Simavi’yi kuruluş kaydına ekler.",
+    "Hürriyet’i Sedat Simavi ile eşleştir.",
+  ],
+  "6-dp": [
+    "🗓️ Dönem: Ada 1946 ile 1950 arasını seçer.",
+    "📰 Gazete: Ahmet Emin Yalman’ın Vatan gazetesini okur.",
+    "🔍 Bağ: Dönemin DP ile ilişkilendirilen yayınını bulur.",
+    "Ders bu dönemde Vatan’ı DP’nin yayın organı sayar.",
+  ],
+};

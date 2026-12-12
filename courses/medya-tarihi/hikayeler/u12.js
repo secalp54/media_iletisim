@@ -1,0 +1,105 @@
+// Kart kimliği, üç sahne ve sınav ipucu.
+export default {
+  "12-ticari": [
+    "🏙️ Kent: Şehir büyürken okuma bilenlerin sayısı artar.",
+    "🖨️ Baskı: Gelişen tekniklerle daha çok gazete basılır.",
+    "🏢 İşletme: Yayıncı büyüyen pazarda büyük bir şirkete dönüşür.",
+    "Ticari büyümeyle sonraki holding dönemini ayır.",
+  ],
+  "12-gazeteci": [
+    "✍️ Yazı: Başyazar gazetenin ilk yazısını hazırlar.",
+    "📰 Künye: Ada gazetenin sahibine bakar.",
+    "👤 Eşleşme: İki yerde de aynı ismi görür.",
+    "1948 öncesi örnekte gazete sahibi çoğunlukla gazetecilikten yetişir.",
+  ],
+  "12-1990": [
+    "📺 Kanallar: Ada Kanal D ile Star TV’yi listeler.",
+    "📋 Ortaklar: ATV ve Show TV’yi ekler.",
+    "🪙 Plan: Dört kanalın reklamları ortak havuzda toplama kararını okur.",
+    "Reklam havuzu ortak sahiplik anlamına gelmez.",
+  ],
+  "12-neden": [
+    "📉 Bilanço: Ada az kazandıran bir medya işletmesi görür.",
+    "🏢 Grup: Sahibinin başka işletmeleri de vardır.",
+    "🔍 Yorum: Tekinalp’in açıklamasında bu işletmeleri güvenceye alma amacı öne çıkar.",
+    "Tekinalp doğrudan kâr dışındaki çıkarları da vurgular.",
+  ],
+  "12-2002": [
+    "📜 Eski kural: Ada medya patronlarına yönelik yasakları listeler.",
+    "📅 Değişim: Dersteki 2002 düzenlemesini okur.",
+    "📝 Fark: Devlet ihaleleri ve borsaya giriş yasağını kaldırılanlar arasına yazar.",
+    "Dersin 2002 örneğinde ihale ve borsa birlikte geçer.",
+  ],
+  "12-bilgin": [
+    "📅 Karşılaştırma: Ada 2006 ve 2008 tablolarını açar.",
+    "🔍 Değişim: Ciner yerine sonraki listede Çalık görünür.",
+    "📋 Sonuç: 2008 için Doğan, Çalık ve Karamehmet’i işaretler.",
+    "Grup listesinde hangi yılın sorulduğunu kontrol et.",
+  ],
+  "12-dogan": [
+    "🚚 İlk işler: Aydın Doğan taşımacılık ve araç bayiliği yapar.",
+    "📰 Yeni alan: Gazetecilik dışından medya sektörüne girer.",
+    "🏢 Büyüme: Farklı yayınlar bir holding çatısında buluşur.",
+    "Ders ilk büyük medya holdingleşmesini Aydın Doğan’a bağlar.",
+  ],
+  "12-cukurova": [
+    "🧵 Başlangıç: Çukurova’nın sanayi serüveni bir iplik fabrikasıyla başlar.",
+    "🏦 Banka: Grup daha sonra bankacılığa da girer.",
+    "📰 Sonuç: Dersteki İnterbank borcu yüzünden TMSF grubun medya şirketlerine el koyar.",
+    "Banka İnterbank, işlemi yapan kurum TMSF’dir.",
+  ],
+  "12-dogus": [
+    "📺 Ortaklık: Doğuş ve Doğan birlikte Kanal D’yi kurar.",
+    "🤝 Ayrılık: Doğuş hisselerini Doğan’a devreder.",
+    "📡 Satın alma: Doğuş daha sonra NTV’yi Cavit Çağlar’dan alır.",
+    "NTV devrinde Çağlar satıcı, Doğuş alıcıdır.",
+  ],
+  "12-ihlas": [
+    "🗞️ Gazete: Enver Ören’in kurduğu Hakikat zamanla Türkiye Gazetesi adını alır.",
+    "🇯🇵 Yolculuk: Ören Japonya’da Asahi Shimbun’un abonelik sistemiyle tanışır.",
+    "📬 Dönüş: Bu modeli kendi gazetesinde uygular.",
+    "Aktarılan şey gazetenin abonelik sistemidir.",
+  ],
+  "12-kanal7": [
+    "📡 Başlangıç: Kanal 7 yayına girer.",
+    "🏢 Şirket: Ada ilk dönemde sahip olarak Hayat Görsel Yayıncılığı bulur.",
+    "👤 Görev: Yönetim kurulu başkanı satırında ise Recai Kutan yazar.",
+    "Recai Kutan ilk dönem yönetim kurulu başkanıdır.",
+  ],
+  "12-turkuvaz": [
+    "📰 Basın: Ada Sabah gazetesini seçer.",
+    "📺 Televizyon: Yanına ATV’yi koyar.",
+    "🏢 Sahiplik: Ders tablosunda ikisini Turkuvaz çatısında bulur.",
+    "Sabah ve ATV aynı grubun farklı mecralarıdır.",
+  ],
+  "12-ciner": [
+    "🎥 Kuruluş: Show TV 1991’de kurulur.",
+    "📡 Yayın: İlk programı ertesi yıl Paris’ten izleyiciye ulaşır.",
+    "📺 Sıra: Ada yayın çizelgesinde Show TV’yi Star 1’in arkasına koyar.",
+    "Show TV Paris’ten yayın yaparken Star 1 Almanya üzerinden geldi.",
+  ],
+  "12-albayrak": [
+    "🏗️ İlk alan: Albayrak Grubu inşaat işleriyle başlar.",
+    "🗞️ Basın: Yeni Şafak’ı satın alarak medyaya girer.",
+    "📺 Televizyon: Sonraki adımda ATR televizyonunu kurar.",
+    "Albayrak’ın basına girişinde Yeni Şafak öne çıkar.",
+  ],
+  "12-star": [
+    "📢 İhale: TMSF 2006’da ihaleye çıkar.",
+    "🪙 Ödeme: Ali Özmen Safa sekiz milyon dolar öder.",
+    "📰 Devir: Star Gazetesi ile Kanal 24 adını alır.",
+    "Bu ihale Star gazetesiyle ilgilidir.",
+  ],
+  "12-demiroren": [
+    "📰 Satış: Doğan iki gazetesini satışa çıkarır.",
+    "🤝 Devir: DK Gazetecilik Vatan ve Milliyet’i alır.",
+    "📆 Sonuç: Ada bu devri Demirören’in 2011’deki medya girişine bağlar.",
+    "Demirören’in medya girişindeki ikili Vatan ve Milliyet’tir.",
+  ],
+  "12-mng": [
+    "🏗️ Başlangıç: MNG önce inşaat alanında çalışır.",
+    "📺 Giriş: TV8 ile medya sektörüne adım atar.",
+    "🤝 Satış: 2013’te TV8 Acun Medya’ya geçer.",
+    "TV8’in 2013 devrinde alıcı Acun Medya’dır.",
+  ],
+};
