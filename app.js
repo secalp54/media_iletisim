@@ -8,6 +8,24 @@ import gazetecilikStories from './courses/temel-gazetecilik/hikayeler.js';
 import sosyolojiStories from './courses/sosyoloji/hikayeler.js';
 import insanKaynaklariStories from './courses/insan-kaynaklari/hikayeler.js';
 
+import prose0 from './courses/medya-tarihi/oykuler.js';
+import prose1 from './courses/turk-dili/oykuler.js';
+import prose2 from './courses/inkilap-tarihi/oykuler.js';
+import prose3 from './courses/iletisime-giris/oykuler.js';
+import prose4 from './courses/temel-gazetecilik/oykuler.js';
+import prose5 from './courses/sosyoloji/oykuler.js';
+import prose6 from './courses/insan-kaynaklari/oykuler.js';
+
+const proseByCourse = {
+  'medya-tarihi': prose0,
+  'turk-dili': prose1,
+  'inkilap-tarihi': prose2,
+  'iletisime-giris': prose3,
+  'temel-gazetecilik': prose4,
+  'sosyoloji': prose5,
+  'insan-kaynaklari': prose6,
+};
+
 const storiesByCourse = {
   'medya-tarihi': mediaStories,
   'turk-dili': turkDiliStories,
@@ -221,7 +239,8 @@ function exampleBox(card, { compact = false } = {}) {
 function mediaStory(card) {
   const entry = storiesByCourse[S.course.id]?.[card.id];
   if (!entry) return null;
-  const frames = entry.slice(0, 3).map((scene, i) => {
+  const paragraphs = proseByCourse[S.course.id]?.[card.id];
+  const frames = paragraphs ? null : entry.slice(0, 3).map((scene, i) => {
     const split = scene.indexOf(': ');
     const [icon, ...label] = scene.slice(0, split).split(' ');
     return h('li', {},
@@ -231,8 +250,10 @@ function mediaStory(card) {
   return h('details', { class: 'media-story' },
     h('summary', {}, 'Hikâyeyle öğren'),
     h('div', { class: 'media-frames' },
-      h('p', { class: 'media-note' }, 'Ders bilgileriyle kurgulanmış sahneler'),
-      h('ol', { role: 'list' }, frames),
+      h('p', { class: 'media-note' }, 'Ders bilgileriyle kurgulanmış öykü'),
+      paragraphs
+        ? h('div', { class: 'media-prose' }, paragraphs.map(text => h('p', {}, text)))
+        : h('ol', { role: 'list' }, frames),
       h('p', { class: 'media-tip' }, h('strong', {}, 'Sınavda ayırt et'), h('br'), entry[3])));
 }
 

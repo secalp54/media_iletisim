@@ -354,3 +354,4 @@ a.stat:hover { border-color: var(--muted); }
   .media-story { margin-inline: -.55rem; }
   .media-frames { padding: .7rem; }
 }
+.media-frames .media-prose p { margin: .9em 0; font-size: 1.05rem; line-height: max(1.75, var(--lh)); text-align: left; }
