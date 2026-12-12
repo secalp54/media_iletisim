@@ -1,6 +1,23 @@
 import * as S from './store.js';
 import mediaStories from './courses/medya-tarihi/hikayeler/index.js';
 
+import turkDiliStories from './courses/turk-dili/hikayeler.js';
+import inkilapStories from './courses/inkilap-tarihi/hikayeler.js';
+import iletisimStories from './courses/iletisime-giris/hikayeler.js';
+import gazetecilikStories from './courses/temel-gazetecilik/hikayeler.js';
+import sosyolojiStories from './courses/sosyoloji/hikayeler.js';
+import insanKaynaklariStories from './courses/insan-kaynaklari/hikayeler.js';
+
+const storiesByCourse = {
+  'medya-tarihi': mediaStories,
+  'turk-dili': turkDiliStories,
+  'inkilap-tarihi': inkilapStories,
+  'iletisime-giris': iletisimStories,
+  'temel-gazetecilik': gazetecilikStories,
+  'sosyoloji': sosyolojiStories,
+  'insan-kaynaklari': insanKaynaklariStories,
+};
+
 // Etkin dersin içeriği; ders değişince syncCourse() ile yenilenir.
 let units, allCards, cardById;
 const syncCourse = () => { ({ units, allCards, cardById } = S); document.title = `Final Kampı · ${S.course.title}`; };
@@ -202,8 +219,7 @@ function exampleBox(card, { compact = false } = {}) {
 }
 
 function mediaStory(card) {
-  if (S.course.id !== 'medya-tarihi') return null;
-  const entry = mediaStories[card.id];
+  const entry = storiesByCourse[S.course.id]?.[card.id];
   if (!entry) return null;
   const frames = entry.slice(0, 3).map((scene, i) => {
     const split = scene.indexOf(': ');
@@ -665,6 +681,10 @@ function unitExam(n) {
 }
 
 function cardPage(id) {
+  // Tarayıcı, kart adresindeki Türkçe harfleri yüzde kodlamasıyla iletir.
+  if (id?.includes('%')) {
+    try { id = decodeURIComponent(id); } catch { return home(); }
+  }
   const c = cardById[id];
   if (!c) return home();
   const u = unitOf(c.unit);
