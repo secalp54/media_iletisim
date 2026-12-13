@@ -828,6 +828,7 @@ function settingsPage() {
       h('input', { type: 'radio', name: key, value: v, checked: String(s[key]) === String(v), onchange: () => set(key, typeof s[key] === 'number' ? Number(v) : v) }), h('span', {}, label))));
   page(h('a', { class: 'back', href: '#/' }, '← Ana sayfa'),
     h('h1', { tabindex: -1 }, '⚙️ Ayarlar'),
+    h('p', { class: 'muted', id: 'release' }, 'Sürüm ' + (new URL(import.meta.url).searchParams.get('v') || 'yerel')),
     h('section', { class: 'panel' },
       h('label', { class: 'field' }, h('span', {}, 'Adın'), h('input', { type: 'text', value: S.state.name, maxlength: 30, oninput: e => { S.state.name = e.target.value; S.save(); } })),
       h('label', { class: 'field' }, h('span', {}, 'Final sınav tarihi'), h('input', { type: 'date', value: s.examDate, onchange: e => set('examDate', e.target.value) })),

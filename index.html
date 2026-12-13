@@ -8,8 +8,173 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.js"></script>
+  <script>
+    // Tüm modülleri aynı sürümle yükle. Sürüm sorgusu başarısızsa bu sayfanın sürümünü kullan.
+    (async () => {
+      let version = '2026.12.13-1357';
+      try {
+        const response = await fetch('./version.json?t=' + Date.now(), {
+          cache: 'no-store', signal: AbortSignal.timeout(3500)
+        });
+        if (response.ok) {
+          const info = await response.json();
+          if (typeof info.version === 'string' && /^[0-9a-z.-]{1,40}$/i.test(info.version)) version = info.version;
+        }
+      } catch {}
+      const suffix = '?v=' + version;
+      const style = document.createElement('link');
+      style.rel = 'stylesheet';
+      style.href = './style.css' + suffix;
+      document.head.append(style);
+      // Yayın listesi git ls-files '*.js' ile eşleşir.
+      const files = [
+        "app.js",
+        "courses.js",
+        "courses/iletisime-giris/hikayeler.js",
+        "courses/iletisime-giris/index.js",
+        "courses/iletisime-giris/oykuler.js",
+        "courses/iletisime-giris/u01.js",
+        "courses/iletisime-giris/u02.js",
+        "courses/iletisime-giris/u03.js",
+        "courses/iletisime-giris/u04.js",
+        "courses/iletisime-giris/u05.js",
+        "courses/iletisime-giris/u06.js",
+        "courses/iletisime-giris/u07.js",
+        "courses/iletisime-giris/u08.js",
+        "courses/iletisime-giris/u09.js",
+        "courses/iletisime-giris/u10.js",
+        "courses/iletisime-giris/u11.js",
+        "courses/iletisime-giris/u12.js",
+        "courses/iletisime-giris/u13.js",
+        "courses/iletisime-giris/u14.js",
+        "courses/inkilap-tarihi/glossary.js",
+        "courses/inkilap-tarihi/hikayeler.js",
+        "courses/inkilap-tarihi/index.js",
+        "courses/inkilap-tarihi/oykuler.js",
+        "courses/inkilap-tarihi/u01.js",
+        "courses/inkilap-tarihi/u02.js",
+        "courses/inkilap-tarihi/u03.js",
+        "courses/inkilap-tarihi/u04.js",
+        "courses/inkilap-tarihi/u05.js",
+        "courses/inkilap-tarihi/u06.js",
+        "courses/inkilap-tarihi/u07.js",
+        "courses/inkilap-tarihi/u08.js",
+        "courses/inkilap-tarihi/u09.js",
+        "courses/inkilap-tarihi/u10.js",
+        "courses/inkilap-tarihi/u11.js",
+        "courses/inkilap-tarihi/u12.js",
+        "courses/inkilap-tarihi/u13.js",
+        "courses/inkilap-tarihi/u14.js",
+        "courses/insan-kaynaklari/hikayeler.js",
+        "courses/insan-kaynaklari/index.js",
+        "courses/insan-kaynaklari/oykuler.js",
+        "courses/insan-kaynaklari/u01.js",
+        "courses/insan-kaynaklari/u02.js",
+        "courses/insan-kaynaklari/u03.js",
+        "courses/insan-kaynaklari/u04.js",
+        "courses/insan-kaynaklari/u05.js",
+        "courses/insan-kaynaklari/u06.js",
+        "courses/insan-kaynaklari/u07.js",
+        "courses/insan-kaynaklari/u08.js",
+        "courses/insan-kaynaklari/u09.js",
+        "courses/insan-kaynaklari/u10.js",
+        "courses/insan-kaynaklari/u11.js",
+        "courses/insan-kaynaklari/u12.js",
+        "courses/insan-kaynaklari/u13.js",
+        "courses/insan-kaynaklari/u14.js",
+        "courses/medya-tarihi/details.js",
+        "courses/medya-tarihi/extra.js",
+        "courses/medya-tarihi/glossary.js",
+        "courses/medya-tarihi/hikayeler/index.js",
+        "courses/medya-tarihi/hikayeler/u01.js",
+        "courses/medya-tarihi/hikayeler/u02.js",
+        "courses/medya-tarihi/hikayeler/u03.js",
+        "courses/medya-tarihi/hikayeler/u04.js",
+        "courses/medya-tarihi/hikayeler/u05.js",
+        "courses/medya-tarihi/hikayeler/u06.js",
+        "courses/medya-tarihi/hikayeler/u07.js",
+        "courses/medya-tarihi/hikayeler/u08.js",
+        "courses/medya-tarihi/hikayeler/u09.js",
+        "courses/medya-tarihi/hikayeler/u10.js",
+        "courses/medya-tarihi/hikayeler/u11.js",
+        "courses/medya-tarihi/hikayeler/u12.js",
+        "courses/medya-tarihi/hikayeler/u13.js",
+        "courses/medya-tarihi/hikayeler/u14.js",
+        "courses/medya-tarihi/index.js",
+        "courses/medya-tarihi/oykuler.js",
+        "courses/medya-tarihi/u08.js",
+        "courses/medya-tarihi/u09.js",
+        "courses/medya-tarihi/u10.js",
+        "courses/medya-tarihi/u11.js",
+        "courses/medya-tarihi/u12.js",
+        "courses/medya-tarihi/u13.js",
+        "courses/medya-tarihi/u14.js",
+        "courses/medya-tarihi/units.js",
+        "courses/sosyoloji/hikayeler.js",
+        "courses/sosyoloji/index.js",
+        "courses/sosyoloji/oykuler.js",
+        "courses/sosyoloji/u01.js",
+        "courses/sosyoloji/u02.js",
+        "courses/sosyoloji/u03.js",
+        "courses/sosyoloji/u04.js",
+        "courses/sosyoloji/u05.js",
+        "courses/sosyoloji/u06.js",
+        "courses/sosyoloji/u07.js",
+        "courses/sosyoloji/u08.js",
+        "courses/sosyoloji/u09.js",
+        "courses/sosyoloji/u10.js",
+        "courses/sosyoloji/u11.js",
+        "courses/sosyoloji/u12.js",
+        "courses/sosyoloji/u13.js",
+        "courses/sosyoloji/u14.js",
+        "courses/temel-gazetecilik/hikayeler.js",
+        "courses/temel-gazetecilik/index.js",
+        "courses/temel-gazetecilik/oykuler.js",
+        "courses/temel-gazetecilik/u01.js",
+        "courses/temel-gazetecilik/u02.js",
+        "courses/temel-gazetecilik/u03.js",
+        "courses/temel-gazetecilik/u04.js",
+        "courses/temel-gazetecilik/u05.js",
+        "courses/temel-gazetecilik/u06.js",
+        "courses/temel-gazetecilik/u07.js",
+        "courses/temel-gazetecilik/u08.js",
+        "courses/temel-gazetecilik/u09.js",
+        "courses/temel-gazetecilik/u10.js",
+        "courses/temel-gazetecilik/u11.js",
+        "courses/temel-gazetecilik/u12.js",
+        "courses/temel-gazetecilik/u13.js",
+        "courses/temel-gazetecilik/u14.js",
+        "courses/turk-dili/glossary.js",
+        "courses/turk-dili/hikayeler.js",
+        "courses/turk-dili/index.js",
+        "courses/turk-dili/oykuler.js",
+        "courses/turk-dili/u01.js",
+        "courses/turk-dili/u02.js",
+        "courses/turk-dili/u03.js",
+        "courses/turk-dili/u04.js",
+        "courses/turk-dili/u05.js",
+        "courses/turk-dili/u06.js",
+        "courses/turk-dili/u07.js",
+        "courses/turk-dili/u08.js",
+        "courses/turk-dili/u09.js",
+        "courses/turk-dili/u10.js",
+        "courses/turk-dili/u11.js",
+        "courses/turk-dili/u12.js",
+        "courses/turk-dili/u13.js",
+        "courses/turk-dili/u14.js",
+        "data.js",
+        "store.js"
+      ];
+      const map = document.createElement('script');
+      map.type = 'importmap';
+      map.textContent = JSON.stringify({
+        imports: Object.fromEntries(files.map(file => ['./' + file, './' + file + suffix]))
+      });
+      document.head.append(map);
+      if (document.readyState === 'loading') await new Promise(done => document.addEventListener('DOMContentLoaded', done, { once: true }));
+      await import('./app.js' + suffix);
+    })();
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">İçeriğe geç</a>
