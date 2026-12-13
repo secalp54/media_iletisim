@@ -165,7 +165,7 @@ export const unit = {
 export const rows = `
 11|3|Kurum|Sosyolojiye göre din öncelikle nedir?|Toplumsal bir kurum|Bir bilim dalı|Bir ekonomi modeli|Bir sanat türü|Din sosyoloji için toplumsal bir kurumdur.
 11|3|Kurum|Dinin sosyolojik açıklaması neyi aramaz?|Dinin hakikatini|Dinin işlevlerini|Dinin kurumlarını|Dinin toplumla ilişkisini|Sosyoloji dinin hakikatini aramaz.
-11|3|Kurum|Bütün dinlerin ortak unsuru olarak hangisi gösterilir?|Ölü gömme ayinleri|Oruç|Hac|Kilise|Ölü gömme ayinleri ortak unsurdur.
+11|3|Kurum|Bütün dinlerin ortak unsuru olarak hangisi gösterilir?|Ölü gömme ayinleri|Zorunlu hac yolculuğu|Belirli bir ayda topluca tutulan oruç|Sabit bir ibadethaneye düzenli katılım|Ölü gömme ayinleri ortak unsurdur.|Merkezî bir din adamları hiyerarşisi
 11|3|Kurum|Sekülerleşmenin sonucu genellikle nedir?|Din ve siyasetin ayrılması|Dinin güçlenmesi|Devletin dinleşmesi|Ailenin dağılması|Sekülerleşme din ve siyasetin ayrılmasıyla sonuçlanır.
 11|3|Türkiye|Cumhuriyet kimliğini tanımlarken hangi konuya özel vurgu yaptı?|Laiklik|Tarikatlar|Monarşi|Feodalizm|Cumhuriyet laikliğe vurgu yaptı.
 11|3|Türkiye|Cumhuriyet yol gösterici olarak neyi benimsedi?|Akıl ve bilimi|Gelenekleri|Tarikatları|Saray kurallarını|Cumhuriyet akıl ve bilimi benimsedi.
@@ -183,7 +183,7 @@ export const rows = `
 11|5|Tür|Kurşun dökme ve büyü yapma hangi inancın görüntüleridir?|Animizm|Monoteizm|Henoteizm|Politeizm|Bunlar animizmin görüntüleridir.
 11|6|Tür|Tanrılı dinler kaça ayrılır?|Üç|İki|Dört|Beş|Tanrılı dinler üçe ayrılır.
 11|6|Tür|Eski Yunan’da Zeus’un tanrıların babası olması hangi inanca örnektir?|Politeizm|Monoteizm|Animizm|Totemizm|Bu çok tanrılılığa örnektir.
-11|6|Tür|Hermes eski Yunan’da hangi alanların tanrısıydı?|Ticaret, icat ve atletizm|Savaş|Deniz|Aşk|Hermes ticaret, icat ve atletizm tanrısıydı.
+11|6|Tür|Hermes eski Yunan’da hangi alanların tanrısıydı?|Ticaret, icat ve atletizm|Savaş, cesaret ve askerî düzen|Deniz, fırtına ve depremler|Hasat, tarım ve toprağın verimi|Hermes ticaret, icat ve atletizm tanrısıydı.|Ocak, aile yuvası ve konukseverlik
 11|6|Tür|Hindu dininde Brahma ve 330 milyon tanrı hangi inanca örnektir?|Henoteizm|Monoteizm|Animizm|Fetişizm|Bu henoteizme örnektir.
 11|6|Tür|Dünyadaki üç büyük tek tanrılı din hangileridir?|Hristiyanlık, Müslümanlık, Musevilik|Budizm, Hinduizm, Şintoizm|Taoizm, Budizm, İslam|Hinduizm, İslam, Musevilik|Üç büyük tek tanrılı din bunlardır.
 11|6|Görev|Sapir’e göre dinin genel görevi nedir?|Gönül rahatlığı sağlamak|Ekonomiyi büyütmek|Savaş çıkarmak|Bilim üretmek|Sapir’e göre din gönül rahatlığı sağlar.

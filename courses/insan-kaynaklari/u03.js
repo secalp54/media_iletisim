@@ -240,7 +240,7 @@ export const rows = `
 3|22|Yöntem|Bir şeyi öğrenmenin en iyi yolu olarak hangisi gösterilir?|Onu bizzat yapmak|Onu izlemek|Onu okumak|Onu dinlemek|Bir şeyi öğrenmenin en iyi yolu onu bizzat yapmaktır.
 3|22|Geleneksel|Geleneksel iş analizinin odak noktası nedir?|İş|Çalışanın kişiliği|Gelecek|Rakipler|Geleneksel iş analizi görev yönelimlidir, odak noktası iştir.
 3|22|Geleneksel|Geleneksel iş analizi neyde yetersiz kalır?|İKY’yi geleceğe hazırlamada|Mevcut işleri tanımlamada|Görevleri listelemede|Kişi-iş uyumunda|Geleneksel iş analizi İKY’yi geleceğe hazırlamada yeterli değildir.
-3|23|Yetkinlik|Yetkinlik modellemede neye odaklanılır?|Çalışanın kendisine|Sadece makineye|Sadece binaya|Sadece maaşa|Bu yaklaşımda kişinin nasıl yaptığı önemlidir, çalışana odaklanılır.
+3|23|Yetkinlik|Yetkinlik modellemede neye odaklanılır?|Çalışanın kendisine|İşyerinin fiziksel büyüklüğüne|Ekipmanın teknik sınıflandırmasına|Ücret bütçelerinin toplu hesaplarına|Bu yaklaşımda kişinin nasıl yaptığı önemlidir, çalışana odaklanılır.|Kurumun yalnız organizasyon şemasındaki kutularına
 3|25|Yetkinlik|Yetkinlik modellemeye hangi kademeden başlanır?|Üst kademeden|Alt kademeden|Orta kademeden|Rastgele|Yetkinlik modellemeye üst kademe yönetiminden başlanır.
 3|25|Yetkinlik|Yetkinlik modelleri kimleri birbirinden ayırt etmeye çalışır?|Üstün performanslıları ortalama olanlardan|Kadınları erkeklerden|Gençleri yaşlılardan|Müşterileri rakiplerden|Yetkinlik modelleri üstün performanslıları ortalamalardan ayırır.
 3|28|Stratejik|Gelecekte var olacak bir iş için gerekli bilgi ve becerileri belirleyen yaklaşım hangisidir?|Stratejik iş analizi|Geleneksel iş analizi|İş basitleştirme|İş rotasyonu|Stratejik iş analizi geleceğin işine odaklanır.

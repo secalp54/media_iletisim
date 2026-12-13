@@ -156,7 +156,7 @@ export const rows = `
 8|4|Türkiye|Türkiye’deki feminist görüşlerin ortak taleplerinden biri nedir?|Kadın sığınma evleri açılması|Okulların kapanması|Göçün durdurulması|Seçimlerin kaldırılması|Sığınma evleri ortak taleptir.
 8|4|Aile|Kapitalist toplumda aile ve ekonomi nasıl görülür?|Ayrı bölgeler olarak|Tek bir bütün olarak|Aynı kurum olarak|Önemsiz olarak|Aile ve ekonomi ayrı bölgeler olarak görülür.
 8|4|Aile|Kapitalizm öncesi dönemde ekonomik üretimin temel birimi nedir?|Aile|Fabrika|Devlet|Banka|Kapitalizm öncesinde temel birim ailedir.
-8|4|Aile|Kapitalizm öncesinde ücret kazanan kimdi?|Bir bütün olarak hane|Sadece baba|Sadece anne|Sadece çocuklar|Ücret kazanan bütün hanedir.
+8|4|Aile|Kapitalizm öncesinde ücret kazanan kimdi?|Bir bütün olarak hane|Emek piyasasında tek başına baba|Hane dışında çalışan ücretli kadınlar|Yalnız çıraklık yapan çocuklar|Ücret kazanan bütün hanedir.|Her üyesi ayrı ücret sözleşmesi kuran bir aile
 8|5|Emek|Sanayinin yükselişiyle kadının evdeki emeği nasıl ele alındı?|Özel emek biçimi olarak|Ücretli emek olarak|Fabrika emeği olarak|Devlet emeği olarak|Kadının ev emeği özel emek olarak görüldü.
 8|5|Emek|Ev kadınının emeği neye hizmet eder?|Emek gücünün yeniden üretimine|Sadece eğlenceye|Devlet bütçesine|İhracata|Ev emeği emek gücünün yeniden üretimine hizmet eder.
 8|5|Emek|Aşağıdakilerden hangisi ev içi emeğe dâhildir?|Ailedeki bireylere duygusal destek|Fabrikada üretim|Borsada işlem|Askerlik|Duygusal destek de ev içi emektir.
@@ -168,7 +168,7 @@ export const rows = `
 8|6|Şener|Şener’e göre hangi anlayış kadınlara faydadan çok zarar getirmiştir?|Kadına iki rolü birden veren anlayış|Kadının eğitimi|Kadının çalışması|Kadının oy hakkı|Şener’e göre iki rolü birden vermek zarar getirmiştir.
 8|6|Şener|Şener’e göre düzenli bir aile ve toplum hayatını ne sağlar?|Kadın ve erkeğin farklı işlerde uzmanlaşması|Kadının hiç çalışmaması|Erkeğin evde kalması|Ailenin dağılması|Farklı işlerde uzmanlaşma düzen sağlar.
 8|6|Kırsal|Tarımsal hayatta kadın mülkiyet açısından nasıldır?|Mülksüz ve sermayesiz|Toprak sahibi|Sermaye sahibi|Banka sahibi|Kadın tarımda mülksüz ve sermayesizdir.
-8|6|Kırsal|Türkiye tarımında gelir kaynakları nelerdir?|Erkeğin mevsimlik işçiliği ve ücretsiz aile emeği|Sadece devlet desteği|Sadece ihracat|Sadece kira geliri|Gelir kaynakları mevsimlik işçilik ve ücretsiz aile emeğidir.
+8|6|Kırsal|Türkiye tarımında gelir kaynakları nelerdir?|Erkeğin mevsimlik işçiliği ve ücretsiz aile emeği|Tarım dışı sermaye ortaklığı ve ücretli kent istihdamı|Yalnız kira gelirleri ve ithalat komisyonu|Yalnız toprak satışı ve ticari kredi faizleri|Gelir kaynakları mevsimlik işçilik ve ücretsiz aile emeğidir.|İhracat teşvikleri ve kentsel gayrimenkul yatırımı
 8|6|Kırsal|Kadın miras yoluyla hak ettiği toprakla ilgili ne yaşar?|Çoğu zaman alamaz|Her zaman alır|İki katını alır|Satmak zorundadır|Kadın çoğu zaman hak ettiği toprağı bile alamaz.
 8|6|Kent|Kent köy kökenli kadın için ne ifade eder?|Bir umut kapısı|Bir hapishane|Bir ceza|Hiçbir şey|Kent köy kadını için bir umut kapısıdır.
 8|6|Kent|İkinci kuşak genç kadınlar kentli gibi yaşamak istediklerinde neyle karşılaşır?|Ailelerinin baskısı ve ekonomik zorluk|Devlet ödülü|Hiçbir engel|Kolay iş bulma|Ekonomik zorluk ve aile baskısıyla karşılaşırlar.

@@ -215,7 +215,7 @@ export const rows = `
 2|8|Weber|Weber sosyolojinin merkezine neyi koyar?|Toplumsal eylemi|Toplumsal olguyu|Üretim ilişkilerini|Doğal seleksiyonu|Weber sosyolojinin merkezine toplumsal eylem ve etkileşimi koyar.
 2|8|Weber|Weber’in pozitivizme bakışı nasıldır?|Eleştireldir|Tamamen destekleyicidir|İlgisizdir|Kurucusudur|Weber pozitivizme eleştirel bakar.
 2|8|Weber|Weber’in toplumsal değişmede birçok faktörün rol oynadığını savunan yaklaşımı nedir?|Çoğulcu, yani plüralist|Tekçi|Ekonomik belirlenimci|Biyolojik|Weber çoğulcu, yani plüralist bir yaklaşım benimser.
-2|8|Weber|Weber’e göre endüstriyel kapitalizmin gelişmesinde ne önemli rol oynamıştır?|Dinsel düşünceler|Sadece savaşlar|Sadece iklim|Sadece nüfus|Weber kapitalizmin gelişmesinde dinsel düşüncelerin önemli rol oynadığını öne sürer.
+2|8|Weber|Weber’e göre endüstriyel kapitalizmin gelişmesinde ne önemli rol oynamıştır?|Dinsel düşünceler|Avrupa’nın iklim koşulları|Yalnız nüfusun bölgelere göre dağılışı|Sadece savaş maliyetlerinin yükselmesi|Weber kapitalizmin gelişmesinde dinsel düşüncelerin önemli rol oynadığını öne sürer.|Tek başına devletlerin dış ticaret düzenlemeleri
 2|8|Weber|Weber’in ideal tiplerinden hangisi modern örgütlerin anlaşılmasına önemli katkı sağlamıştır?|Bürokrasi tipi|Mekanik dayanışma|Üç hal yasası|Ümran|Bürokrasi tipi modern örgütsel yapının anlaşılmasına katkı sağlamıştır.
 2|8|Alman sosyolojisi|Tönnies ve Simmel nasıl bir yaklaşım benimsemiştir?|Hümanist ve anti-pozitivist|Pozitivist ve evrimci|Organizmacı|Çatışmacı ve materyalist|Tönnies ve Simmel hümanist ve anti-pozitivist bir yaklaşım benimsemiştir.
 `;

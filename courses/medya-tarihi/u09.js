@@ -218,21 +218,21 @@ export const unit = {
 
 export const rows = `
 9|3|Gölge oyunu|Sinemadan önce insanların benimsediği iki eğlence aracı hangisidir?|Tiyatro ve gölge oyunu|Radyo ve gazete|Opera ve sirk|Fotoğraf ve resim|Tiyatro Yunan kökenlidir; gölge oyununun kökeni ise tartışmalıdır.
-9|3|Gölge oyunu|Gölge oyununun kökeni hakkında daha güçlü görüş hangisidir?|Asya’dan Batı’ya yayıldığı|Batı’dan Doğu’ya yayıldığı|Afrika’da doğduğu|Yunanistan’da doğduğu|Asya’nın zengin gölge oyunu geleneği bu görüşü güçlendirir.
-9|3|Gölge oyunu|Rivayete göre ilk gölge oyunu hangi ülkede ortaya çıktı?|Çin|Hindistan|Mısır|Yunanistan|İmparator Wu için MÖ 121’de yapıldığı anlatılır.
-9|3|Gölge oyunu|İmparator Wu’ya ölen karısının hayalini perdede gösteren kişi kimdir?|Şav-Wöng|İbni Batuta|Konfüçyüs|Marco Polo|Şav-Wöng perdeye bir kadının gölgesini düşürdü.
+9|3|Gölge oyunu|Gölge oyununun kökeni hakkında daha güçlü görüş hangisidir?|Asya’dan Batı’ya yayıldığı|Batı’dan Asya’ya taşındığı|Orta Avrupa’da gelişip Doğu Akdeniz’e yayıldığı|Sadece Avrupa limanlarında bağımsız geliştiği|Asya’nın zengin gölge oyunu geleneği bu görüşü güçlendirir.|Kuzey Afrika’da doğup Orta Asya’ya taşındığı
+9|3|Gölge oyunu|Rivayete göre ilk gölge oyunu hangi ülkede ortaya çıktı?|Çin|Hindistan|Endonezya|Japonya|İmparator Wu için MÖ 121’de yapıldığı anlatılır.|Kore
+9|3|Gölge oyunu|İmparator Wu’ya ölen karısının hayalini perdede gösteren kişi kimdir?|Şav-Wöng|Konfüçyüs|Mo Ti|Liu An|Şav-Wöng perdeye bir kadının gölgesini düşürdü.|Zhang Heng
 9|3|Gölge oyunu|İslam dünyasında gölge oyununa verilen adlardan biri hangisidir?|Hayâl-i zıll|Avvisi|Meddah|Orta oyunu|Hayâl-i zıll gölge hayali demektir.
-9|3|Gölge oyunu|Tasavvufçular gölge oyunundaki perdeyi neye benzetmiştir?|Evrene|Denize|İnsan kalbine|Kitaba|Görünmeyen oynatıcı, görünmeyen yaratıcıya benzetildi.
-9|3|Gölge oyunu|1345’te Cava’ya uğrayıp oradaki gölge oyununu Arap ve Türk oyununa benzeten kimdir?|İbni Batuta|Evliya Çelebi|Marco Polo|İbni Haldun|Her ikisinde beyaz perde, yağ kandili ve deriden görüntüler vardı.
-9|3|Retina|Sessiz sinemada saniyede kaç kare yansıtılırdı?|16|24|10|30|Sesli sinemada ise saniyede 24 kare yansıtılır.
-9|3|Retina|Sesli sinemada saniyede kaç kare yansıtılır?|24|16|10|50|Sessiz sinemada 16, sesli sinemada 24 kare.
-9|3|Retina|Saniyede kaçtan fazla resim art arda gösterilince hareket izlenimi oluşur?|10|2|50|100|Sinemanın temeli, retinanın 10’dan fazla resmi hareket olarak algılamasıdır.
+9|3|Gölge oyunu|Tasavvufçular gölge oyunundaki perdeyi neye benzetmiştir?|Evrene|Güneşe|Gölgelerin kaynağı olan insana|Sahneyi aydınlatan ışığa|Görünmeyen oynatıcı, görünmeyen yaratıcıya benzetildi.|Oyunu yöneten hayalîye
+9|3|Gölge oyunu|1345’te Cava’ya uğrayıp oradaki gölge oyununu Arap ve Türk oyununa benzeten kimdir?|İbni Batuta|Marco Polo|Evliya Çelebi|İbni Haldun|Her ikisinde beyaz perde, yağ kandili ve deriden görüntüler vardı.|Ma Huan
+9|3|Retina|Sessiz sinemada saniyede kaç kare yansıtılırdı?|16|12|18|20|Sesli sinemada ise saniyede 24 kare yansıtılır.|24
+9|3|Retina|Sesli sinemada saniyede kaç kare yansıtılır?|24|16|20|25|Sessiz sinemada 16, sesli sinemada 24 kare.|30
+9|3|Retina|Saniyede kaçtan fazla resim art arda gösterilince hareket izlenimi oluşur?|10|6|8|12|Sinemanın temeli, retinanın 10’dan fazla resmi hareket olarak algılamasıdır.|16
 9|3|Camera Obscura|Camera Obscura’yı kim icat etti?|Leonardo da Vinci|Aristo|Niepce|Edison|16. yüzyılda Rönesans döneminde Da Vinci icat etti.
 9|3|Camera Obscura|Camera Obscura olayına ilk kez kim değindi?|Aristo (MÖ 4. yüzyıl)|Leonardo da Vinci|Platon|Galileo|Aristo değindi, sonra resim yapımında kullanıldı.
-9|3|Camera Obscura|Camera Obscura’da dışarıdaki görüntü karşı duvarda nasıl oluşur?|Baş aşağı|Renkli ve büyük|Yan yatmış|Hareketli|Küçük delikten geçen ışık görüntüyü ters düşürür.
-9|3|Camera Obscura|Camera Obscura’da objektifin yerini ne alır?|0,25-1 mm çapında bir delik|Büyük bir cam mercek|Ayna|Film şeridi|Bu yüzden ona objektifsiz fotoğraf denir.
+9|3|Camera Obscura|Camera Obscura’da dışarıdaki görüntü karşı duvarda nasıl oluşur?|Baş aşağı|Baş yukarı ve aynı yönde|Yatayda ters fakat dikeyde aynı yönde|Sağa doğru 90 derece dönmüş|Küçük delikten geçen ışık görüntüyü ters düşürür.|Arka yüzeyde değil, delikle aynı yüzeyde
+9|3|Camera Obscura|Camera Obscura’da objektifin yerini ne alır?|0,25-1 mm çapında bir delik|0,05–0,1 mm çapında iğne deliği|2–4 mm çapında karşılıklı iki delik|3–5 mm çapında saydam pencere|Bu yüzden ona objektifsiz fotoğraf denir.|5–10 mm çapında mercek yuvası
 9|4|Fotoğraf|Camera Obscura’ya ışığa duyarlı malzeme koymayı ilk kim düşündü?|Thomas Wedgwood|Niepce|Daguerre|Edison|Wedgwood düşündü, Niepce gerçekleştirdi.
-9|4|Fotoğraf|İlk fotoğraf hangi yıl çekildi?|1826|1895|1800|1760|Fransız Niepce ilk fotoğrafı 1826’da çekti.
+9|4|Fotoğraf|İlk fotoğraf hangi yıl çekildi?|1826|1822|1824|1828|Fransız Niepce ilk fotoğrafı 1826’da çekti.|1830
 9|4|Sinemanın doğuşu|Sinema 1895’te Fransa’da kimlerle doğdu?|Lumière Kardeşler|Warner Kardeşler|Wright Kardeşler|Edison ve Dickson|Aynı yıl ABD’de Edison’un laboratuvarında da doğdu.
 9|4|Sinemanın doğuşu|Gelişimi boyunca içerik sorunuyla yüzleşen ilk elektrikli medya hangisidir?|Sinema|Telgraf|Radyo|Telefon|Sinema kültürel sanayinin bir parçası olarak içerik üretmek zorundaydı.
 9|4|Ön sinema|Reynaud’nun praksinoskobu gibi araçlar neden oyuncak düzeyinde kaldı?|Kırılgan ve kullanışsız oldukları için|Çok pahalı oldukları için|Yasaklandıkları için|Renkli olmadıkları için|Retina sürekliliğine dayanıyorlardı ama kırılgandılar.
@@ -266,7 +266,7 @@ export const rows = `
 9|6|Ekonomi|MGM’in kurucusu kimdir?|Louis B. Mayer|William Fox|Thomas Tally|Mack Sennett|Mayer, Warner Kardeşler ve Fox dağıtımdan yapımcılığa geçti.
 9|6|Ekonomi|1920’lerde yatay açıdan en iyi entegre olmuş iki şirket hangisidir?|MGM ve Paramount|Fox ve Warner|Biograph ve Keystone|RCA ve NBC|Publix ve Loew zincirleriyle yüzlerce salonu kontrol ettiler.
 9|6|Ekonomi|Sinema 20. yüzyılda neyin ilki olarak örgütlendi?|Kültür endüstrilerinin|Kamu yayıncılığının|Sosyal medyanın|Haber ajanslarının|Üretim, dağıtım ve tüketimi kapitalist şemada birleştirdi.
-9|7|Sansür|1914’ten önce sinema hangi kitleye yönelik bir eğlenceydi?|Popüler, şehirli, büyük ölçüde göçmen kitleye|Elitlere|Sadece çocuklara|Sadece din adamlarına|Müzikhol gibi ucuz bir eğlenceydi.
+9|7|Sansür|1914’ten önce sinema hangi kitleye yönelik bir eğlenceydi?|Popüler, şehirli, büyük ölçüde göçmen kitleye|Metropollerdeki küçük ve yüksek gelirli burjuva çevresine|Yalnızca kırsal bölgelerdeki tarım işçilerine|Öncelikle turistik bölgelerdeki uluslararası gezginlere|Müzikhol gibi ucuz bir eğlenceydi.|Düzenli tiyatro aboneliği bulunan seçkin çevrelere
 9|7|Sansür|ABD’de ahlak grupları sinemadan en çok neden endişelendi?|Popüler kültürün değer ve biçimlerini taşımasından|Filmlerin çok pahalı olmasından|Sinemanın radyoyu öldürmesinden|Filmlerin çok uzun olmasından|Asıl endişe, sinemanın popüler kültüre araç olmasıydı.
 9|7|Sansür|Amerikalıları geleneksel değerlere döndüren olay hangisidir?|1929 buhranı|Birinci Dünya Savaşı|Titanic’in batışı|Sesli filme geçiş|1929 buhranı geleneksel değerlerin yeniden onaylanmasını getirdi.
 9|7|Sansür|İngiltere’de 1912’de kurulan film sansür kurulu hangisidir?|British Board of Film Censors|BBC|Printers’ Ink|Motion Picture Patents Company|Kurul 43 kurallık bir liste hazırladı.

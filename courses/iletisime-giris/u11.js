@@ -123,7 +123,7 @@ export const rows = `
 11|3|Güdü|Clarence Francis’e göre sadakat nasıl elde edilir?|Ancak kazanılır|Satın alınır|Emirle sağlanır|Kanunla sağlanır|Sadakat satın alınamaz, ancak kazanılır.
 11|3|İhtiyaç|İhtiyaç tatmin edildiğinde ne verir?|Haz|Acı|Korku|Öfke|Tatmin edilen ihtiyaç haz verir.
 11|3|İhtiyaç|Tatmin olamamanın doğurduğu acı neye neden olabilir?|İç ve dış çatışmalara|Mutluluğa|Başarıya|Huzura|Bu acı çatışmalara yol açabilir.
-11|3|Örgüt|Güdüleyici iletişimde mesaj nasıl dolaşmalıdır?|Aşağıdan yukarıya, yukarıdan aşağıya ve çapraz|Sadece yukarıdan aşağıya|Sadece yazılı|Sadece yöneticiler arasında|Mesaj her yönde engelsiz dolaşmalıdır.
+11|3|Örgüt|Güdüleyici iletişimde mesaj nasıl dolaşmalıdır?|Aşağıdan yukarıya, yukarıdan aşağıya ve çapraz|Sadece üst yönetimden astlara giden dikey hat üzerinden|Yalnızca astların üst yönetime bildirim yaptığı hat üzerinden|Sadece aynı kademedeki çalışma arkadaşları arasında|Mesaj her yönde engelsiz dolaşmalıdır.|Yukarıdan aşağıya ve çapraz, ama geri bildirim yolu olmadan
 11|3|Örgüt|Güdülenmiş işgören üstleri uyarmadan ne yapar?|İnisiyatifini kullanır|İşi bırakır|Şikâyet eder|Bekler|Güdülenmiş işgören inisiyatif kullanır.
 11|3|Örgüt|Örgütte olup bitenler hakkında bilgi sahibi olmak hangi ihtiyacı karşılar?|Güven ihtiyacını|Beslenme ihtiyacını|Uyku ihtiyacını|Eğlence ihtiyacını|Bilgi sahibi olmak güven ihtiyacını karşılar.
 11|3|Çatışma|Örgütlerde iletişim çatışmaları genellikle neyle başlar?|Savunucu iletişimle|Etkin iletişimle|Güdüleyici iletişimle|Sözsüz iletişimle|Çatışmalar savunucu iletişimle başlar.

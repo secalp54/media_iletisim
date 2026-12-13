@@ -214,7 +214,7 @@ export const rows = `
 11|5|San Remo|San Remo kararlarına göre Suriye ve Lübnan’da kimin mandası kurulacaktı?|Fransa|İngiltere|İtalya|ABD|Suriye ve Lübnan Fransız mandasına bırakıldı.
 11|5|San Remo|San Remo’ya göre Doğu Anadolu’da kurulacak Ermeni devletinin sınırlarını kim belirleyecekti?|ABD|İngiltere|Fransa|Rusya|Sınırları ABD belirleyecekti.
 11|5|San Remo|San Remo’ya göre Güney ve Güneydoğu Anadolu’da hangi devletlerin nüfuz bölgeleri olacaktı?|İtalya ve Fransa|İngiltere ve ABD|Yunanistan ve Ermenistan|Rusya ve İngiltere|İtalyan ve Fransız nüfuz bölgeleri kurulacaktı.
-11|6|San Remo|San Remo’ya göre kapitülasyonlardan kim yararlanacaktı?|Bütün İtilaf devletleri|Sadece İngiltere|Sadece Yunanistan|Hiç kimse|Kapitülasyonlardan tüm İtilaf devletleri yararlanacaktı.
+11|6|San Remo|San Remo’ya göre kapitülasyonlardan kim yararlanacaktı?|Bütün İtilaf devletleri|Yalnızca savaştan önce hakkı olan devletler|Yalnızca İtilaf üyesi olmayan tarafsız devletler|Yalnızca İngiltere ve Fransa|Kapitülasyonlardan tüm İtilaf devletleri yararlanacaktı.|Yalnızca Doğu Akdeniz’e kıyısı olan devletler
 11|6|San Remo|San Remo kararlarında hangisi yoktur?|Osmanlı’nın Musul’u alması|Boğazların uluslararası komisyona bırakılması|İzmir’in Yunanlılara verilmesi|İngiliz himayesinde özerk Kürt devleti|Musul gibi bir kazanç yoktu.
 11|6|San Remo|San Remo’ya göre Osmanlı Devleti nasıl bir devlet olacaktı?|Anadolu’nun ortasında birkaç ilden oluşan sınırlı bir toprak|Balkanlara kadar uzanan bir imparatorluk|Arap topraklarını koruyan bir devlet|Boğazlara hâkim bir devlet|Osmanlı birkaç ile sıkıştırılacaktı.
 11|6|San Remo|San Remo’da İzmir’in Yunanistan’a verilmesine itiraz eden kimdir?|İtalya Başbakanı Nitti|Lloyd George|Clemenceau|Venizelos|Nitti itiraz etti ama kabul edilmedi.
@@ -254,7 +254,7 @@ export const rows = `
 11|13|İnönü|I. İnönü Muharebesi’nin sonuçları arasında hangisi yoktur?|Yunanlıların Anadolu’dan tamamen çıkması|Düzenli ordunun ilk savaşını kazanması|Kuva-yı Milliye döneminin sona ermesi|Ankara’nın İstanbul’a üstünlük kurması|Yunanlılar ancak 1922’de çıkarıldı.
 11|14|Anayasa|1921 Teşkilat-ı Esasiye Kanunu hangi tarihte kabul edildi?|20 Ocak 1921|23 Nisan 1920|29 Ekim 1923|1 Mart 1921|20 Ocak 1921’de kabul edildi.
 11|14|Anayasa|1921 Anayasası kaç maddeden oluşur?|23 madde ve 1 ek madde|119 madde|10 madde|50 madde|23 madde ve bir ek maddedir.
-11|14|Anayasa|1921 Anayasası Kanun-ı Esasi hakkında ne öngördü?|Çelişmeyen maddelerini yürürlükte bıraktı|Tamamen kaldırdı|Hiç değiştirmedi|Padişaha bıraktı|Çelişmeyen maddeler yürürlükte kaldı.
+11|14|Anayasa|1921 Anayasası Kanun-ı Esasi hakkında ne öngördü?|Çelişmeyen maddelerini yürürlükte bıraktı|Bütün maddelerini tek seferde yürürlükten kaldırdı|Çelişen maddeleri dâhil tamamını yürürlükte bıraktı|Yalnızca yönetimle ilgili önceki hükümleri anayasanın önüne koydu|Çelişmeyen maddeler yürürlükte kaldı.|Kanun-ı Esasi’nin tamamını uygulama kararını padişaha bıraktı
 11|15|Anayasa|1921 Anayasası’nın ilk ilkesi hangisidir?|Hâkimiyet kayıtsız şartsız milletindir|Devletin dini İslam’dır|Padişah kutsaldır|Türkiye Devleti bir cumhuriyettir|Egemenlik kayıtsız şartsız millete aittir.
 11|15|Anayasa|1921 Anayasası’na göre hükümetin adı nedir?|Büyük Millet Meclisi Hükümeti|Osmanlı Hükümeti|Cumhuriyet Hükümeti|İcra Hükümeti|Hükümet Büyük Millet Meclisi Hükümeti adını alır.
 11|15|Anayasa|1921 Anayasası’na göre yasama ve yürütme nerede toplanır?|Büyük Millet Meclisi’nde|Padişahta|Sadrazamda|Danıştay’da|Kuvvetler birliği ilkesiyle TBMM’de toplanır.

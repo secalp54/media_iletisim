@@ -262,7 +262,7 @@ export const rows = `
 4|9|Hanedan|Savaş öncesinde Almanya’yı yöneten hanedan hangisidir?|Hohenzollern|Romanof|Habsburg|Hannover|Almanya’da Hohenzollern hanedanı vardı.
 4|9|Hanedan|Savaş öncesinde Avrupa’da monarşiyle yönetilmeyen devlet hangisidir?|Fransa|İngiltere|Rusya|Almanya|Fransa dışındaki bütün devletler monarşiydi.
 4|10|Rekabet|Rusya’nın Balkanlarda Slavları birleştirme politikasına ne denir?|Pan-Slavizm|Pan-Cermenizm|Pan-İslamizm|Sömürgecilik|Rusya Pan-Slavizm politikası izledi.
-4|10|Rekabet|Pan-Slavizm en çok hangi devletin siyasi birliğini tehdit ediyordu?|Avusturya-Macaristan|İngiltere|Fransa|İtalya|Çok sayıda Slav barındıran Avusturya-Macaristan tehdit altındaydı.
+4|10|Rekabet|Pan-Slavizm en çok hangi devletin siyasi birliğini tehdit ediyordu?|Avusturya-Macaristan|Alman İmparatorluğu|Osmanlı İmparatorluğu|Rus İmparatorluğu|Çok sayıda Slav barındıran Avusturya-Macaristan tehdit altındaydı.|İtalya Krallığı
 4|11|Paylaşım|Osmanlı Devleti’ni savaşın nedenlerinden biri yapan özelliklerden biri hangisidir?|Dünyanın en büyük petrol rezervine sahip olması|En büyük donanmaya sahip olması|Sanayisinin çok gelişmiş olması|Sömürgelerinin çok olması|Petrol ve stratejik konum Osmanlı’yı hedef yaptı.
 4|12|Paylaşım|Savaştan önce Mısır ve Kıbrıs hangi devletin eline geçmişti?|İngiltere|Fransa|İtalya|Rusya|Mısır ve Kıbrıs İngilizlere geçmişti.
 4|12|Paylaşım|Savaştan önce Fas ve Cezayir hangi devletin eline geçmişti?|Fransa|İngiltere|İtalya|İspanya|Fas ve Cezayir Fransızlara geçmişti.
@@ -296,7 +296,7 @@ export const rows = `
 4|20|Çanakkale|İtilaf kuvvetlerinin Çanakkale’den çekilmesi hangi tarihte tamamlandı?|9 Ocak 1916|20 Aralık 1915|18 Mart 1915|30 Ekim 1918|Çekilme 20 Aralık’ta başlayıp 9 Ocak 1916’da bitti.
 4|20|Çanakkale|Aşağıdakilerden hangisi Çanakkale zaferinin sonuçlarından biridir?|Rusya’da 1917 Bolşevik İhtilali’nin olması|Almanya’nın savaşı kazanması|Süveyş Kanalı’nın alınması|Bağdat’ın kurtarılması|Yardım alamayan Rusya’da Çarlık yıkıldı.
 4|20|Çanakkale|Çanakkale zaferi I. Dünya Savaşı’nın süresini nasıl etkiledi?|En az iki yıl uzattı|Hemen bitirdi|Bir ay kısalttı|Etkilemedi|Zafer savaşı en az iki yıl uzattı.
-4|21|Irak|İngilizlerin Irak Cephesi’ndeki temel amacı nedir?|Kontrolü sağlayıp kuzeyde Rusya ile buluşmak|Süveyş’i korumak|Medine’yi almak|İstanbul’u işgal etmek|İngiltere Irak’tan kuzeye çıkıp Rusya ile buluşmak istedi.
+4|21|Irak|İngilizlerin Irak Cephesi’ndeki temel amacı nedir?|Kontrolü sağlayıp kuzeyde Rusya ile buluşmak|Basra üzerinden yalnızca Hindistan’a giden güzergâhı izleyip kuzeye ilerlememek|Suriye hattına çekilerek Filistin Cephesi’ni savunmak|Irak’ı boşaltıp bütün askerleri Çanakkale’ye aktarmak|İngiltere Irak’tan kuzeye çıkıp Rusya ile buluşmak istedi.|İran üzerinden kuzey harekâtını terk edip Kızıldeniz kıyısına yönelmek
 4|21|Irak|Kûtülamâre’de İngiliz birliğini esir alan Türk komutan kimdir?|Halil Paşa|Fahrettin Paşa|Cemal Paşa|Enver Paşa|29 Nisan 1916’da Halil Paşa Townshend’i esir aldı.
 4|21|Irak|Kûtülamâre’de esir alınan İngiliz generali kimdir?|Townshend|Allenby|Mac Mahon|Sykes|General Townshend ve birliği esir alındı.
 4|21|Irak|İngilizler Bağdat’ı hangi tarihte işgal etti?|Mart 1917|Nisan 1916|Kasım 1914|Ekim 1918|Takviye alan İngilizler Mart 1917’de Bağdat’ı aldı.

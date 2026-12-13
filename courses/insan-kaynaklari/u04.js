@@ -224,7 +224,7 @@ export const rows = `
 4|2|Giriş|İşletmelerin hukuki düzenlemelerden en çok etkilendiği alan hangisidir?|İnsan kaynakları yönetimi|Pazarlama|Muhasebe|Üretim|Ünitede en önemli alan olarak İKY gösterilir.
 4|2|Çalışanlar|Kimsenin emri altına girmeden kendi hesabına çalışanlara ne denir?|Bağımsız çalışanlar|Bağımlı çalışanlar|Memurlar|Stajyerler|Bunlar bağımsız çalışanlardır.
 4|3|Çalışanlar|Memurlarla kamu kuruluşları arasındaki ilişkileri hangi hukuk düzenler?|İdare hukuku|İş hukuku|Ticaret hukuku|Deniz hukuku|Memurların ilişkileri idare hukuku tarafından düzenlenir.
-4|3|Çalışanlar|İş hukuku hangi taraflar arasındaki ilişkileri düzenler?|İşçi, işveren ve devlet|Sadece memur ve devlet|Sadece tüccarlar|Sadece öğrenci ve okul|İş hukuku işçi, işveren ve devlet arasındaki ilişkileri düzenler.
+4|3|Çalışanlar|İş hukuku hangi taraflar arasındaki ilişkileri düzenler?|İşçi, işveren ve devlet|Yalnızca işçi ile işverenin bireysel ilişkilerini|Yalnızca işveren ile kamu idaresinin mali ilişkilerini|Sadece işçi ile meslek birliği arasındaki ilişkileri|İş hukuku işçi, işveren ve devlet arasındaki ilişkileri düzenler.|Sadece memur ile bağlı olduğu kamu birimi arasındaki ilişkileri
 4|3|Kaynak|İş hukukunun kaynakları kaç grupta toplanır?|Üç|İki|Dört|Beş|Kaynaklar resmi, özel ve uluslararası olarak üç gruptur.
 4|3|Kaynak|Toplu iş sözleşmeleri hangi kaynak grubundadır?|Özel kaynaklar|Resmi kaynaklar|Uluslararası kaynaklar|Yürütme kaynakları|Toplu iş sözleşmeleri özel kaynaklardandır.
 4|4|Anayasa|Resmi kaynakların başında ve tüm kaynakların üstünde hangisi yer alır?|Anayasa|Yönetmelik|İç yönetmelik|Toplu iş sözleşmesi|Anayasa tüm kaynakların üstündedir.
@@ -234,7 +234,7 @@ export const rows = `
 4|5|Yasa|Gemi adamları ile işverenleri arasındaki ilişkileri düzenleyen kanun hangisidir?|854 sayılı Deniz İş Kanunu|5953 sayılı Basın İş Kanunu|4857 sayılı İş Kanunu|2822 sayılı Kanun|Gemi adamlarını 854 sayılı Deniz İş Kanunu düzenler.
 4|5|Yasa|Gazetecilerin işverenleriyle ilişkilerini düzenleyen kanun hangisidir?|5953 sayılı Basın İş Kanunu|854 sayılı Deniz İş Kanunu|2821 sayılı Sendikalar Kanunu|818 sayılı Borçlar Kanunu|Gazetecileri 5953 sayılı Basın İş Kanunu düzenler.
 4|5|Yasa|Toplu iş sözleşmesi, grev ve lokavtı düzenleyen kanun numarası hangisidir?|2822|2821|4857|5953|Toplu iş sözleşmesi, grev ve lokavt 2822 sayılı kanunla düzenlenir.
-4|6|Yargı|Hangi yargı kararları benzer olaylarda bağlayıcıdır?|İçtihadı birleştirme kararları|Tüm yerel mahkeme kararları|Hiçbir karar|Sadece idari kararlar|İçtihadı birleştirme kararları bağlayıcıdır.
+4|6|Yargı|Hangi yargı kararları benzer olaylarda bağlayıcıdır?|İçtihadı birleştirme kararları|Yerel mahkemelerin bireysel emsal kararları|İlk derece mahkemelerinin ara kararları|Bölge adliye mahkemelerinin taraflara özgü ara kararları|İçtihadı birleştirme kararları bağlayıcıdır.|Yalnız idari makamların görüş yazıları
 4|6|Özel|Toplu iş sözleşmeleri hangi niteliktedir?|Emredici hukuk|Tavsiye|Gönüllü|Örf|Toplu iş sözleşmeleri emredici hukuk niteliğindedir.
 4|7|Özel|İşverenin tek taraflı hazırladığı genel çalışma koşullarını içeren düzenlemeye ne denir?|İç yönetmelik|Toplu iş sözleşmesi|Anayasa|Tüzük|Bu düzenleme iç yönetmeliktir.
 4|7|Özel|Sözleşmede yokken işçilere ikramiye verilmesi neye örnektir?|İş yeri uygulamasına|Toplu iş sözleşmesine|Anayasaya|Yargı kararına|Bu bir iş yeri uygulamasıdır.

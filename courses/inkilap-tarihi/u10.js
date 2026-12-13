@@ -221,7 +221,7 @@ export const rows = `
 10|4|Güney|Fransızların Dörtyol’a asker çıkardığı tarih hangisidir?|11 Aralık 1918|9 Kasım 1918|17 Aralık 1918|27 Aralık 1918|Fransızlar 11 Aralık 1918’de Dörtyol’a çıktı.
 10|4|Güney|Fransızların güneyin kendilerine vaat edildiğini iddia ettiği gizli anlaşma hangisidir?|Sykes-Picot|Londra|Saint-Jean-de-Maurienne|Brest-Litovsk|Sykes-Picot’a dayandılar.
 10|4|Güney|Suriye Anlaşması hangi tarihte imzalandı?|15 Eylül 1919|18 Ocak 1919|20 Ekim 1921|3 Kasım 1919|Suriye Anlaşması 15 Eylül 1919’dadır.
-10|4|Güney|Suriye Anlaşması ile ne oldu?|İngilizler Güneydoğu Anadolu’dan çekilip yerini Fransızlara bıraktı|Fransızlar Musul’u aldı|Yunanlılar İzmir’den çekildi|Ermenistan kuruldu|İngilizler çekildi, işgali Fransızlar sürdürdü.
+10|4|Güney|Suriye Anlaşması ile ne oldu?|İngilizler Güneydoğu Anadolu’dan çekilip yerini Fransızlara bıraktı|Fransızlar Güneydoğu Anadolu’dan çekilip yerini İngilizlere bıraktı|İngilizler Irak’tan çekilirken Fransızlar bütün Musul’u devraldı|Bölgedeki iki devletin işgal sahaları aynen korundu|İngilizler çekildi, işgali Fransızlar sürdürdü.|İngilizler çekilirken bölgenin idaresi İtalyanlara bırakıldı
 10|4|Güney|Fransızların Musul’u İngilizlere bırakma karşılığında sömürgeleştirmek istediği bölge neresidir?|Çukurova|Trakya|Ege|Karadeniz|Fransızlar Çukurova’yı istedi.
 10|4|Güney|Fransızlar Pozantı’yı ilk kez hangi tarihte işgal etti?|27 Aralık 1918|17 Aralık 1918|11 Nisan 1920|5 Ocak 1922|27 Aralık 1918’de Pozantı işgal edildi.
 10|4|Güney|Halkı sindirmek için sert bir bildiri yayınlayan Fransız komutan kimdir?|General Queratte|General Milne|General Harbord|Yüzbaşı André|Queratte (Keret) bildirisi yayınlandı.
@@ -307,7 +307,7 @@ export const rows = `
 10|13|Batı|İtilaf devletleri Yunanlılara ilerleme izni vermesinin sebeplerinden biri hangisidir?|TBMM’nin açılması|Misak-ı Milli’nin reddi|Gümrü Antlaşması|Maraş’ın kurtuluşu|TBMM’nin açılışı İtilaf’ı tedbir almaya yöneltti.
 10|13|Batı|22 Haziran 1920 Yunan taarruzunda işgal edilen yerler arasında hangisi yoktur?|Ankara|Balıkesir|Bursa|İznik|Ankara işgal edilemedi.
 10|14|Batı|Yunanlıları Bursa’da kalmaya mecbur eden sebeplerden biri hangisidir?|Yunanistan’daki siyasi kriz|Kuva-yı Seyyare’nin Bursa’yı alması|İngilizlerin yasağı|Fransız saldırısı|Yorgunluk ve siyasi kriz onları durdurdu.
-10|14|Trakya|Venizelos Trakya için hangi hattın batısını istedi?|Meis Adası’ndan Bandırma’ya çizilecek hat|Çatalca hattı|Milne hattı|İnebolu-Muğla hattı|Meis’ten Bandırma’ya çizilecek hattın batısını istedi.
+10|14|Trakya|Venizelos Trakya için hangi hattın batısını istedi?|Meis Adası’ndan Bandırma’ya çizilecek hat|Enez’den Midye’ye çekilecek hat|Meriç nehrinin oluşturduğu sınır|Edirne’den Tekirdağ’a çekilecek hat|Meis’ten Bandırma’ya çizilecek hattın batısını istedi.|Çatalca’dan Midye’ye çekilecek hat
 10|14|Trakya|İtilaf devletleri Trakya’yı Yunanlılara nereye kadar vermeye razı oldu?|Çatalca|Edirne|Tekirdağ|Kırklareli|Çatalca’ya kadar vermeye razı oldular.
 10|14|Trakya|Trakya-Paşaeli Cemiyeti’nin topladığı kongreler arasında hangisi yoktur?|Balıkesir Kongresi|I. Edirne Kongresi|Lüleburgaz Kongresi|II. Edirne Kongresi|Balıkesir Kongresi Batı Anadolu’dadır.
 10|14|Trakya|Trakya hangi tarihte Yunan işgali altına girdi?|27 Temmuz 1920|22 Haziran 1920|16 Mart 1920|9 Mayıs 1920|27 Temmuz 1920’de işgal edildi.

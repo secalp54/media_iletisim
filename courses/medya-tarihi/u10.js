@@ -223,74 +223,74 @@ export const unit = {
 };
 
 export const rows = `
-10|3|TV’nin doğuşu|Televizyon başlangıçta neyin uzantısı olarak doğdu?|Radyonun|Sinemanın|Telefonun|Gazetenin|Jeanneney’e göre TV radyonun çelimsiz bir uzantısı olarak doğdu.
-10|3|TV’nin doğuşu|Televizyonun deneme dönemini uzatan olay hangisidir?|İkinci Dünya Savaşı|Birinci Dünya Savaşı|1929 buhranı|Soğuk Savaş|Mühendislerin çabası savaşa kaydığı için TV sekteye uğradı.
-10|3|TV’nin doğuşu|Televizyonda devlet tekelinin sorgulanmasının asıl nedeni neydi?|Hükümetlerin habere hâkimiyetine halkın tepkisi|Program çeşitliliği isteği|Reklam şirketlerinin baskısı|Teknik yetersizlik|Neden çeşitlilikten çok, haber üzerindeki devlet hâkimiyetine tepkiydi.
-10|3|TV’nin doğuşu|ABD’de televizyon nasıl örgütlendi?|Reklamla finanse edilen büyük özel şebekeler|Hükümet kontrollü kamu kanalları|Kilise yayınları|Üniversite istasyonları|ABD’de amaç azami seyirciye ulaşmaktı.
-10|3|TV’nin doğuşu|Avrupa’da 1980’lerin ortasına kadar hangi tür televizyonlar gelişti?|Hükümet kontrollü kamu televizyonları|Reklamlı özel şebekeler|Paralı kablo kanalları|Uydu kanalları|Bu kanallar gelişmiş ve popüler kültürün sentezini aradı.
-10|3|Gelişim|“Televizyon” kelimesindeki “tele” ne anlama gelir?|Uzak|Görme|Ses|Işık|Tele Yunanca uzak, visio Latince görme demektir.
-10|3|Gelişim|Uzağa resim gönderme hayalinin tanıklığını hangi yazarda buluruz?|Jules Verne|Victor Hugo|Shakespeare|Dickens|Jules Verne’in yazılarında bu hayal görülür.
-10|3|Gelişim|1856’da pantelegrafı icat eden kimdir?|İtalyan Caselli|Arthur Korn|Zworykin|Marconi|Pantelegraf Fransız PTT’sinde el yazısı mesaj için kullanıldı.
-10|3|Gelişim|Belinograf aslında hangi aracın atasıdır?|Faks makinesinin|Televizyonun|Radyonun|Fotoğraf makinesinin|Nokta nokta iletim yaptığı için faksın atasıdır.
-10|3|Gelişim|Televizyon hangi keşiflerden doğdu?|Fotoelektrik keşiflerden|Telgraf keşiflerinden|Matbaa keşiflerinden|Ses kaydı keşiflerinden|Bazı cisimlerin elektrik enerjisini ışığa çevirmesi temeldir.
-10|3|Gelişim|Satır sayısı artınca ne olur?|Maliyet artar, resim daha net olur|Maliyet düşer, resim bozulur|Ses kalitesi azalır|Yayın mesafesi kısalır|Bu yüzden en uygun satır sayısı uzun süre tartışıldı.
-10|4|Gelişim|Arthur Korn’a göre bir fotoğrafın aktarım süresi ne olmalıydı?|6 dakika yerine en az saniyenin üçte biri|1 saat yerine 1 dakika|1 dakika yerine 6 saniye|10 dakika yerine 1 dakika|Korn telefotoğrafın en az on kat hızlanması gerektiğini söyledi.
-10|4|Gelişim|1923’te ikonoskop için bröve alan kimdir?|Vladimir Zworykin|Arthur Korn|Lee de Forest|John Logie Baird|İkonoskop hareketli görüntüyü analiz eden ilk tüptür.
-10|4|Gelişim|Zworykin hangi şirket için çalışıyordu?|Westinghouse|RCA|Telefunken|Siemens|Kariyerine çar ordusunda başladı, Westinghouse için çalıştı.
-10|4|Yayınlar|Kuzey Amerika’da ilk televizyon yayınları hangi yıl başladı?|1939|1923|1952|1968|Savaş TV’nin kitleselleşmesini yaklaşık on yıl geciktirdi.
-10|4|Yayınlar|Televizyon 1950’lerde ilk içeriğini nereden aldı?|Radyo ve sinemadan|Gazeteden|Tiyatrodan|İnternetten|Kısa sürede komedi ve macera dizileri öne çıktı.
-10|4|Yayınlar|1953’te sıkılan yurttaşın evde TV izlemeyi tercih ettiğini günlüğüne yazan başkan kimdir?|Eisenhower|Roosevelt|Kennedy|Truman|Bir dolarlık bilet yerine evde TV daha ucuz ve konforluydu.
-10|4|Yayınlar|ABD’de haftalık sinema seyircisi 1948’de 90 milyondan 1956’da kaça düştü?|47 milyon|80 milyon|20 milyon|10 milyon|Televizyon seyirciyi salonlardan evlere çekti.
-10|4|Yayınlar|ABD’de sinema salonu sayısı hangi yıl 20.000 ile zirve yaptı?|1945|1939|1956|1960|1956’da sayı 14.509’a indi.
-10|4|Yayınlar|1948’de ABC’yi satın almaya çalışan film şirketi hangisidir?|Twentieth Century Fox|MGM|Paramount|Warner Bros|Film şirketleri TV lisanslarını ele geçirmeye çalıştı.
-10|4|Teknik|Televizyonda vakum tüplerinin yerini ne aldı?|Transistör|Ikonoskop|Belinograf|Pantelegraf|Transistörü entegre devreler izledi.
-10|5|Yaygınlaşma|1960’ların ortasında dünya çapında TV izleyicisi kaçı aştı?|750 milyon|75 milyon|7 milyar|1 milyon|90’dan fazla ülkede TV istasyonu kurulmuştu.
-10|5|Yaygınlaşma|Japonya’da 1953’te televizyonu halka tanıtan kurum hangisidir?|NHK|BBC|RAI|CBS|Aynı yıl binlerce kişi canlı güreş maçı izledi.
-10|5|Yaygınlaşma|Japonya’da bir milyon televizyon satışını sağlayan olay hangisidir?|Kraliyet düğünü|Olimpiyatlar|Güreş maçı|Deprem haberleri|İngiliz kraliyet düğününe benzer bir etki yarattı.
-10|5|Yaygınlaşma|1946’da Fransa’da bütün siyasi partiler neyi destekledi?|Radyo ve televizyonun kamulaştırılmasını|Özel televizyonları|Reklamlı yayını|Televizyonun yasaklanmasını|Yedi yıl sonra yine de sadece 60.000 evde TV vardı.
-10|5|Yaygınlaşma|Fransa 1954’te kaç yeni verici için beş yıllık plan yaptı?|45|5|450|60|Plan ulusal TV ağını genişletmek içindi.
-10|5|Yaygınlaşma|İtalya’da özel yayıncılığın önünü açan Anayasa Mahkemesi kararı hangi yıldadır?|1974|1964|1984|1994|1975 Yayıncılık Yasası’ndan sonra özel istasyonlarda patlama yaşandı.
-10|5|Yaygınlaşma|1978’de İtalya’da kaç yerel televizyon istasyonu vardı?|En az 506|50|2275|10|Ayrıca 2275 radyo istasyonu vardı; kişi başına istasyonda ABD’yi geçti.
-10|5|İngiltere|İngiltere’de 1954’te yayın izni verilen reklamlı özel TV şebekesi hangisidir?|ITV|BBC 2|Channel 4|Sky TV|İngiltere özel TV konusunda Avrupa’da öncüdür.
-10|5|İngiltere|BBC hangi yıl iki kanaldan yayına geçti?|1964|1954|1936|1983|BBC hükümetten bağımsız, kamu eğitimi amaçlı kaldı.
-10|5|İngiltere|IBA kurallarına göre ITV şirketlerinin saatlik reklam süresi en fazla kaç dakikaydı?|7|17|1|30|On altı ITV şirketinin en önemlisi Thames Television’dı.
-10|5|İngiltere|1983’te İngiltere’de haftalık 500 saatlik programın en büyük payı kime aitti?|BBC’nin iki kanalına (287 saat)|ITV’ye|Channel 4’e|TV a.m.’e|ITV 105, Channel 4 75, TV a.m. 21 saat aldı.
-10|6|Dünya|Günümüzde televizyonculuğun en çok geliştiği bölgeler hangileridir?|Kuzey Amerika ve Avrupa|Afrika ve Asya|Güney Amerika ve Okyanusya|Orta Doğu ve Afrika|Afrika ve Asya’da TV ile tanışmamış milyonlarca aile vardır.
-10|6|Dünya|Birçok ülkede TV dizilerinin yarıdan fazlası nereden ithal edilir?|ABD’den|Japonya’dan|İngiltere’den|Hindistan’dan|ABD sinemada olduğu gibi TV’de de üstündür.
-10|6|Dünya|Dünyanın en büyük kamusal yayıncı kuruluşu hangisidir?|BBC|NHK|RAI|PBS|BBC savaşta bile özerkliğini ve tarafsızlığını korudu.
-10|6|Dünya|Fransız-Alman devlet ortaklığıyla kurulan reklamsız kanal hangisidir?|Arte|TV 5|Canal Plus|TF1|Arte ortak Avrupa bilinci oluşturmaya çalışır.
-10|6|Dünya|İtalya’da kamu yayıncılığını üstlenen kurum hangisidir?|RAI|ERT|ARD|NHK|RAI 1993’te tekrar özerkleştirildi.
-10|6|Dünya|Medya gücü sayesinde başbakanlığa yükselen İtalyan kimdir?|Berlusconi|Mussolini|Prodi|Moro|Berlusconi üçü ulusal, 100’den fazla özel kanalın sahibiydi.
-10|6|Dünya|Almanya’daki iki özerk radyo-TV kuruluşu hangileridir?|ARD ve ZDF|RTL ve SAT 1|BBC ve ITV|RAI ve Arte|Özel kanalların en büyükleri RTL ve SAT 1’dir.
-10|6|Dünya|Almanya’da evinde radyo-TV olanlar aylık ücreti hangi kuruma öder?|GEZ|RTÜK|FCC|IBA|GEZ, Radyo-Televizyon Ücretleri Toplama Kurumu’dur.
-10|6|Dünya|ABD’de yayıncılık hangi üç şebekenin tekelindedir?|NBC, CBS ve ABC|CNN, Fox ve HBO|BBC, ITV ve Sky|PBS, HBO ve FCC|Her biri 200’den fazla kanalı yönetir.
-10|7|Dünya|ABD’de yayınları denetleyen FCC hangi yıl kuruldu?|1934|1910|1954|1968|FCC yayın izni verir, tekelleşmeyi sınırlar, kamu çıkarını gözetir.
-10|7|Dünya|ABD’de üye televizyonlara kültür ve eğitim programları dağıtan kamu kuruluşu hangisidir?|PBS|HBO|CNN|CBS|HBO ise program başına ücretli yayın yapar.
-10|7|Dünya|Yunanistan’da kamu yayıncılığını hangi kurum üstlenmiştir?|ERT|RAI|NHK|İİC|Başlıca özel kanallar Mega, Alpha, Delta ve Star’dır.
-10|7|Türkiye|Türkiye’de televizyonun başlangıcı kabul edilen yayınlar hangisidir?|İTÜ’nün 1952 deneme yayınları|TRT’nin 1968 yayını|Star 1’in 1990 yayını|Ankara Radyosu’nun 1938 yayını|İTÜ bir laboratuvar çalışması olarak başlattı.
-10|7|Türkiye|İTÜ’nün ilk yayınında canlı konuşma yapan gazeteci kimdir?|Burhan Felek|Zafer Cilasun|Mahmut Tali Öngören|Abdi İpekçi|Önce Kore Savaşı ile ilgili bir film gösterildi.
-10|7|Türkiye|İTÜ’nün ilk yayınları ne sıklıkla yapılıyordu?|15 günde bir, 17.00-18.00 arası|Her gün 24 saat|Haftada bir, akşam 20.00’de|Ayda bir, öğlen|İçerik tiyatro, müzik, sağlık, çocuk ve kültür programlarıydı.
-10|7|Türkiye|İTÜ yayınları ne zaman ve neden kesildi?|1970’te bir grup öğrencinin saldırısıyla|1968’de TRT açılınca|1960 darbesiyle|1974 Kıbrıs harekâtıyla|Sonra İTÜ teknik donanımını TRT’ye devretti.
-10|8|TRT|1963’te 14 radyo çalışanı televizyon eğitimi için nereye gönderildi?|Hamburg Televizyonu’na|BBC’ye|NHK’ya|RAI’ye|Almanya TRT’ye teknik yardım ve bağış cihaz verdi.
-10|8|TRT|TRT’nin ilk yayını hangi tarihte yapıldı?|30 Ocak 1968|1 Mayıs 1964|29 Ekim 1952|30 Ocak 1933|Yayın yaklaşık 1 saat sürdü ve 1 milyon kişi izledi.
-10|8|TRT|TRT’nin ilk yayınını “Başlarken” konuşmasıyla açan kimdir?|Mahmut Tali Öngören|Zafer Cilasun|Burhan Felek|Turgut Özal|Haberleri spiker Zafer Cilasun sundu.
-10|8|TRT|TRT’nin ilk dönem yayınlarında eğlence nasıl görülüyordu?|Amaç değil araç olarak|Tek amaç olarak|Yasak olarak|Reklam aracı olarak|Amaç ilkeli yayıncılıktı.
-10|8|TRT|1971 darbesinden sonra TRT ne hâline getirildi?|Tarafsız bir kamu iktisadi kuruluşu|Özel şirket|Özerk kurum|Askerî yayın birimi|TRT Kanunu değişti, özerklik kaldırıldı.
-10|8|TRT|Halkın televizyona ilgisini artıran 1974 olayı hangisidir?|Kıbrıs Barış Harekâtı’nın naklen verilmesi|Renkli yayının başlaması|Eurovision birinciliği|Özel kanalların açılması|Harekât televizyonda adım adım verildi.
-10|8|TRT|1980’lerde TRT’deki en önemli yenilik nedir?|Renkli televizyon|Uydu yayını|Özel kanallar|HD yayın|Ayrıca Açıköğretim dersleri TV’den verildi.
-10|8|TRT|Turgut Özal’ın hükümet icraatlarını anlattığı program hangisidir?|İcraatın İçinden|Başlarken|Ana Haber|Pazar Sohbeti|Program düzenli yayınlandı; TV propagandası partiler arasında tartışma yarattı.
-10|8|TRT|TRT 2 hangi yıl yayına başladı?|1986|1968|1989|1990|TRT 3 ve TRT GAP 1989’da yayına geçti.
-10|8|TRT kanalları|TRT 2 18 Mart 2010’da hangi kanala dönüştü?|TRT Haber|TRT Belgesel|TRT Müzik|TRT HD|TRT 2 kapanarak TRT Haber oldu.
-10|9|TRT kanalları|TRT 6 hangi lehçelerde yayın yapar?|Kırmançi ve Zazaca|Arapça ve Farsça|Azerice ve Kazakça|Rumca ve Ermenice|Haber, müzik, drama ve belgesel yayınlar.
-10|9|TRT kanalları|Nevruz günü 21 Mart 2009’da yayına başlayan kanal hangisidir?|TRT Avaz|TRT Türk|TRT Müzik|TRT Çocuk|Orta Asya, Kafkasya ve Balkanlar’daki Türk dili konuşanlara hitap eder.
-10|9|TRT kanalları|TRT Türk’ün yöneldiği bölge hangisidir?|Kafkasya ve Orta Asya|Avrupa|Arap dünyası|Amerika|Dil ve düşünce birliği yaratmayı amaçlar.
-10|9|TRT kanalları|TRT Arapça yayınıyla yaklaşık kaç milyonluk coğrafyaya hitap etmeyi amaçlar?|350 milyon|35 milyon|3,5 milyar|50 milyon|Kanal 4 Nisan 2010’da yayına başladı.
-10|10|Özel TV|Türkiye’ye dönük ilk özel televizyon kanalı hangisidir?|Magic Box (Star 1)|Show TV|Kanal D|Cine 5|1990’da Eutelsat uydusundan kanal kiralayarak başladı.
-10|10|Özel TV|Star 1 programları Türkiye’ye nasıl ulaşıyordu?|Türkiye’de hazırlanıp uyduyla Almanya’ya, oradan Türkiye’ye|Doğrudan TRT vericisinden|Kablo ile İngiltere’den|Radyo dalgasıyla İtalya’dan|Anayasa özel kanala izin vermediği için bu yol seçildi.
-10|10|Özel TV|Türkiye’nin ilk paralı kanalı hangisidir?|Cine 5|Star 1|Teleon|HBB|Star 1’i Teleon, Show TV, Kanal 6, ATV gibi kanallar izledi.
-10|10|Özel TV|1982 Anayasası’nın 133. maddesi ilk hâliyle ne diyordu?|Radyo ve televizyon istasyonları ancak devlet eliyle kurulur|Radyo ve televizyon kurmak serbesttir|Televizyon yasaktır|Yabancı kanallar yasaktır|Bu yüzden özel kanallar uzun süre tartışıldı.
-10|10|Özel TV|Özel radyo ve televizyonlara yasal dayanak sağlayan Anayasa değişikliği hangi yıl yapıldı?|1993|1990|1982|2000|Madde 133’e göre kurmak ve işletmek kanunla düzenlenecek şartlarla serbest oldu.
-10|10|Özel TV|RTÜK hangi yıl kuruldu?|1994|1964|1983|2004|3984 sayılı kanun gereği 1994’te kuruldu.
-10|10|Özel TV|RTÜK’ün yetkileri arasında hangisi vardır?|Uyarı, program durdurma ve para cezası vermek|Kanal sahibini tutuklamak|Gazete kapatmak|Seçim yapmak|RTÜK ulusal, bölgesel ve yerel yayıncıları denetler.
-10|10|Özel TV|Türkiye’de yaklaşık kaç televizyon kanalı olduğu sanılmaktadır?|553|247|101|1000|247 karasal, 205 uydu, 101 kablo kanalı vardır.
+10|3|TV’nin doğuşu|Televizyon başlangıçta neyin uzantısı olarak doğdu?|Radyonun|Sinemanın|Telefonun|Fotoğrafın|Jeanneney’e göre TV radyonun çelimsiz bir uzantısı olarak doğdu.|Telgrafın
+10|3|TV’nin doğuşu|Televizyonun deneme dönemini uzatan olay hangisidir?|İkinci Dünya Savaşı|Birinci Dünya Savaşı|1929 Ekonomik Bunalımı|Soğuk Savaş|Mühendislerin çabası savaşa kaydığı için TV sekteye uğradı.|Kore Savaşı
+10|3|TV’nin doğuşu|Televizyonda devlet tekelinin sorgulanmasının asıl nedeni neydi?|Hükümetlerin habere hâkimiyetine halkın tepkisi|Lisans sürecinde bölgesel kanalların dışlanması|Reklam gelirlerinin kamu bütçesine aktarılması|Program saatlerinin merkezden belirlenmesine tepki|Neden çeşitlilikten çok, haber üzerindeki devlet hâkimiyetine tepkiydi.|Ücretli yayınların abonelerin erişimini daraltması
+10|3|TV’nin doğuşu|ABD’de televizyon nasıl örgütlendi?|Reklamla finanse edilen büyük özel şebekeler|Abonelikle finanse edilen büyük özel şebekeler|Lisans harcıyla finanse edilen özerk kamu şebekeleri|Vergiyle finanse edilen federal kamu istasyonları|ABD’de amaç azami seyirciye ulaşmaktı.|Bağışla finanse edilen bölgesel eğitim istasyonları
+10|3|TV’nin doğuşu|Avrupa’da 1980’lerin ortasına kadar hangi tür televizyonlar gelişti?|Hükümet kontrollü kamu televizyonları|Reklamla finanse edilen ulusal özel şebekeler|Abonelikle finanse edilen bölgesel kablo kanalları|Lisans geliriyle yönetilen ticari uydu ağları|Bu kanallar gelişmiş ve popüler kültürün sentezini aradı.|Bağışla finanse edilen yerel eğitim televizyonları
+10|3|Gelişim|“Televizyon” kelimesindeki “tele” ne anlama gelir?|Uzak|Görme|Ses|Hareket|Tele Yunanca uzak, visio Latince görme demektir.|Görüntü
+10|3|Gelişim|Uzağa resim gönderme hayalinin tanıklığını hangi yazarda buluruz?|Jules Verne|H. G. Wells|Edgar Allan Poe|Mary Shelley|Jules Verne’in yazılarında bu hayal görülür.|Robert Louis Stevenson
+10|3|Gelişim|1856’da pantelegrafı icat eden kimdir?|İtalyan Caselli|Arthur Korn|Édouard Belin|Paul Nipkow|Pantelegraf Fransız PTT’sinde el yazısı mesaj için kullanıldı.|Frederick Bakewell
+10|3|Gelişim|Belinograf aslında hangi aracın atasıdır?|Faks makinesinin|Televizyon alıcısının|Telgraf makinesinin|Telefonun|Nokta nokta iletim yaptığı için faksın atasıdır.|Fotoğraf makinesinin
+10|3|Gelişim|Televizyon hangi keşiflerden doğdu?|Fotoelektrik keşiflerden|Elektromanyetik indüksiyon keşiflerinden|Elektrokimyasal kayıt keşiflerinden|Fotoğrafik pozlama keşiflerinden|Bazı cisimlerin elektrik enerjisini ışığa çevirmesi temeldir.|Akustik kayıt keşiflerinden
+10|3|Gelişim|Satır sayısı artınca ne olur?|Maliyet artar, resim daha net olur|Maliyet artar, resim daha az net olur|Maliyet düşer, resim daha net olur|Maliyet düşer, resim daha az net olur|Bu yüzden en uygun satır sayısı uzun süre tartışıldı.|Maliyet aynı kalır, resim daha net olur
+10|4|Gelişim|Arthur Korn’a göre bir fotoğrafın aktarım süresi ne olmalıydı?|6 dakika yerine en az saniyenin üçte biri|6 dakika yerine 3 saniye|6 dakika yerine saniyenin onda biri|6 dakika yerine 30 saniye|Korn telefotoğrafın en az on kat hızlanması gerektiğini söyledi.|6 dakika yerine 3 dakika
+10|4|Gelişim|1923’te ikonoskop için bröve alan kimdir?|Vladimir Zworykin|Arthur Korn|Lee de Forest|John Logie Baird|İkonoskop hareketli görüntüyü analiz eden ilk tüptür.|Philo Farnsworth
+10|4|Gelişim|Zworykin hangi şirket için çalışıyordu?|Westinghouse|RCA|Telefunken|Siemens|Kariyerine çar ordusunda başladı, Westinghouse için çalıştı.|General Electric
+10|4|Yayınlar|Kuzey Amerika’da ilk televizyon yayınları hangi yıl başladı?|1939|1923|1936|1945|Savaş TV’nin kitleselleşmesini yaklaşık on yıl geciktirdi.|1952
+10|4|Yayınlar|Televizyon 1950’lerde ilk içeriğini nereden aldı?|Radyo ve sinemadan|Radyo ve tiyatrodan|Sinema ve gazeteden|Gazete ve radyodan|Kısa sürede komedi ve macera dizileri öne çıktı.|Sinema ve tiyatrodan
+10|4|Yayınlar|1953’te sıkılan yurttaşın evde TV izlemeyi tercih ettiğini günlüğüne yazan başkan kimdir?|Eisenhower|Franklin D. Roosevelt|John F. Kennedy|Harry S. Truman|Bir dolarlık bilet yerine evde TV daha ucuz ve konforluydu.|Lyndon B. Johnson
+10|4|Yayınlar|ABD’de haftalık sinema seyircisi 1948’de 90 milyondan 1956’da kaça düştü?|47 milyon|37 milyon|57 milyon|67 milyon|Televizyon seyirciyi salonlardan evlere çekti.|77 milyon
+10|4|Yayınlar|ABD’de sinema salonu sayısı hangi yıl 20.000 ile zirve yaptı?|1945|1939|1948|1950|1956’da sayı 14.509’a indi.|1956
+10|4|Yayınlar|1948’de ABC’yi satın almaya çalışan film şirketi hangisidir?|Twentieth Century Fox|MGM|Paramount|Warner Bros|Film şirketleri TV lisanslarını ele geçirmeye çalıştı.|Universal Pictures
+10|4|Teknik|Televizyonda vakum tüplerinin yerini ne aldı?|Transistör|Entegre devre|İkonoskop|Katot ışınlı tüp|Transistörü entegre devreler izledi.|Görüntü bobini
+10|5|Yaygınlaşma|1960’ların ortasında dünya çapında TV izleyicisi kaçı aştı?|750 milyon|550 milyon|650 milyon|850 milyon|90’dan fazla ülkede TV istasyonu kurulmuştu.|950 milyon
+10|5|Yaygınlaşma|Japonya’da 1953’te televizyonu halka tanıtan kurum hangisidir?|NHK|TBS|Fuji TV|TV Asahi|Aynı yıl binlerce kişi canlı güreş maçı izledi.|Tokyo Channel 12
+10|5|Yaygınlaşma|Japonya’da bir milyon televizyon satışını sağlayan olay hangisidir?|Kraliyet düğünü|Tokyo Olimpiyatları|Güreş maçı|Tahta çıkış töreni|İngiliz kraliyet düğününe benzer bir etki yarattı.|Beyzbol finali
+10|5|Yaygınlaşma|1946’da Fransa’da bütün siyasi partiler neyi destekledi?|Radyo ve televizyonun kamulaştırılmasını|Radyo ve televizyonun özel işletmelere devrini|Yalnızca radyonun kamulaştırılmasını|Yalnızca televizyonun kamulaştırılmasını|Yedi yıl sonra yine de sadece 60.000 evde TV vardı.|Radyo ve televizyonda karma finansmanı
+10|5|Yaygınlaşma|Fransa 1954’te kaç yeni verici için beş yıllık plan yaptı?|45|35|40|50|Plan ulusal TV ağını genişletmek içindi.|55
+10|5|Yaygınlaşma|İtalya’da özel yayıncılığın önünü açan Anayasa Mahkemesi kararı hangi yıldadır?|1974|1964|1970|1976|1975 Yayıncılık Yasası’ndan sonra özel istasyonlarda patlama yaşandı.|1984
+10|5|Yaygınlaşma|1978’de İtalya’da kaç yerel televizyon istasyonu vardı?|En az 506|En az 405|En az 450|En az 560|Ayrıca 2275 radyo istasyonu vardı; kişi başına istasyonda ABD’yi geçti.|En az 605
+10|5|İngiltere|İngiltere’de 1954’te yayın izni verilen reklamlı özel TV şebekesi hangisidir?|ITV|BBC 2|Channel 4|TV-am|İngiltere özel TV konusunda Avrupa’da öncüdür.|Sky TV
+10|5|İngiltere|BBC hangi yıl iki kanaldan yayına geçti?|1964|1954|1955|1967|BBC hükümetten bağımsız, kamu eğitimi amaçlı kaldı.|1969
+10|5|İngiltere|IBA kurallarına göre ITV şirketlerinin saatlik reklam süresi en fazla kaç dakikaydı?|7|5|6|8|On altı ITV şirketinin en önemlisi Thames Television’dı.|9
+10|5|İngiltere|1983’te İngiltere’de haftalık 500 saatlik programın en büyük payı kime aitti?|BBC’nin iki kanalına (287 saat)|ITV’nin bölgesel şirketlerine|Channel 4’ün programlarına|TV-am’in sabah kuşağına|ITV 105, Channel 4 75, TV a.m. 21 saat aldı.|S4C’nin bölgesel yayınlarına
+10|6|Dünya|Günümüzde televizyonculuğun en çok geliştiği bölgeler hangileridir?|Kuzey Amerika ve Avrupa|Doğu Asya ve Avrupa|Kuzey Amerika ve Doğu Asya|Güney Amerika ve Avrupa|Afrika ve Asya’da TV ile tanışmamış milyonlarca aile vardır.|Okyanusya ve Kuzey Amerika
+10|6|Dünya|Birçok ülkede TV dizilerinin yarıdan fazlası nereden ithal edilir?|ABD’den|İngiltere’den|Japonya’dan|Fransa’dan|ABD sinemada olduğu gibi TV’de de üstündür.|İtalya’dan
+10|6|Dünya|Dünyanın en büyük kamusal yayıncı kuruluşu hangisidir?|BBC|NHK|RAI|PBS|BBC savaşta bile özerkliğini ve tarafsızlığını korudu.|CBC
+10|6|Dünya|Fransız-Alman devlet ortaklığıyla kurulan reklamsız kanal hangisidir?|Arte|TV5|Canal Plus|TF1|Arte ortak Avrupa bilinci oluşturmaya çalışır.|France 2
+10|6|Dünya|İtalya’da kamu yayıncılığını üstlenen kurum hangisidir?|RAI|Mediaset|La7|Sky Italia|RAI 1993’te tekrar özerkleştirildi.|Telemontecarlo
+10|6|Dünya|Medya gücü sayesinde başbakanlığa yükselen İtalyan kimdir?|Berlusconi|Romano Prodi|Aldo Moro|Bettino Craxi|Berlusconi üçü ulusal, 100’den fazla özel kanalın sahibiydi.|Giulio Andreotti
+10|6|Dünya|Almanya’daki iki özerk radyo-TV kuruluşu hangileridir?|ARD ve ZDF|RTL ve SAT.1|ARD ve RTL|ZDF ve SAT.1|Özel kanalların en büyükleri RTL ve SAT 1’dir.|ZDF ve ProSieben
+10|6|Dünya|Almanya’da evinde radyo-TV olanlar aylık ücreti hangi kuruma öder?|GEZ|Federal Posta İdaresi|ARD’nin bölgesel kuruluşları|Federal Ağ Ajansı|GEZ, Radyo-Televizyon Ücretleri Toplama Kurumu’dur.|ZDF’nin yayın merkezi
+10|6|Dünya|ABD’de yayıncılık hangi üç şebekenin tekelindedir?|NBC, CBS ve ABC|ABC, CBS ve PBS|NBC, ABC ve Fox|CBS, NBC ve PBS|Her biri 200’den fazla kanalı yönetir.|ABC, CBS ve CNN
+10|7|Dünya|ABD’de yayınları denetleyen FCC hangi yıl kuruldu?|1934|1927|1931|1939|FCC yayın izni verir, tekelleşmeyi sınırlar, kamu çıkarını gözetir.|1948
+10|7|Dünya|ABD’de üye televizyonlara kültür ve eğitim programları dağıtan kamu kuruluşu hangisidir?|PBS|NPR|CPB|BBC|HBO ise program başına ücretli yayın yapar.|CBS
+10|7|Dünya|Yunanistan’da kamu yayıncılığını hangi kurum üstlenmiştir?|ERT|ANT1|Mega|Alpha TV|Başlıca özel kanallar Mega, Alpha, Delta ve Star’dır.|Star Channel
+10|7|Türkiye|Türkiye’de televizyonun başlangıcı kabul edilen yayınlar hangisidir?|İTÜ’nün 1952 deneme yayınları|TRT’nin 1968 Ankara deneme yayını|İTÜ’nün 1960 düzenli yayınları|Star 1’in 1990 uydu yayını|İTÜ bir laboratuvar çalışması olarak başlattı.|TRT’nin 1972 haftalık yayınları
+10|7|Türkiye|İTÜ’nün ilk yayınında canlı konuşma yapan gazeteci kimdir?|Burhan Felek|Zafer Cilasun|Mahmut Tali Öngören|Abdi İpekçi|Önce Kore Savaşı ile ilgili bir film gösterildi.|Vedat Nedim Tör
+10|7|Türkiye|İTÜ’nün ilk yayınları ne sıklıkla yapılıyordu?|15 günde bir, 17.00-18.00 arası|Haftada bir, 17.00–18.00 arası|15 günde bir, 19.00–20.00 arası|Haftada bir, 19.00–20.00 arası|İçerik tiyatro, müzik, sağlık, çocuk ve kültür programlarıydı.|Ayda bir, 17.00–18.00 arası
+10|7|Türkiye|İTÜ yayınları ne zaman ve neden kesildi?|1970’te bir grup öğrencinin saldırısıyla|1968’de TRT deneme yayınına başlayınca|1963’te eğitim ekibi Almanya’ya gönderilince|1972’de TRT yayın saatlerini artırınca|Sonra İTÜ teknik donanımını TRT’ye devretti.|1970’te TRT ile yayın bölgeleri çakışınca
+10|8|TRT|1963’te 14 radyo çalışanı televizyon eğitimi için nereye gönderildi?|Hamburg Televizyonu’na|Berlin Televizyonu’na|Köln Televizyonu’na|BBC’ye|Almanya TRT’ye teknik yardım ve bağış cihaz verdi.|RAI’ye
+10|8|TRT|TRT’nin ilk yayını hangi tarihte yapıldı?|30 Ocak 1968|1 Mayıs 1964|29 Ekim 1967|30 Ocak 1969|Yayın yaklaşık 1 saat sürdü ve 1 milyon kişi izledi.|1 Mart 1972
+10|8|TRT|TRT’nin ilk yayınını “Başlarken” konuşmasıyla açan kimdir?|Mahmut Tali Öngören|Zafer Cilasun|Burhan Felek|Vedat Nedim Tör|Haberleri spiker Zafer Cilasun sundu.|Adnan Öztrak
+10|8|TRT|TRT’nin ilk dönem yayınlarında eğlence nasıl görülüyordu?|Amaç değil araç olarak|Başlıca yayın amacı olarak|Yalnızca haberden sonraki dolgu olarak|Ticari gelirin kaynağı olarak|Amaç ilkeli yayıncılıktı.|Eğitimden bütünüyle ayrı bir kuşak olarak
+10|8|TRT|1971 darbesinden sonra TRT ne hâline getirildi?|Tarafsız bir kamu iktisadi kuruluşu|Özerk kamu yayın kurumu|Bir bakanlığa bağlı genel müdürlük|Üniversiteye bağlı yayın merkezi|TRT Kanunu değişti, özerklik kaldırıldı.|Yerel yönetim yayın kuruluşu
+10|8|TRT|Halkın televizyona ilgisini artıran 1974 olayı hangisidir?|Kıbrıs Barış Harekâtı’nın naklen verilmesi|İzmir Akdeniz Oyunları’nın naklen verilmesi|Kıbrıs haberlerinin yalnızca radyodan duyurulması|TRT’nin ilk renkli yılbaşı yayını|Harekât televizyonda adım adım verildi.|İstanbul vericisinin deneme yayınına geçmesi
+10|8|TRT|1980’lerde TRT’deki en önemli yenilik nedir?|Renkli televizyon|Düzenli uydu yayıncılığı|Paralı televizyon|Yüksek çözünürlüklü yayın|Ayrıca Açıköğretim dersleri TV’den verildi.|Karasal sayısal yayın
+10|8|TRT|Turgut Özal’ın hükümet icraatlarını anlattığı program hangisidir?|İcraatın İçinden|Başlarken|Gündem|Açık Oturum|Program düzenli yayınlandı; TV propagandası partiler arasında tartışma yarattı.|32. Gün
+10|8|TRT|TRT 2 hangi yıl yayına başladı?|1986|1983|1984|1989|TRT 3 ve TRT GAP 1989’da yayına geçti.|1990
+10|8|TRT kanalları|TRT 2 18 Mart 2010’da hangi kanala dönüştü?|TRT Haber|TRT Belgesel|TRT Müzik|TRT HD|TRT 2 kapanarak TRT Haber oldu.|TRT Türk
+10|9|TRT kanalları|TRT 6 hangi lehçelerde yayın yapar?|Kırmançi ve Zazaca|Kırmançi ve Soranice|Soranice ve Zazaca|Zazaca ve Lurice|Haber, müzik, drama ve belgesel yayınlar.|Kırmançi ve Lurice
+10|9|TRT kanalları|Nevruz günü 21 Mart 2009’da yayına başlayan kanal hangisidir?|TRT Avaz|TRT Türk|TRT Müzik|TRT Çocuk|Orta Asya, Kafkasya ve Balkanlar’daki Türk dili konuşanlara hitap eder.|TRT Belgesel
+10|9|TRT kanalları|TRT Türk’ün yöneldiği bölge hangisidir?|Kafkasya ve Orta Asya|Balkanlar ve Avrupa|Kuzey Afrika ve Orta Doğu|Güney Asya ve Uzak Doğu|Dil ve düşünce birliği yaratmayı amaçlar.|Kuzey Amerika ve Okyanusya
+10|9|TRT kanalları|TRT Arapça yayınıyla yaklaşık kaç milyonluk coğrafyaya hitap etmeyi amaçlar?|350 milyon|250 milyon|300 milyon|400 milyon|Kanal 4 Nisan 2010’da yayına başladı.|450 milyon
+10|10|Özel TV|Türkiye’ye dönük ilk özel televizyon kanalı hangisidir?|Magic Box (Star 1)|Show TV|Kanal D|Cine 5|1990’da Eutelsat uydusundan kanal kiralayarak başladı.|Teleon
+10|10|Özel TV|Star 1 programları Türkiye’ye nasıl ulaşıyordu?|Türkiye’de hazırlanıp uyduyla Almanya’ya, oradan Türkiye’ye|Almanya’da hazırlanıp Türkiye’deki karasal vericiler üzerinden|Türkiye’de hazırlanıp Almanya’ya uğramadan yerli verici üzerinden|Almanya’da hazırlanıp Türkiye’ye karasal kablo bağlantısıyla|Anayasa özel kanala izin vermediği için bu yol seçildi.|Türkiye’de hazırlanıp İngiltere üzerinden uyduyla Türkiye’ye
+10|10|Özel TV|Türkiye’nin ilk paralı kanalı hangisidir?|Cine 5|Star 1|Teleon|HBB|Star 1’i Teleon, Show TV, Kanal 6, ATV gibi kanallar izledi.|Show TV
+10|10|Özel TV|1982 Anayasası’nın 133. maddesi ilk hâliyle ne diyordu?|Radyo ve televizyon istasyonları ancak devlet eliyle kurulur|Radyo istasyonları devlet, televizyon istasyonları özel girişim eliyle kurulur|Radyo ve televizyon istasyonları kamu ve özel girişim eliyle kurulabilir|Radyo ve televizyon istasyonları yalnızca yerel yönetimler eliyle kurulur|Bu yüzden özel kanallar uzun süre tartışıldı.|Radyo ve televizyon istasyonları izinle yalnızca özel girişim eliyle kurulur
+10|10|Özel TV|Özel radyo ve televizyonlara yasal dayanak sağlayan Anayasa değişikliği hangi yıl yapıldı?|1993|1990|1992|1994|Madde 133’e göre kurmak ve işletmek kanunla düzenlenecek şartlarla serbest oldu.|1995
+10|10|Özel TV|RTÜK hangi yıl kuruldu?|1994|1990|1993|1995|3984 sayılı kanun gereği 1994’te kuruldu.|1997
+10|10|Özel TV|RTÜK’ün yetkileri arasında hangisi vardır?|Uyarı, program durdurma ve para cezası vermek|Özel kanallarda görev alacak sunucuları atamak|Belediyelerin yayın bütçelerine ödenek ayırmak|Kanallar adına reklam sözleşmesi yapmak|RTÜK ulusal, bölgesel ve yerel yayıncıları denetler.|Kamu kanallarının günlük yayın akışını hazırlamak
+10|10|Özel TV|Türkiye’de yaklaşık kaç televizyon kanalı olduğu sanılmaktadır?|553|453|503|603|247 karasal, 205 uydu, 101 kablo kanalı vardır.|653
 `;

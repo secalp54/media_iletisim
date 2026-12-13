@@ -138,7 +138,7 @@ export const unit = {
 export const rows = `
 7|3|Magazin|Magazin gazeteciliğinin diğer adı nedir?|Bulvar gazeteciliği|Fikir gazeteciliği|Araştırmacı gazetecilik|Objektif gazetecilik|Magazin gazeteciliğine bulvar gazeteciliği de denir.
 7|3|Magazin|Magazin gazetelerinin okuru fikir gazetelerine göre nasıldır?|Çok daha fazladır|Çok daha azdır|Eşittir|Hiç yoktur|Magazin gazetelerinin izleyicisi çok daha fazladır.
-7|3|Magazin|Magazin gazetelerinin sayfa düzeni nasıldır?|Bol resimli, büyük puntolu, az haberli|Resimsiz ve yoğun yazılı|Sadece köşe yazılı|Sadece reklamlı|Magazin gazeteleri bol resimli, büyük puntolu ve az haberlidir.
+7|3|Magazin|Magazin gazetelerinin sayfa düzeni nasıldır?|Bol resimli, büyük puntolu, az haberli|Küçük puntolu, çok haberli, mümkün olduğunca az görselli|Uzun başyazılı, düz yazı yoğunluklu, resimsiz|Sayfa boyunca birden çok kısa ilan ve dar manşetli|Magazin gazeteleri bol resimli, büyük puntolu ve az haberlidir.|Standart puntoyla, çok sayıda kısa ekonomi verisiyle dolu
 7|3|Magazin|Magazin gazetelerinin amacı nedir?|Eğlendirirken bilgi vermek|Bilimsel makale yayımlamak|Sadece eleştirmek|Siyasi propaganda|Amaçları eğlendirirken bilgi vermektir.
 7|3|Magazin|Magazin gazetelerinin günlük haber bütçesini ne oluşturur?|Fantazyaya dönük tatlı haberler|Ciddi ekonomi haberleri|Bilimsel raporlar|Resmî duyurular|Haber bütçesini kurmaca tatlı haberler oluşturur.
 7|3|Yöneliş|Magazin gazeteciliği ilk nerede denendi?|İngiltere|ABD|Almanya|Fransa|Magazin gazeteciliği önce İngiltere’de denendi.
@@ -163,7 +163,7 @@ export const rows = `
 7|4|Bildirge|Gazetecinin hakları neyin temelidir?|Halkın haber alma hakkı ve ifade özgürlüğünün|Reklam gelirinin|Patronun çıkarının|Hükümetin politikasının|Gazetecinin hakları halkın haber alma hakkının temelidir.
 7|4|Bildirge|Meslek ilkelerinde değerlendirme mercii öncelikle nedir?|Vicdanlar|Mahkemeler|Patronlar|Reklamcılar|Değerlendirme mercii öncelikle vicdanlardır.
 7|5|Sorumluluk|Gazeteci basın özgürlüğünü hangi hak adına kullanır?|Halkın doğru haber alma hakkı|Patronun kâr hakkı|Reklam verenin hakkı|Kendi şöhret hakkı|Gazeteci basın özgürlüğünü halkın doğru haber alma hakkı adına kullanır.
-7|5|Sorumluluk|Gazetecinin halka karşı sorumluluğu neyden önce gelir?|İşverenine ve kamu otoritelerine karşı sorumluluğundan|Hiçbir şeyden|Reklamdan sonra gelir|Sadece kendine karşı sorumluluğundan|Halka karşı sorumluluk diğer tüm sorumluluklardan önce gelir.
+7|5|Sorumluluk|Gazetecinin halka karşı sorumluluğu neyden önce gelir?|İşverenine ve kamu otoritelerine karşı sorumluluğundan|Yalnızca meslektaşlarına karşı sorumluluğundan|Yalnızca çalıştığı gazetenin sayfa düzeninden|Yalnızca kişisel çalışma planından|Halka karşı sorumluluk diğer tüm sorumluluklardan önce gelir.|Yalnızca haberin görselini hazırlayanlara karşı sorumluluğundan
 7|5|Sorumluluk|Gazeteci hangi uygulamalarla mücadele etmelidir?|Sansür ve otosansür|Haber ve yorum|Doğruluk ve dürüstlük|Okur mektupları|Gazeteci her türlü sansür ve otosansürle mücadele etmelidir.
 7|5|Hak|Gazeteci hangi duruma zorlanamaz?|İnanmadığı bir görüşü savunmaya|Haber yazmaya|Kaynak araştırmaya|Düzeltme yapmaya|Gazeteci inanmadığı bir görüşü savunmaya zorlanamaz.
 7|5|Hak|Kaynakların gizliliği ilkesi gereği gazeteci neye zorlanamaz?|Kaynağını açıklamaya ve tanıklık yapmaya|Haber yazmaya|Düzeltme yapmaya|Örgütlenmeye|Gazeteci kaynağını açıklamaya zorlanamaz.

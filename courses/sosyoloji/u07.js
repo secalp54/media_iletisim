@@ -149,7 +149,7 @@ export const rows = `
 7|4|Murdock|Murdock’a göre hangi işlev olmadan ailenin yaşamını sürdürmesi olanaksızdır?|Ekonomik işlev|Eğitim işlevi|Dinî işlev|Siyasal işlev|Ekonomik işlev olmadan aile yaşayamaz.
 7|4|Parsons|Aileye işlevsel bakışın temelini oluşturan sosyolog kimdir?|Talcott Parsons|Engels|Leach|Murdock|İşlevsel bakışın temeli Parsons’tır.
 7|4|Parsons|Parsons’a göre aile toplumsallaşmanın neyidir?|Birincil aracısı|Son aşaması|Engeli|Düşmanı|Aile toplumsallaşmanın birincil aracısıdır.
-7|5|Parsons|Parsons’un kavramsallaştırdığı aile modeli hangisidir?|Modern sanayi toplumundaki çekirdek aile|Geniş aile|Anaerkil aile|Üvey aile|Parsons’un modeli çekirdek ailedir.
+7|5|Parsons|Parsons’un kavramsallaştırdığı aile modeli hangisidir?|Modern sanayi toplumundaki çekirdek aile|Modern sanayi toplumundaki geniş aile|Tarım toplumundaki çok kuşaklı aile|Göçebe toplumdaki geniş akrabalık grubu|Parsons’un modeli çekirdek ailedir.|Geleneksel toplumdaki aşiret tipi hane
 7|5|Parsons|Parsons’a yapılan en önemli eleştiri nedir?|Ataerkil burjuva ailesini norm alması|Aileyi önemsememesi|Sadece köyleri incelemesi|Marksist olması|En önemli eleştiri ataerkil burjuva ailesini norm almasıdır.
 7|5|Olumsuz|“Aile kimin için ve ne için işlevseldir?” sorusunu soran yazarlar kimlerdir?|E. Vogel ve N. Bell|Engels ve Marx|Parsons ve Murdock|Leach ve Giddens|Bu soru Vogel ve Bell’e aittir.
 7|5|Leach|Kaçış Dünyası mı? adlı çalışmanın yazarı kimdir?|E. Leach|Parsons|Murdock|Engels|Bu çalışma E. Leach’e aittir.
@@ -165,7 +165,7 @@ export const rows = `
 7|6|Ataerkil|En yaygın aile sistemi hangisidir?|Ataerkil aile|Anaerkil aile|Üvey aile|Geniş aile|En yaygın sistem ataerkil ailedir.
 7|6|Ataerkil|Ataerkil ailenin birincil görevi nedir?|Ocağı söndürmeyecek bir erkek çocuğa sahip olmak|Mülkü bölmek|Anneyi reis yapmak|Göç etmek|Birincil görev ocağı sürdürecek bir erkek çocuktur.
 7|6|Çekirdek|Çekirdek aileyi bir arada tutan en önemli unsur nedir?|Anne ve babanın karşılıklı bağlılığı|Büyükbabanın otoritesi|Mülkiyet|Akrabalar|En önemli unsur eşlerin karşılıklı bağlılığıdır.
-7|6|Çekirdek|Büyük aileden çekirdek aileye geçişi ne kolaylaştırmıştır?|Toplumsal mobilite|Tarım|Din|Savaş|Artan toplumsal mobilite bu geçişi kolaylaştırdı.
+7|6|Çekirdek|Büyük aileden çekirdek aileye geçişi ne kolaylaştırmıştır?|Toplumsal mobilite|Kırsal hane üyelerinin arsa ve toprağa daha sıkı bağlanması|Aile üyelerinin geçim için aynı mekânda zorunlu olarak birikmesi|Kuşaklar arası mülkiyet aktarımının aileyi daha fazla genişletmesi|Artan toplumsal mobilite bu geçişi kolaylaştırdı.|Akrabalık otoritesinin kırsal üretimde giderek yoğunlaşması
 7|7|Geniş|Geniş ailede aile reisi kimdir?|En yaşlı üye|En genç üye|En zengin üye|Anne|Aile reisi en yaşlı üyedir.
 7|7|Geniş|Geniş aile en çok hangi topluluklarda görülür?|Tarımla geçinen topluluklarda|Büyük sanayi kentlerinde|Sadece ABD’de|Sadece üniversitelerde|Geniş aile tarımla geçinen topluluklarda görülür.
 7|7|Sanayi|Sanayi toplumunda üretim nereye transfer olmuştur?|Fabrikalara|Evlere|Tarlalara|Okullara|Üretim fabrikalara geçmiştir.

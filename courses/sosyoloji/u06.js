@@ -135,7 +135,7 @@ export const unit = {
 export const rows = `
 6|3|Kültür|Kültür kelimesinin kökeni hangisidir?|Latince culture|Arapça hars|Yunanca polis|Farsça ferheng|Kültür Latince culture kelimesinden gelir.
 6|3|Kültür|Almanca ve İngilizce eserlerde kültür kelimesinin ağır basan anlamı nedir?|Sosyal yaşayış|İnsanı insan yapan bilgiler|Tarım|Sanat|Bu dillerde ağır basan anlam sosyal yaşayıştır.
-6|3|Kültür|Kültür bir sosyal grubun nelerinden oluşur?|Değerleri, normları ve maddi eserleri|Sadece binaları|Sadece paraları|Sadece dili|Kültür değerler, normlar ve maddi eserlerden oluşur.
+6|3|Kültür|Kültür bir sosyal grubun nelerinden oluşur?|Değerleri, normları ve maddi eserleri|Siyasal yönetim biçimi, coğrafya ve nüfus sayısı|Yalnızca hukuk düzeni, mahkeme ve cezalar|Yalnızca dil, dil bilgisi ve alfabe|Kültür değerler, normlar ve maddi eserlerden oluşur.|Yalnızca gelir dağılımı, ücret ve mülkiyet biçimi
 6|3|Tanım|Kültürü “bilgi, inanç, sanat, ahlak, hukuk, örf ve adetlerden oluşan karmaşık bütün” olarak tanımlayan kimdir?|Tylor|Linton|Eliot|Gökalp|Bu tanım Tylor’a aittir.
 6|3|Tanım|“Bir topluma ait tüm hayat biçimine kültür denir” tanımı kime aittir?|R. Linton|Tylor|Malinowski|M. Turhan|Bu tanım R. Linton’a aittir.
 6|3|Tanım|Kültürü bir toplumun maddi ve manevi değerlerinin bütünü olarak tanımlayan kimdir?|M. Turhan|Z. Gökalp|T. S. Eliot|Tylor|Bu tanım M. Turhan’a aittir.

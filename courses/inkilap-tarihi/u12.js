@@ -166,7 +166,7 @@ export const unit = {
 
 export const rows = `
 12|2|Çekilme|Mustafa Kemal ordunun nereye çekilmesine karar verdi?|Sakarya’nın doğusuna|İzmir’e|Bursa’ya|Kızılırmak’ın batısına|Ordu Sakarya’nın doğusuna çekildi.
-12|2|Çekilme|Ordunun geri çekilmesinin sebebi nedir?|Üstün Yunan ordusu karşısında Eskişehir mevzilerinde yok olma ihtimali|Erzak bitmesi|Padişahın emri|Fransız saldırısı|Ordu ile düşman arasına mesafe konması şarttı.
+12|2|Çekilme|Ordunun geri çekilmesinin sebebi nedir?|Üstün Yunan ordusu karşısında Eskişehir mevzilerinde yok olma ihtimali|Ordunun daha iyi mevzilere çekilmeden Yunan birliklerini kuşatmaya çalışması|İngilizlerin İstanbul’dan gönderdiği birliklerin Eskişehir’e girmesi|Fransızların kuzey hattını savunmasız bırakan doğrudan taarruzu|Ordu ile düşman arasına mesafe konması şarttı.|Barış görüşmelerinin ardından ordunun dağıtılmasına ilişkin kararın çıkması
 12|2|Çekilme|Geri çekilmenin TBMM’deki sonucu ne oldu?|Muhalifler Mustafa Kemal’i sorumlu tutup yeni bir kriz çıkardı|Meclis dağıldı|Mustafa Kemal istifa etti|Meclis İstanbul’a taşındı|Muhalefet Mustafa Kemal’i sorumlu tuttu.
 12|3|Başkomutan|Başkomutanlık meselesi hangi tarihte gizli oturumda görüşüldü?|4 Ağustos 1921|5 Ağustos 1921|23 Ağustos 1921|19 Eylül 1921|4 Ağustos 1921 gizli oturumunda görüşüldü.
 12|3|Başkomutan|Başkumandanlık Kanunu hangi tarihte kabul edildi?|5 Ağustos 1921|7 Ağustos 1921|23 Nisan 1920|20 Ocak 1921|5 Ağustos 1921’de kabul edildi.
@@ -237,7 +237,7 @@ export const rows = `
 12|16|Kurtuluş|Trakya dışında Anadolu’da düşman askeri kalmadığı tarih hangisidir?|18 Eylül 1922|9 Eylül 1922|30 Ağustos 1922|11 Ekim 1922|18 Eylül’de Anadolu’da düşman kalmadı.
 12|17|Zafer|Büyük Zafer’de Yunan ordusunun yaklaşık kaç kişisi ölü, yaralı ya da esir oldu?|120.000-130.000|10.000-20.000|200.000|50.000|200 binlik ordunun 120-130 bini kaybedildi.
 12|17|Zafer|Büyük Zafer’in Türk tarafına toplam insan kaybı kaçtır?|13.476|2.318|120.000|5.713|Toplam kayıp 13.476 kişidir.
-12|17|Zafer|Büyük Zafer neyi kesin olarak bertaraf etti?|Mondros ile başlayıp Sevr ile tamamlandığı sanılan Türk milletini parçalama planını|Saltanatı|Hilafeti|Kapitülasyonları|Parçalama planı kesin olarak bitti.
+12|17|Zafer|Büyük Zafer neyi kesin olarak bertaraf etti?|Mondros ile başlayıp Sevr ile tamamlandığı sanılan Türk milletini parçalama planını|İstanbul hükûmetinin idarî kadrolarını yeniden toplama planını|Savaşın ardından bütün dış borçların tek kararla silinmesi planını|Ordunun yeniden yapılacağına ilişkin askerî düzenleme planını|Parçalama planı kesin olarak bitti.|Cumhuriyetin kısa sürede ilan edilmesini öngören iç siyaset planını
 12|17|Zafer|Büyük Zafer’in dünya milletlerine gösterdiği nedir?|Özgürlük ve bağımsızlık aşkının önünde hiçbir ordunun duramayacağı|Büyük devletlerin yenilmez olduğu|Savaşın kaçınılmaz olduğu|Sömürgeciliğin haklı olduğu|Esir milletlere umut oldu.
 12|18|Zafer|Büyük Zafer’den sonra imzalanan antlaşmalar hangileridir?|Mudanya Mütarekesi ve Lozan Barış Antlaşması|Sevr ve San Remo|Moskova ve Kars|Gümrü ve Ankara İtilafnamesi|Zaferden sonra Mudanya ve Lozan geldi.
 `;

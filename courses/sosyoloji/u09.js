@@ -123,7 +123,7 @@ export const unit = {
 export const rows = `
 9|3|Sapma|Toplumsal kuralların ihlal edilmesine ne denir?|Sapma|Kontrol|Toplumsallaşma|Uyum|Bu tanım sapmaya aittir.
 9|3|Sapma|Sapma için hangisi doğrudur?|Toplumdan topluma değişir|Her yerde aynıdır|Sadece köylerde görülür|Hiç cezalandırılmaz|Sapma toplumdan topluma değişir.
-9|3|Sapma|Sapma için “evrenseldir” denmesinin nedeni nedir?|Her ülkede kurallar vardır ve zaman zaman ihlal edilir|Sadece bir ülkede görülür|Hiç kural yoktur|Sadece eski çağlarda vardı|Her ülkede kurallar çiğnenir, bu yüzden sapma evrenseldir.
+9|3|Sapma|Sapma için “evrenseldir” denmesinin nedeni nedir?|Her ülkede kurallar vardır ve zaman zaman ihlal edilir|Farklı toplumlar aynı davranışları aynı yoğunlukta ihlal eder|Toplumlar yalnızca aynı yazılı hukuk kurallarını benimser|Sapma tanımları toplum ve tarih değişse de hiç değişmez|Her ülkede kurallar çiğnenir, bu yüzden sapma evrenseldir.|İhlaller yalnızca sanayi toplumları ortaya çıkınca görülür
 9|3|Kontrol|Sapkın davranışı önleme ya da düzeltme çabasına ne denir?|Toplumsal kontrol|Sapma|Anomi|Yaftalama|Bu toplumsal kontroldür.
 9|3|Kontrol|Toplumsal kontrolün en etkili aracı nedir?|Toplumsallaşma|Hapishane|Para cezası|Göç|En etkili araç toplumsallaşmadır.
 9|3|Kontrol|Toplumsallaşma neden her zaman istendiği gibi sonuçlanmaz?|İnsanlar robot olmadığı için|Okullar olmadığı için|Kanun olmadığı için|Aile olmadığı için|İnsanlar robot değildir.

@@ -410,7 +410,7 @@ export const rows = `
 3|8|Tanzimat|Kölelik hangi yıl yayınlanan fermanla yasaklandı?|1857|1846|1839|1876|1846’da köle pazarı kapandı, 1857’de kölelik yasaklandı.
 3|9|Tanzimat|1864 Vilayet Nizamnamesi’ne göre en küçük idari birim hangisidir?|Karye (köy)|Kaza|Sancak|Vilayet|Karye en küçük birimdir; sırasıyla kaza, sancak ve vilayete bağlanır.
 3|9|Tanzimat|Vilayet Nizamnameleri ile hangi ülkenin idari yapısı örnek alındı?|Fransa|İngiltere|Rusya|Avusturya|Fransız idari yapılanması örnek alındı.
-3|9|Tanzimat|Tanzimat döneminde yaşanan en büyük değişim nedir?|Özel gazetelerin çıkması ve halkı aydınlatan siyasi yazılar|Saltanatın kaldırılması|Matbaanın kurulması|Yeniçerilerin kaldırılması|En büyük gelişme özel gazetelerin çıkmasıdır.
+3|9|Tanzimat|Tanzimat döneminde yaşanan en büyük değişim nedir?|Özel gazetelerin çıkması ve halkı aydınlatan siyasi yazılar|İlk Türkçe resmî gazetenin çıkışıyla bütün haberlerin tek kaynağa bağlanması|Basılı haberlerin yerini bütünüyle resmî tebliğlerin alması|Parti yayınlarının gazetelerin yerini alması ve halkın tartışmalardan çekilmesi|En büyük gelişme özel gazetelerin çıkmasıdır.|Yalnızca edebiyat dergilerinin artması ve siyasal yazıların yayımlanmaması
 3|9|Tanzimat|Yeni Osmanlılar Cemiyeti hangi yıl kuruldu?|1865|1839|1876|1908|Yeni Osmanlılar 1865’te kuruldu.
 3|9|Tanzimat|Yeni Osmanlılar hangi Avrupa örgütünü örnek almıştır?|Carbonari Cemiyeti|Mason Locaları|Etnik-i Eterya|Hınçak Komitesi|Özgürlük mücadelesi veren Carbonari Cemiyeti örnek alındı.
 3|9|Tanzimat|Yeni Osmanlıların temel isteği nedir?|Meşruti monarşi ve parlamento|Cumhuriyet|Mutlak monarşi|Halifeliğin kaldırılması|Halkın yönetime katıldığı meşruti monarşi istediler.

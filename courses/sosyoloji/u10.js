@@ -117,11 +117,11 @@ export const unit = {
 };
 
 export const rows = `
-10|3|İlke|Sosyolojik teoriler neye odaklanır?|Suçlu ve normal bireyler arasındaki farklara|Sadece genetiğe|Sadece iklime|Sadece hukuka|Sosyolojik teoriler suçlu ve normal bireyler arasındaki farklara odaklanır.
+10|3|İlke|Sosyolojik teoriler neye odaklanır?|Suçlu ve normal bireyler arasındaki farklara|Suça verilen cezanın yalnızca yasal sürelerine|Bireyin kalıtsal özellikleriyle hastalık riski arasındaki ilişkilere|Cezaevi mimarisi ve kurumların fiziki düzenine|Sosyolojik teoriler suçlu ve normal bireyler arasındaki farklara odaklanır.|Sadece bireyin biyolojik gelişimine ve reflekslerine
 10|3|İlke|Sosyolojiye göre suç neyle güçlü biçimde ilişkilidir?|Modern kent yaşamıyla|Köy yaşamıyla|Spor yaşamıyla|Sanatla|Suç modern kent yaşamıyla güçlü biçimde ilişkilidir.
-10|3|İlke|Sosyolojiye göre suç nereden öğrenilir?|Günlük yaşam durumlarından|Sadece filmlerden|Sadece kitaplardan|Doğuştan gelir|Suç günlük yaşamdan öğrenilir.
+10|3|İlke|Sosyolojiye göre suç nereden öğrenilir?|Günlük yaşam durumlarından|Doğuştan gelen ve ilişkilerden bağımsız eğilimlerden|Salt yazılı yasal metinlerden|Yalnız resmî cezaların uygulanmasından|Suç günlük yaşamdan öğrenilir.|Sadece genetik özelliklerin kuşaktan kuşağa geçmesinden
 10|3|Durkheim|İşlevselci teori kimin düşüncelerine dayanır?|Durkheim|Marx|Sutherland|Lemert|İşlevselci teori Durkheim’e dayanır.
-10|3|Durkheim|Durkheim suçu nasıl görür?|Normal ve işlevsel|Tamamen anormal|Hiç görülmeyen|Sadece zararlı|Durkheim suçu normal ve işlevsel görür.
+10|3|Durkheim|Durkheim suçu nasıl görür?|Normal ve işlevsel|Normal bir durum olsa da toplumsal sonuçtan yoksun|Anormal bir aksaklık ve bütünüyle işlevsiz|Kural olmayan toplumlarda ortaya çıkan geçici bir olgu|Durkheim suçu normal ve işlevsel görür.|Toplumsal değil, yalnız biyolojik nedenlerle açıklanan olgu
 10|3|Durkheim|Durkheim’e göre suça tepki neyi güçlendirir?|Toplumsal bağları|Suç oranını|Yalnızlığı|Yoksulluğu|Suça tepki toplumsal bağları güçlendirir.
 10|3|Durkheim|Durkheim’e göre suç ne zaman anormal hâl alır?|Aşırı bir orana yükseldiğinde|Hiç görülmediğinde|Azaldığında|Cezalandırıldığında|Suç aşırı orana yükselince anormal olur.
 10|3|Alt kültür|Sapmanın kaynağını kişinin toplumsal yapıdaki konumunda arayan teoriler hangileridir?|Yapısal teoriler|Etkileşimci teoriler|Biyolojik teoriler|Psikolojik teoriler|Bunlar yapısal teorilerdir.

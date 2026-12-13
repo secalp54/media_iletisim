@@ -125,7 +125,7 @@ export const rows = `
 4|3|Araçlar|Olayları derinlemesine öğrenmek için hangi araç okunur?|Gazete|Radyo|Televizyon|Afiş|Derinlik için gazete okunur.
 4|3|Haber|Gazeteciliğin en önemli ve temel işlevi nedir?|Haber verme|Eğlendirme|Reklam|Satış|Haber verme gazeteciliğin temel işlevidir.
 4|3|Haber|Haber verme işlevine yöneltilen eleştirilerden biri hangisidir?|Bazı sorunların aşırı abartılması|Haberlerin çok kısa olması|Gazetelerin pahalı olması|Radyonun yavaş olması|Eleştirilere göre bazı sorunlar abartılır ya da hiç önemsenmez.
-4|3|Tanım|Gazetecilik tanımına göre haber malzemesi sayılan bilgilerle ne yapılır?|Toplanır, yazılır, düzenlenir ve dağıtılır|Sadece saklanır|Sadece satılır|Yok edilir|Gazetecilik bu dört işlemi içerir.
+4|3|Tanım|Gazetecilik tanımına göre haber malzemesi sayılan bilgilerle ne yapılır?|Toplanır, yazılır, düzenlenir ve dağıtılır|Toplanır, ancak yayından önce düzenlenmeden arşivlenir|Doğrudan kaynaklardan yayına, yazılmadan aktarılır|Yalnızca başlıklara ayrılır ve kaynaklara geri gönderilir|Gazetecilik bu dört işlemi içerir.|Dağıtılırken düzenleme ve yazma aşamaları atlanır
 4|3|Tanım|Ünitedeki tanıma göre gazeteci kişileri neye sevk eder?|Düşünmeye|Satın almaya|Oy vermeye|Eğlenmeye|Gazeteci kişileri bilgilendirerek düşünmeye sevk eder.
 4|4|İşlevler|Aşağıdakilerden hangisi haber vermenin yanında araçların yerine getirdiği işlevlerden biridir?|Kamuoyu oluşturma ve ikna|Vergi toplama|Yasa yapma|Yargılama|Kamuoyu oluşturma, eğitim, eğlendirme ve reklam bu işlevlerdendir.
 4|4|İşlevler|Fikir ve değerlerin aktarımı hangi işlevle bütünleşir?|Eğitim|Reklam|Oyalama|Satış|Fikir ve değer aktarımı eğitim işleviyle bütünleşir.

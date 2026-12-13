@@ -123,7 +123,7 @@ export const unit = {
 
 export const rows = `
 3|4|Dili etkileyen olgular|Ünitede dili etkileyen olgular arasında hangisi sayılmaz?|İklim değişikliği|Kültür|Siyaset|Teknoloji|Ünitede kültür, din, zaman, siyaset ve teknoloji sayılır.
-3|4|Dili etkileyen olgular|Dilin birçok alanla karşılıklı ilişki içinde olmasının sebebi nedir?|Hem toplumsal hem bireysel olması ve kuşaktan kuşağa aktarılması|Yalnızca yazıyla aktarılması|Sadece bir kişiye ait olması|Hiç değişmemesi|Dil hem toplumsal hem bireyseldir ve kuşaktan kuşağa aktarılır.
+3|4|Dili etkileyen olgular|Dilin birçok alanla karşılıklı ilişki içinde olmasının sebebi nedir?|Hem toplumsal hem bireysel olması ve kuşaktan kuşağa aktarılması|Dil bilgisi kurallarının yalnız eğitim kurumlarında belirlenmesi|Dilin yalnız resmî metinlerde standartlaştırılması|Konuşma dilinin toplumların geçmişinden bağımsız olması|Dil hem toplumsal hem bireyseldir ve kuşaktan kuşağa aktarılır.|Söz dağarcığının değişmeden bütün bireylerde aynı kalması
 3|4|Dil-din|Ünitede dünyadaki en eski yazılı eserler olarak hangileri gösterilir?|Kutsal kitaplar|Orhun Yazıtları|Sözlükler|Gazeteler|Kutsal kitaplar dünyadaki en eski yazılı eserlerdir.
 3|4|Dil-din|Uygurlar döneminde Türklerin inandığı dinler hangileridir?|Maniheizm ve Budizm|İslamiyet ve Hristiyanlık|Şamanizm ve Musevilik|Zerdüştlük ve Hinduizm|Uygurlar döneminde Maniheizm ve Budizm’e inanılmıştır.
 3|4|Dil-din|Uygurca “yalanguk” kelimesinin anlamı nedir?|İnsan|Ermiş|Öğreti|Kitap|Yalanguk insan demektir.
@@ -132,7 +132,7 @@ export const rows = `
 3|4|Dil-din|Uygurca “sutra” kelimesi neyi ifade eder?|Burkanların hayatlarını anlatan kitapları|Budizm felsefesini|İnsanı|Ermişi|Sutra, burkanların hayatlarını anlatan kitaplardır.
 3|4|Dil-din|Uygurca “bodhisatva” kelimesinin anlamı nedir?|Ermiş|İnsan|Ruh|Öğreti|Bodhisatva ermiş demektir.
 3|4|Dil-din|Uygurca Budist kelimelerin çoğunun bugün yaşamamasının sebebi nedir?|Dil kullanıcılarının genelinin ihtiyacını karşılamamaları|Yazıya hiç geçirilmemeleri|Çok uzun kelimeler olmaları|Yasaklanmaları|Diller toplumun ihtiyacına göre şekillenir; ihtiyaç olmayan kelime yaşamaz.
-3|4|Dil-zaman|Dillerin zaman içinde ses ve yapı bakımından değişmesi ünitede nasıl değerlendirilir?|Canlı bir yapı için oldukça doğaldır|Dilin bozulduğunu gösterir|Yalnızca Türkçede görülür|Hiç görülmez|Dil canlı olduğu için bu değişiklikler doğaldır.
+3|4|Dil-zaman|Dillerin zaman içinde ses ve yapı bakımından değişmesi ünitede nasıl değerlendirilir?|Canlı bir yapı için oldukça doğaldır|Her değişimi dilin bozulması sayar|Ses değişimini doğal, yapı değişimini her zaman kusur sayar|Yapı değişimini doğal, ses değişimini her zaman kusur sayar|Dil canlı olduğu için bu değişiklikler doğaldır.|Değişmeyi yazının icadından sonra sona ermiş bir süreç sayar
 3|4|Dil-zaman|Köl Tigin yazıtından alınan cümle hangi yılda yazılmıştır?|732|1899|1040|1453|Köl Tigin yazıtı 732 tarihlidir.
 3|4|Dil-zaman|Ünitede örnek verilen Tevfik Fikret dizeleri hangi yılda yazılmıştır?|1899|732|1911|1935|Tevfik Fikret’in dizeleri 1899 yılına aittir.
 3|4|Dil-zaman|Köl Tigin yazıtındaki “toḳurḳaḳ” kelimesi bugün hangi şekilde kullanılır?|Tok|Tokat|Toprak|Topak|toḳurḳaḳ bugün tok biçimindedir.
@@ -149,7 +149,7 @@ export const rows = `
 3|5|Dil-teknoloji|Her yeni teknolojik icadın dile etkisi nedir?|Dile yeni bir kelime eklenmesini gerektirir|Dilden kelime eksiltir|Alfabeyi değiştirir|Hiç etkisi yoktur|Her icat yeni bir kelime ihtiyacı doğurur.
 3|5|Dil-teknoloji|Ünitede hangi yıllardan önce hiçbir dilde bilgisayarı karşılayan bir kelime olmadığı söylenir?|1830’lu yıllar|1730’lu yıllar|1930’lu yıllar|1990’lı yıllar|1830’lu yıllardan önce bilgisayar kelimesi yoktu.
 3|5|Dil-kültür|Ünitede dili etkileyen unsurların belki de en önemlisi olarak hangisi gösterilir?|Kültür|Teknoloji|Siyaset|Din|Dili etkileyen en önemli unsur kültürdür.
-3|5|Dil-kültür|“Ana unsur kültürdür, dil yalnızca kültürün aktarıcısıdır.” anlayışı için ünite ne der?|Kesinlikle yanlıştır, çünkü dil de kültürü şekillendirir|Tamamen doğrudur|Yalnızca eski dönemler için doğrudur|Sadece İngilizce için doğrudur|Dil ile kültür arasında karşılıklı ilişki vardır.
+3|5|Dil-kültür|“Ana unsur kültürdür, dil yalnızca kültürün aktarıcısıdır.” anlayışı için ünite ne der?|Kesinlikle yanlıştır, çünkü dil de kültürü şekillendirir|Doğrudur; dil kültürü değiştirmeden olduğu gibi taşır|Kısmen doğrudur; dil kültürü sadece yazılı metinlerde etkiler|Doğrudur; kültür dili ancak kelime hazinesi yoluyla etkiler|Dil ile kültür arasında karşılıklı ilişki vardır.|Doğrudur; dilin kültür üzerindeki etkisi yalnızca geçici bir durumdur
 3|5|Dil-kültür|Aksan’a göre Türkiye’yi hiç tanımayan bir yabancı, Türk kültürünü nasıl tanıyabilir?|Türkçenin söz varlığını inceleyerek|Yalnızca tarih kitapları okuyarak|Türkiye’ye gelerek|Türk yemekleri yiyerek|Aksan: iyi bir Türkçe öğrenimiyle söz varlığını inceleyen yabancı kültürü tanır.
 3|5|Dil-kültür|Ünitede “her toplumun dili” nasıl tanımlanır?|Kültürünün aynası|Siyasetin aracı|Teknolojinin ürünü|Dinin kitabı|Her toplumun dili kültürünün aynasıdır.
 3|5|Akrabalık adları|Ünitede dünya dilleri arasında en çok akrabalık adına sahip dil olarak hangisi gösterilir?|Türkçe|İngilizce|Arapça|Çince|Türkçe en çok akrabalık adına sahip dildir.

@@ -124,7 +124,7 @@ export const rows = `
 6|3|Ulusal|Bütün yurtta olup biteni yansıtan ve ülke düzeyinde dağıtılan basına ne denir?|Ulusal basın|Yerel basın|Bölgesel basın|Uluslararası basın|Bu basın ulusal basındır.
 6|3|Ulusal|Türkiye’de ulusal gazetelerin toplam basımı ne kadardır?|3,5-4 milyon|500 bin|10 milyon|1 milyon|Toplam basım 3,5-4 milyon kadardır.
 6|3|Ulusal|Türkiye’de ulusal basının merkezi neresidir?|İstanbul|Ankara|İzmir|Erzurum|Ulusal basının merkezi İstanbul’dur.
-6|3|Ulusal|Günümüzde ulusal basın organları nasıl yayın yapmaktadır?|Şirketleşerek, hatta holdingleşerek|Sadece devlet eliyle|Gönüllülerle|Sadece el yazısıyla|Ulusal basın şirketleşerek ve holdingleşerek yayın yapar.
+6|3|Ulusal|Günümüzde ulusal basın organları nasıl yayın yapmaktadır?|Şirketleşerek, hatta holdingleşerek|Merkezden yönetilen tek bir kamu yayın bürosunun parçası olarak|Sadece gönüllü yerel dernekler içinde ve gelir olmadan|Dağıtım ağı kurmayan küçük editoryal topluluklar olarak|Ulusal basın şirketleşerek ve holdingleşerek yayın yapar.|Yayınları tek tek bireysel çalışanlara ait birlikler olarak
 6|3|Uluslararası|Bulunduğu ülke dışında başka ülkelerde de yayınlanan basına ne denir?|Uluslararası basın|Yerel basın|Ulusal basın|Bölgesel basın|Bu basın uluslararası basındır.
 6|3|Uluslararası|Aşağıdakilerden hangisi uluslararası basın kuruluşuna örnektir?|Le Monde|Fanatik|Envar-ı Şarkiye|Yeni Asır|Le Monde uluslararası basın örneğidir.
 6|3|Uluslararası|Uluslararası gazeteler dünyadaki gelişmeleri aktarırken neyden yararlanır?|Uluslararası haber ajanslarından|Yerel muhtarlardan|Dedikodudan|Sadece okur mektuplarından|Uluslararası haber ajanslarının haberlerinden yararlanırlar.

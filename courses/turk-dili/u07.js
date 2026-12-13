@@ -164,7 +164,7 @@ export const rows = `
 7|8|İsimden fiil|Eski Türkçeden beri çok işlek olan isimden fiil yapım eki hangisidir?|+lA-|+CI|-mA|-I|+lA- Eski Türkçeden beri işlek bir isimden fiil yapım ekidir.
 7|8|İsimden fiil|“Hazırla-, kaşıkla-, kokla-” fiillerinde hangi tür yapım eki vardır?|İsimden fiil yapan ek|Fiilden isim yapan ek|İsimden isim yapan ek|Fiilden fiil yapan ek|+lA- isimden fiil yapar.
 7|8|Fiilden isim|“Getiri, dizi, koşu, takı, yapı” kelimelerindeki ek hangisidir?|-I/-U|-mA|+CI|+lA-|-I/-U fiilden isim yapan işlek bir ektir.
-7|8|Fiilden isim|-I/-U eki daha çok hangi fiillere gelir?|Tek heceli geçişli ve geçişsiz fiillere|Yalnızca çok heceli fiillere|Sadece isimlere|Sadece yabancı kelimelere|Korkmaz’a göre ek daha çok tek heceli fiillere gelir.
+7|8|Fiilden isim|-I/-U eki daha çok hangi fiillere gelir?|Tek heceli geçişli ve geçişsiz fiillere|Çoğunlukla çok heceli geçişsiz fiillere|Çoğunlukla çok heceli geçişli fiillere|Yalnız adlara ve sıfatlara|Korkmaz’a göre ek daha çok tek heceli fiillere gelir.|Yalnız yabancı kökenli adlardan türeyen fiillere
 7|8|Fiilden isim|-mA eki temelde hangi ektir?|İsim-fiil eki|Çatı eki|Hâl eki|Çokluk eki|-mA temelde bir isim-fiil ekidir.
 7|8|Fiilden fiil|-(I)ş-/-(U)ş- eki temelde ne tür bir ektir?|Çatı eki|İsim-fiil eki|Meslek eki|Hâl eki|-(I)ş- temelde bir çatı ekidir.
 7|8|Fiilden fiil|“kayna- → kaynaş-” örneğinde hangi tür yapım eki vardır?|Fiilden fiil yapan ek|İsimden isim yapan ek|Fiilden isim yapan ek|İsimden fiil yapan ek|kayna- bir fiildir; -ş- eklenince yine fiil (kaynaş-) olur.

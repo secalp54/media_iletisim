@@ -114,8 +114,8 @@ export const rows = `
 9|4|Diftong|Türkçede diftong ile ilgili hangisi doğrudur?|Yazı dilinde diftong yoktur|Türkçe diftongla doludur|Diftong yalnız Türkçe kelimelerde görülür|Diftong sadece yazı dilinde görülür|Türkçede diftong yoktur; bu kural yazı dili için geçerlidir.
 9|4|Diftong|Ünitede diftonglu, Türkçe kökenli olmayan kelimeye hangi örnek verilir?|Reis|Soğuk|Kalem|Dağ|Reis kelimesi diftongludur ve Türkçe kökenli değildir.
 9|4|Diftong|Konuşma dilinde diftong hangi durumda oluşabilir?|/ğ/ sesi iki ünlü arasında kaldığında|Kelime sonunda b bulunduğunda|Yansıma kelimelerde|Kelime başında h olduğunda|soğuk > souk örneğinde olduğu gibi ğ iki ünlü arasında kalınca diftong oluşabilir.
-9|4|Ses uyumları|Türkçede ses uyumları nerede görülür?|Kökler ile köklere eklenen ekler arasında|Yalnızca cümleler arasında|Yalnızca yabancı kelimelerde|Sadece noktalama işaretlerinde|Ses uyumları kök ve ekler arasındadır.
-9|4|Ses uyumları|Ses uyumları hangi sesler için geçerlidir?|Hem ünlüler hem ünsüzler|Yalnız ünlüler|Yalnız ünsüzler|Yalnız yabancı sesler|Ünite ses uyumlarının ünlüler ve ünsüzler için geçerli olduğunu söyler.
+9|4|Ses uyumları|Türkçede ses uyumları nerede görülür?|Kökler ile köklere eklenen ekler arasında|Bir cümledeki özne ve yüklem arasında|Birbirinden bağımsız iki sözcük arasında|Birleşik cümledeki temel ve yan yargılar arasında|Ses uyumları kök ve ekler arasındadır.|Kökler ile ayrı yazılan bağlaçlar arasında
+9|4|Ses uyumları|Ses uyumları hangi sesler için geçerlidir?|Hem ünlüler hem ünsüzler|Ünlüler; ünsüzler uyum dışında kalır|Ünsüzler; ünlüler uyum dışında kalır|Yalnız kelime başındaki ünlü ve ünsüzler|Ünite ses uyumlarının ünlüler ve ünsüzler için geçerli olduğunu söyler.|Yalnız birleşik kelimelerdeki kısa ünlüler
 9|4|Büyük ünlü uyumu|Büyük ünlü uyumu hangi özellikle ilgilidir?|Kalınlık-incelik|Düzlük-yuvarlaklık|Ötümlülük-ötümsüzlük|Uzunluk-kısalık|Büyük ünlü uyumu kalınlık-incelik uyumudur.
 9|4|Büyük ünlü uyumu|Kalın ünlüler hangileridir?|a, ı, o, u|e, i, ö, ü|a, e, ı, i|o, ö, u, ü|Kalın ünlüler a, ı, o, u’dur.
 9|4|Büyük ünlü uyumu|İnce ünlüler hangileridir?|e, i, ö, ü|a, ı, o, u|a, e, o, ö|ı, i, u, ü|İnce ünlüler e, i, ö, ü’dür.
@@ -141,6 +141,6 @@ export const rows = `
 9|6|Kelime sonu|Eski Türkçede kelime sonundaki /b/ sesi zamanla hangi sese dönüşmüştür?|/v/|/p/|/m/|/y/|eb ve sab örneklerinde b zamanla v olmuştur.
 9|6|Kelime sonu|Eski Türkçede hece ve kelime sonunda bulunabilen /d/ sesi zamanla hangi sese dönüşmüştür?|/y/|/t/|/v/|/z/|kod- > koy- örneğinde d, y olmuştur.
 9|6|Kelime sonu|Ünitede verilen fonetik özellikler hangi Türkçe için geçerlidir?|Türkiye Türkçesi|Eski Türkçe|Kazakça|Bütün Türk lehçeleri|Sıralanan özellikler Türkiye Türkçesi için geçerlidir.
-9|6|Kelime sonu|Ünitede hangi maddelerin her kelime için doğru sonuca götürmeyebileceği belirtilir?|3. ve 4. maddeler (kelime başı ve sonu kuralları)|1. ve 2. maddeler|Yalnız 5. madde|Hiçbiri|Kelime başı ve sonu kuralları her kelimede bizi doğru sonuca götürmeyebilir.
+9|6|Kelime sonu|Ünitede hangi maddelerin her kelime için doğru sonuca götürmeyebileceği belirtilir?|3. ve 4. maddeler (kelime başı ve sonu kuralları)|1. ve 2. maddeler (ilk iki ölçüt)|2. ve 3. maddeler (ikinci ve üçüncü ölçüt)|4. ve 5. maddeler (son iki ölçüt)|Kelime başı ve sonu kuralları her kelimede bizi doğru sonuca götürmeyebilir.|1. ve 5. maddeler (ilk ve son ölçüt)
 9|6|Ünsüzler|Türkçede kelime köklerinde ünsüzlerle ilgili hangisi doğrudur?|Yalnızca bazı ünsüzler yan yana bulunabilir|Bütün ünsüzler yan yana bulunabilir|Hiçbir ünsüz yan yana gelemez|Ünsüzler sadece ekte bulunur|Beşinci madde: köklerde yalnızca bazı ünsüzler yan yana bulunabilir.
 `;

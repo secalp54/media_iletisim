@@ -59,7 +59,7 @@ export function useCourse(id) {
   state.settings.examDate = d.examDate || c.exam || '';
   questions = c.rows.map(r => ({
     id: qId(r), unit: Number(r[0]), page: Number(r[1]), topic: r[2],
-    q: r[3], correct: r[4], wrong: [r[5], r[6], r[7]], expl: r[8],
+    q: r[3], correct: r[4], wrong: [r[5], r[6], r[7], r[9]].filter(Boolean), expl: r[8],
   }));
   migrateIndexIds(c.rows);
   save();

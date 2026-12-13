@@ -187,7 +187,7 @@ export const rows = `
 5|5|Heyet|Mondros heyetinin başkanı kimdir?|Rauf (Orbay) Bey|Reşat Hikmet Bey|Ali Fuat Türkgeldi|Sadullah Bey|Heyet Bahriye Nazırı Rauf Bey başkanlığında kuruldu.
 5|5|Heyet|Padişahın heyete verdiği talimatın esası nedir?|Saltanat ve hilafetin korunması|Boğazların korunması|Ordunun korunması|İzmir’in korunması|Padişah saltanat ve hilafetin korunmasını istedi.
 5|5|İmza|Mondros görüşmeleri hangi adada yapıldı?|Limni|Midilli|Rodos|Malta|Mondros limanı Limni Adası’ndadır.
-5|5|İmza|Mondros görüşmeleri hangi gemide yapıldı?|H.M.S. Agamemnon|Yavuz|Bandırma|Hamidiye|Görüşmeler İngiliz savaş gemisi Agamemnon’da yapıldı.
+5|5|İmza|Mondros görüşmeleri hangi gemide yapıldı?|H.M.S. Agamemnon|H.M.S. Queen Elizabeth|H.M.S. Lord Nelson|H.M.S. Implacable|Görüşmeler İngiliz savaş gemisi Agamemnon’da yapıldı.|H.M.S. Inflexible
 5|5|İmza|Mondros’ta İtilaf devletleri adına masada olan kimdir?|Amiral Calthorpe|General Townshend|Lloyd George|Liman von Sanders|İngiliz heyetini Amiral Calthorpe yönetti.
 5|5|İmza|Mondros Mütarekesi kaç maddedir?|25|14|12|119|Mütareke 25 maddeden oluşur.
 5|5|İmza|Mondros Mütarekesi neden “ön barış” niteliğindedir?|Barış antlaşması imzalanıncaya kadar sürecek olduğu için|Birkaç saatlik ateşkes olduğu için|Osmanlı savaşı kazandığı için|Sınırları kesin çizdiği için|Barışa kadar süren mütareke ön barış sayılır.
@@ -200,7 +200,7 @@ export const rows = `
 5|7|Maddeler|Demiryollarına İtilaf kontrol subayı konmasını öngören madde hangisidir?|15. madde|12. madde|10. madde|6. madde|15. madde bütün demiryollarını denetime açtı.
 5|7|Maddeler|Atatürk “Zaferi nasıl kazandınız?” sorusuna ne cevap vermiştir?|Telgraf hatlarıyla|Toplarla|Süvarilerle|Gemilerle|Bu cevap haberleşmenin önemini gösterir.
 5|7|Maddeler|Mondros’un 24. maddesi hangi illerle ilgilidir?|Erzurum, Van, Elazığ, Sivas, Bitlis, Diyarbakır|İstanbul, İzmir, Bursa, Edirne, Ankara, Konya|Adana, Mersin, Antep, Maraş, Urfa, Hatay|Trabzon, Samsun, Sinop, Rize, Ordu, Giresun|Altı vilayet (Vilayat-ı Sitte) doğudaki illerdir.
-5|7|Maddeler|24. maddedeki altı vilayetin hangi amaçla seçildiği düşünülür?|Kurulması amaçlanan Ermeni devletine temel olması|Yunan devletine verilmesi|Fransız sömürgesi olması|İtalya’ya bırakılması|Bu iller planlanan Ermeni devletinin toprakları olarak düşünüldü.
+5|7|Maddeler|24. maddedeki altı vilayetin hangi amaçla seçildiği düşünülür?|Kurulması amaçlanan Ermeni devletine temel olması|Ege’deki Yunan yönetimi için bir geçiş koridoru oluşturması|İngilizlerin Irak’taki manda idaresini doğrudan kuzeye genişletmesi|Suriye’deki Fransız yönetimine Akdeniz üzerinden liman çıkışı sağlaması|Bu iller planlanan Ermeni devletinin toprakları olarak düşünüldü.|Boğazlarda uluslararası bir denetim komisyonu kurulmasına zemin hazırlaması
 5|8|Rauf|Rauf Bey mütareke sonrası İstanbul ile ilgili ne söyledi?|İstanbul’a hiçbir düşman askeri çıkmayacağını|İstanbul’un işgal edileceğini|Başkentin Ankara’ya taşınacağını|İstanbul’un Rusya’ya verileceğini|Rauf Bey Calthorpe’un teminatlarına güvenerek bunu söyledi.
 5|8|Rauf|Mondros Mütarekesi aslında hangi antlaşmaya götüren koşulları yarattı?|Sevr|Lozan|Mudanya|Ankara|Mütareke Sevr’e giden süreci başlattı.
 5|8|Mustafa Kemal|Mondros imzalandığı gün Mustafa Kemal hangi göreve atandı?|Yıldırım Orduları Grup Komutanlığı|9. Ordu Müfettişliği|Harbiye Nazırlığı|Kafkas Ordusu Komutanlığı|Görevi Adana’da Liman von Sanders’ten devraldı.

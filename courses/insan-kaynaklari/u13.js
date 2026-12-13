@@ -143,16 +143,16 @@ export const rows = `
 13|18|Olumlu|Olumlu disiplin neyi sağlamaya yöneliktir?|Kişinin öz disiplinini|Kişiyi korkutmayı|Ücreti düşürmeyi|Kuralları artırmayı|Olumlu disiplin öz disiplini hedefler.
 13|20|Olumlu|Olumlu disiplin hangi zamanla ilgilenir?|Gelecekle|Geçmişle|Sadece bugünle|Hiçbiriyle|Olumlu disiplin gelecekle ilgilenir.
 13|20|Olumlu|Olumlu disiplin işgöreni nasıl görür?|Yetişkin olarak|Çocuk olarak|Makine olarak|Tehdit olarak|İşgören yetişkin olarak görülür.
-13|20|Olumlu|Olumlu disiplinde sorunların çözümünden kim sorumludur?|İşgören ve yönetici birlikte|Sadece işgören|Sadece yönetici|Sadece sendika|İkisi birlikte sorumludur.
+13|20|Olumlu|Olumlu disiplinde sorunların çözümünden kim sorumludur?|İşgören ve yönetici birlikte|Yalnız disiplin kurulu, çalışan ve yöneticiden bağımsız olarak|Yalnız yönetici, işgöreni sürece katmadan|Yalnız işgören, yöneticiye danışmadan|İkisi birlikte sorumludur.|Yalnız işyeri temsilcisi, ilgili çalışanı dışarıda tutarak
 13|22|Etkin|Etkin disiplin sisteminin başlangıç noktası nedir?|İşgören seçimi|Ceza|Terfi|Ücret|Başlangıç noktası işgören seçimidir.
-13|23|Etkin|İşgörenler hangi özellikler göz önüne alınarak seçilmelidir?|Duygusal olgunluk ve sorumluluk bilinci|Sadece teknik özellik|Sadece yaş|Sadece görünüş|Duygusal olgunluk ve sorumluluk önemlidir.
+13|23|Etkin|İşgörenler hangi özellikler göz önüne alınarak seçilmelidir?|Duygusal olgunluk ve sorumluluk bilinci|Yalnız kıdem, yaş ve mezuniyet derecesi|Temel teknik bilgi, görünüş ve ücret beklentisi|Fiziksel güç, önceki maaş ve görev süresi|Duygusal olgunluk ve sorumluluk önemlidir.|Ücret pazarlığı, terfi hızı ve eski iş unvanı
 13|24|Etkin|Disiplinin yüksek olduğu örgütlerde ne kullanılır?|Olumlu teşvikler|Sık sık ceza|Tehdit|Gözetim kamerası|Olumlu teşvikler kullanılır.
 13|24|Etkin|Personelin işletmeye karşı duygu ve davranışlarını ne belirler?|Moral|Ücret bordrosu|Kıdem|Unvan|Bunu moral belirler.
 13|25|Etkin|Olumlu disiplinde gönüllü çalışma nasıl sağlanır?|Kişisel ve örgütsel amaçlar uyumlaştırılarak|Ceza artırılarak|Ücret kesilerek|Kurallar gizlenerek|Amaçlar uyumlaştırılmalıdır.
 13|26|Kural|“Yasalar toplum içinse kurallar ... içindir.” Boşluğa ne gelir?|Örgüt|Aile|Devlet|Okul|Kurallar örgüt içindir.
 13|26|Kural|Aşağıdakilerden hangisi kurallarda bulunması gereken özelliklerden biridir?|Güncel olması|Gizli olması|Sözlü olması|Değişmez olması|Kurallar güncel olmalıdır.
 13|27|Kural|Kuralların daha çok nasıl olmasına özen gösterilmelidir?|Yazılı|Sözlü|Gizli|Şifreli|Kurallar yazılı olmalıdır.
-13|27|Kural|Kurallar hazırlanırken kimin katılımı sağlanmalıdır?|İşgörenin|Sadece müşterinin|Sadece rakiplerin|Sadece devletin|İşgörenin katılımı sağlanmalıdır.
+13|27|Kural|Kurallar hazırlanırken kimin katılımı sağlanmalıdır?|İşgörenin|Yalnız müşteri ve tedarikçinin|Sadece üst yönetimin, işgörene başvurmadan|Yalnız işyeri dışındaki denetçilerin|İşgörenin katılımı sağlanmalıdır.|Yalnız rakip kurum yöneticilerinin
 13|28|Engel|Disiplin uygulaması çoğu yönetici için nasıl bir iştir?|Zevksiz|Eğlenceli|Kolay|Kazançlı|Çoğu yönetici için zevksizdir.
 13|28|Engel|Yöneticiler sinirlerine hâkim olamayacaklarını düşünürse ne yapar?|Disiplini ertelerler|Hemen ceza verirler|İstifa ederler|Sendikaya giderler|Disiplini ertelerler.
 13|29|Engel|Aşağıdakilerden hangisi yöneticilerin disipline soğuk bakma nedenlerindendir?|Kararın üst yönetimce desteklenmeyeceği endişesi|Çok fazla boş zaman|Yüksek ücret|Az çalışan|Üst yönetim desteği endişesi bir nedendir.

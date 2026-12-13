@@ -112,9 +112,9 @@ export const rows = `
 8|4|Kültür|Örgüt kültürü hangi kavramlarla açıklanabilir?|Antropolojik kavramlarla|Sadece yapısal kavramlarla|Matematiksel kavramlarla|Hukuki kavramlarla|Kültür antropolojik kavramlarla açıklanır.
 8|4|Kültür|İletişimi zorlaştıran örgüt yapısı sorunlarından biri hangisidir?|Sorumlulukların açıkça tanımlanmaması|Güven ortamı|Açık görev tanımı|Yeterli yetki|Sorumlulukların belirsizliği iletişimi zorlaştırır.
 8|4|Statü|Kişinin toplumda bulunduğu yere ne denir?|Statü|Kültür|Rol|Kademe|Toplumdaki yer statüdür.
-8|4|Statü|Kişiye statüyü kim verir?|Toplumdaki diğer bireyler|Kişinin kendisi|Sadece devlet|Sadece aile|Statüyü toplumdaki diğer bireyler verir.
+8|4|Statü|Kişiye statüyü kim verir?|Toplumdaki diğer bireyler|Kişinin kendi kendine seçtiği unvan verir|Yalnızca kamu kurumunun verdiği belge belirler|Yalnız aile kayıtlarıyla belirlenir|Statüyü toplumdaki diğer bireyler verir.|Sadece bireyin maddi gelirinin belirlendiği ölçüde ortaya çıkar
 8|4|Statü|Örgütlerde statüleri ifade etmek için ne kullanılır?|Unvanlar|Renkler|Saatler|Kıyafetler|Statüler unvanlarla ifade edilir.
-8|4|Statü|İnsanlar genellikle kimlerle iletişim kurmak ister?|Eşit ya da üst statüdekilerle|Sadece alt statüdekilerle|Hiç kimseyle|Sadece yabancılarla|İnsanlar eşit ya da üst statüdekilerle iletişim ister.
+8|4|Statü|İnsanlar genellikle kimlerle iletişim kurmak ister?|Eşit ya da üst statüdekilerle|Yalnız statüsü kendilerinden düşük kişilerle|Yalnız statüsü kendilerinden yüksek ve tanımadıkları kişilerle|Yalnız aynı statüde olup meslekleri farklı kişilerle|İnsanlar eşit ya da üst statüdekilerle iletişim ister.|Yalnızca hiyerarşinin en altındaki kişilerle
 8|4|Statü|Üst statüdekilerle iletişim kurma isteğinin nedenlerinden biri hangisidir?|Başkalarının yanında itibar kazanmak|Daha az çalışmak|Kültürü değiştirmek|Dili unutmak|Üst statüyle iletişim itibar kazandırır.
 8|4|Statü|Statü farkı arttıkça mesaja ne olur?|Tahrip edilme derecesi artar|Daha net olur|Hiçbir şey olmaz|Daha hızlı iletilir|Statü farkı büyüdükçe mesaj daha çok bozulur.
 8|5|Bilgi yükü|Kişinin hangi bilgiye tepki vereceğini kestirememesine ne denir?|Aşırı bilgi yükü|Süzgeçten geçirme|Statü farkı|Zamanlama|Bu durum aşırı bilgi yüküdür.

@@ -111,7 +111,7 @@ export const rows = `
 7|3|Neden|Mesajı sürekli kabul etmek ve katkı yapmamak nasıl değerlendirilir?|Bir iletişim engelidir|Mükemmel iletişimdir|Geri bildirimdir|Yapıcı davranıştır|Sürekli kabul edip katkı yapmamak da bir engeldir.
 7|3|Yapıcı|Yol kenarındaki bariyerlere benzetilen engeller hangileridir?|Yapıcı engeller|Bozucu engeller|Gürültü engelleri|Dil engelleri|Yapıcı engeller yol bariyerlerine benzetilir.
 7|3|Yapıcı|Okul ve sınıf kuralları hangi tür engellere örnektir?|Yapıcı engeller|Bozucu engeller|Teknik engeller|Psikolojik engeller|Toplumsal ve okul kuralları yapıcı engellerdir.
-7|3|Yapıcı|Yukarıdan aşağıya iletişimde hangi kurallara dikkat edilmelidir?|Şefkat ve nezaket|Saygı ve korku|Sadece emir|Hiçbir kural|Yukarıdan aşağıya iletişimde şefkat ve nezaket kurallarına dikkat edilir.
+7|3|Yapıcı|Yukarıdan aşağıya iletişimde hangi kurallara dikkat edilmelidir?|Şefkat ve nezaket|Sertlik ve tek yönlü emir|Gizlilik ve ulaşımı kısıtlama|Korku yaratma ve tehdit|Yukarıdan aşağıya iletişimde şefkat ve nezaket kurallarına dikkat edilir.|İçeriği açıklamama ve geri bildirimi engelleme
 7|3|Yapıcı|Aşağıdan yukarıya iletişimde hangi kurallara dikkat edilmelidir?|Saygı ve nezaket|Şefkat ve nezaket|Sadece hız|Sadece yazı|Aşağıdan yukarıya saygı ve nezaket gerekir.
 7|3|Bozucu|Aşağıdakilerden hangisi bozucu bir iletişim engelidir?|Güven eksikliği|Sınıf kuralları|Nezaket|Bilgi seçiciliği|Güven eksikliği bozucu engeldir.
 7|3|Bozucu|Üstlerin mesajına astlarınkinden daha çok önem verilmesi hangi farklılıktan kaynaklanır?|Statü farklılığı|Dil farklılığı|Kanal farklılığı|Yaş benzerliği|Bu durum statü farklılıklarından kaynaklanır.

@@ -257,7 +257,7 @@ export const unit = {
 };
 
 export const rows = `
-2|4|Giriş|İngiliz tarihçi Arnold Toynbee Osmanlı Devleti için ne söyler?|Dünyada kurulmuş üç büyük imparatorluktan biridir|Avrupa’nın en küçük devletidir|Hiç savaş kaybetmemiştir|Sadece bir şehir devletidir|Toynbee’ye göre Osmanlı üç büyük imparatorluktan biridir.
+2|4|Giriş|İngiliz tarihçi Arnold Toynbee Osmanlı Devleti için ne söyler?|Dünyada kurulmuş üç büyük imparatorluktan biridir|Yalnız Balkanlarda kısa ömürlü bir bölgesel birliktir|Avrupa’nın ulus-devlet modelinin ilk örneğidir|Asya ile Avrupa arasında yalnızca ticari bir konfederasyondur|Toynbee’ye göre Osmanlı üç büyük imparatorluktan biridir.|Roma sonrasında sadece askerî nitelik taşıyan bir sınır devletidir
 2|4|Giriş|Ünitede Osmanlı’nın yıkılış sebepleri hangi iki ana grupta incelenir?|İç sebepler ve dış sebepler|Dinî ve askerî sebepler|Doğu ve batı sebepleri|Eski ve yeni sebepler|Yıkılış iç ve dış sebepler olarak ikiye ayrılır.
 2|4|Yönetim|Fatih Sultan Mehmet şehzadeliğini hangi sancakta yapmıştır?|Manisa|Trabzon|Kefe|Amasya|Fatih Manisa’da şehzadelik yaptı.
 2|4|Yönetim|Yavuz Sultan Selim şehzadeliğini hangi sancakta yapmıştır?|Trabzon|Manisa|Bolu|Edirne|Yavuz Trabzon’da şehzadelik yaptı.

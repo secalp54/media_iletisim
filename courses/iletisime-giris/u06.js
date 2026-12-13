@@ -125,8 +125,8 @@ export const rows = `
 6|4|Dil ötesi|İçeriğin nasıl aktarıldığıyla ilgili iletişim türü hangisidir?|Dil ötesi iletişim|Yazılı iletişim|Tek yönlü iletişim|Yatay iletişim|İçeriğin nasıl aktarıldığı dil ötesi iletişimle ilgilidir.
 6|4|Grup|Tüm emirlerin sadece yöneticiler tarafından verildiği grup iletişimi hangisidir?|Merkezî|Merkezî olmayan|Yatay|İnformal|Merkezî grup iletişiminde emirleri sadece yöneticiler verir.
 6|4|Grup|Astların yeteneklerini ve verimliliğini düşüren iletişim şekli hangisidir?|Merkezî iletişim|Yerinden iletişim|Yatay iletişim|Kişi içi iletişim|Merkezî iletişim astların verimini düşürür.
-6|4|Grup|Emir ve talimatların yetki devriyle astlara verildiği yapı hangisidir?|Merkezî olmayan, yani yerinden|Merkezî|Tek yönlü|Kişi içi|Yerinden yapıda yetki devri vardır.
-6|5|Örgüt|İnsanları örgütte bir araya getiren temel unsur nedir?|Ortak amaçlar|Maaş|Bina|Dedikodu|Temel unsur ortak amaçlardır.
+6|4|Grup|Emir ve talimatların yetki devriyle astlara verildiği yapı hangisidir?|Merkezî olmayan, yani yerinden|Merkezî karar alma yapısı|Tek yönlü üst yönetim yapısı|Yetkinin hiyerarşinin tepesinde toplandığı yapı|Yerinden yapıda yetki devri vardır.|Yetki devri olmadan danışma yoluyla çalışan yapı
+6|5|Örgüt|İnsanları örgütte bir araya getiren temel unsur nedir?|Ortak amaçlar|Ortak fiziksel mekân|Benzer ücret düzeyleri|Aynı görev unvanları|Temel unsur ortak amaçlardır.|Ortak kıdem şartları
 6|5|Örgüt|Emir komuta zinciri biçimindeki ast-üst ilişkisine ne denir?|Hiyerarşik yapı|Yatay yapı|İnformal yapı|Kişi içi yapı|Bu yerleşim hiyerarşik yapıdır.
 6|5|Örgüt|Biçimsel iletişim kaç şekilde gerçekleşir?|Dört|İki|Üç|Altı|Yukarıdan aşağıya, aşağıdan yukarıya, yatay ve çapraz olmak üzere dörttür.
 6|5|Yön|Politikaların, emirlerin ve kuralların üst kademeden iletildiği iletişim hangisidir?|Yukarıdan aşağıya iletişim|Aşağıdan yukarıya iletişim|Yatay iletişim|İnformal iletişim|Bu, yukarıdan aşağıya iletişimdir.

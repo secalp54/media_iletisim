@@ -166,64 +166,64 @@ export const unit = {
 };
 
 export const rows = `
-13|3|Gazetecilik Enstitüsü|Türkiye’de gazetecilik eğitimi için ilk girişim hangi yıl yapıldı?|1947|1950|1923|1965|Gazeteciler Cemiyeti Başkanı Sedat Simavi İstanbul Üniversitesi’ne yazdı.
-13|3|Gazetecilik Enstitüsü|Gazetecilik eğitimi için İstanbul Üniversitesi’ne başvuran Gazeteciler Cemiyeti başkanı kimdir?|Sedat Simavi|Yunus Nadi|Ahmet Emin Yalman|Burhan Felek|Rektör öneriyi olumlu karşıladı.
-13|3|Gazetecilik Enstitüsü|Gazetecilik Enstitüsü hangi fakülteye bağlı olarak kuruldu?|İktisat Fakültesi|Hukuk Fakültesi|Edebiyat Fakültesi|Siyasal Bilgiler Fakültesi|24 Kasım 1949’da kuruluş kararı alındı.
-13|3|Gazetecilik Enstitüsü|Gazetecilik Enstitüsü 1950’de kaç öğrenciyle derslere başladı?|479|1428|50|792|Gazeteciler ve polis memurları diploma için öğrenci sayısını kabarttı.
-13|3|Gazetecilik Enstitüsü|Gazetecilik Enstitüsü’nde eğitim süresi başlangıçta kaç yıldı?|2|3|4|5|1960’ta 3 yıla, daha sonra 4 yıla çıktı.
-13|3|Gazetecilik Enstitüsü|Gazetecilik Enstitüsü’ne lise şartı olmadan kimler kabul ediliyordu?|İki yıl fiilen gazetecilik yapmış olanlar|Polis müdürleri|Öğretmenler|Milletvekilleri|Geçici madde gereği bu kişiler öğrenim durumuna bakılmaksızın alındı.
-13|3|Gazetecilik Enstitüsü|Enstitüde ders veremeyen iki akademik gazeteci kimlerdir?|Ahmet Emin Yalman ve Zekeriya Sertel|Burhan Felek ve Şükrü Baban|Sedat Simavi ve Yunus Nadi|Hıfzı Topuz ve Oya Tokgöz|Yalman’ın zamanı yoktu, Sertel yurtdışındaydı.
-13|3|Gazetecilik Enstitüsü|1982 YÖK yasasıyla İstanbul’daki okulun adı ne oldu?|İstanbul Üniversitesi Basın Yayın Yüksek Okulu|İletişim Fakültesi|Gazetecilik Enstitüsü|Haberleşme Enstitüsü|Okul İstanbul Üniversitesi Rektörlüğüne bağlandı.
-13|3|Ankara BYYO|Ankara’da yeni bir iletişim okulu kurulmasını gündeme getiren kurum hangisidir?|Ankara Gazeteciler Cemiyeti|TRT|Basın İlan Kurumu|Anadolu Ajansı|Cemiyet Şubat 1962’de ODTÜ’ye başvurdu.
-13|3|Ankara BYYO|UNESCO’nun Türkiye’ye inceleme için gönderdiği kişi kimdir?|Dr. Hıfzı Topuz|Prof. Roger Clausse|Prof. Bedri Gürsoy|Fahir Armaoğlu|Topuz UNESCO Haberleşme Bölümü’nde görevliydi.
-13|3|Ankara BYYO|ODTÜ’nün iletişim okulu için uygun bulunmamasının nedeni nedir?|Kuruluş aşamasında olması ve eğitim dilinin İngilizce olması|Ankara dışında olması|Öğrencisinin olmaması|Özel üniversite olması|Bu yüzden istek Ankara Üniversitesi SBF’ye iletildi.
-13|3|Ankara BYYO|SBF Profesörler Kurulu “Haberleşme Enstitüsü”nü hangi tarihte ilke olarak kabul etti?|20 Haziran 1962|7 Kasım 1965|30 Haziran 1964|24 Kasım 1949|Kararda SBF Dekanı Prof. Bedri Gürsoy’un çağrısı etkiliydi.
-13|4|Ankara BYYO|Ankara’daki okulun yalnızca gazeteciliği değil neleri kapsaması istendi?|Televizyon, radyo, sinema ve halkla ilişkileri|Yalnızca matbaacılığı|Hukuk ve iktisadı|Tıp ve mühendisliği|Uygulamaya ve meslek çevreleriyle ilişkilere de önem verilmeliydi.
-13|4|Ankara BYYO|Program hazırlanması için UNESCO’nun Ankara’ya gönderdiği profesör kimdir?|Roger Clausse|Hıfzı Topuz|Georges Pitoeff|Bedri Gürsoy|Clausse Brüksel Üniversitesi Sosyal İletişim Bölümü yöneticisiydi.
-13|4|Ankara BYYO|Ankara Üniversitesi SBF Basın Yayın Yüksek Okulu hangi tarihte eğitime başladı?|7 Kasım 1965|1 Eylül 1962|24 Ağustos 1964|13 Nisan 1920|Okul ilk müdür Prof. Dr. Fahir Armaoğlu yönetiminde açıldı.
-13|4|Ankara BYYO|Ankara BYYO’nun ilk müdürü kimdir?|Prof. Dr. Fahir Armaoğlu|Dr. Hıfzı Topuz|Prof. Suut Kemal Yetkin|Oya Tokgöz|Okul 7 Kasım 1965’te kapılarını açtı.
-13|4|Ankara BYYO|UNESCO bursuyla yurtdışına gönderilen gençlerden biri hangisidir?|Aysel Aziz|Sedat Simavi|Burhan Felek|Enver Ören|Yurdakul Fincancı, Haluk Şahin, Oya Tokgöz ve Aysel Aziz gönderildi.
-13|4|Ankara BYYO|Ankara BYYO’da hangi bölümler bulunuyordu?|Gazetecilik, radyo-televizyon, halkla ilişkiler|Sinema, tiyatro, müzik|Reklam, grafik, fotoğraf|Hukuk, iktisat, siyaset|5 yıl meslekte çalışmış lise mezunları da sınavla alınabiliyordu.
-13|4|Özel okullar|Özel yüksek okulların açılmasının yolunu açan kanun hangisidir?|625 sayılı Özel Öğretim Kurumları Kanunu|2547 sayılı YÖK Kanunu|3837 sayılı kanun|41 sayılı kararname|Kanun 8 Haziran 1965’te TBMM’den geçti.
-13|4|Özel okullar|İstanbul Özel Gazetecilik Yüksek Okulu hangi yıl öğretime açıldı?|1966|1965|1967|1971|Başkent 1967’de, Karataş 1968’de açıldı.
-13|4|Özel okullar|1968’de İzmir’de açılan özel gazetecilik okulu hangisidir?|Karataş Özel Gazetecilik Okulu|Başkent Özel Gazetecilik Yüksek Okulu|Ege Gazetecilik Enstitüsü|Konak Basın Okulu|Mithatpaşa Özel Eğitim Kurumları İşletmeciliği tarafından açıldı.
-13|4|Özel okullar|Eylül 1971’de çıkan yasayla özel yüksek okullar ne oldu?|Devlet okullarına katıldı|Üniversite oldu|Kapatıldı ve öğrenciler dağıtıldı|Vakıf okulu oldu|İktisadi ve Ticari İlimler Akademilerine bağlandılar.
-13|4|Özel okullar|Eskişehir’deki Televizyon ile Eğitim Enstitüsü 1975’te neye dönüştü?|Sinema TV Yüksek Okulu’na|İletişim Fakültesi’ne|Basın Yayın Yüksek Okulu’na|Açıköğretim Fakültesi’ne|Sonra İletişim Sanatları bölümleri oluşturuldu.
-13|4|YÖK dönemi|Yüksek Öğretim Kurulu hangi sayılı yasayla kuruldu?|2547|3837|625|41|YÖK’le tüm üniversitelerde yeni düzenlemeler gündeme geldi.
-13|5|YÖK dönemi|1982’de yüksek öğretim kurumlarını yeniden düzenleyen kararname kaç sayılıdır?|41|2547|3837|625|Basın-yayın yüksek okulları tek bir biçime indirgendi.
-13|5|YÖK dönemi|41 sayılı kararnameyle hangi şehirdeki oluşumda değişiklik yapılmadı?|Eskişehir|Ankara|İstanbul|İzmir|Diğer okullar Basın-Yayın Yüksek Okulu adıyla rektörlüklere bağlandı.
-13|5|İletişim fakülteleri|Basın-Yayın Yüksek Okullarını İletişim Fakültesine dönüştüren yasa kaç sayılıdır?|3837|2547|41|625|Yasa 1992’de çıkarıldı.
-13|5|İletişim fakülteleri|1992’de kaç Basın-Yayın Yüksek Okulu iletişim fakültesine dönüştü?|Beş|Yedi|İki|On|Ayrıca Selçuk ve Anadolu’da iki fakülte kuruldu; toplam yedi oldu.
-13|5|İletişim fakülteleri|1992’de Eskişehir’de kurulan fakültenin adı nedir?|Anadolu Üniversitesi İletişim Bilimleri Fakültesi|Osmangazi İletişim Fakültesi|Eskişehir Sinema Fakültesi|Anadolu Basın Yayın Yüksek Okulu|Adı farklı olsa da iletişim fakültesi sayısını yediye çıkardı.
-13|5|İletişim fakülteleri|1992’den sonra iletişim fakültelerinin şehirlere dağılımı nasıldı?|İstanbul 2, Ankara 2, İzmir 1, Eskişehir 1, Konya 1|İstanbul 3, Ankara 3, İzmir 1|Her ilde bir fakülte|Sadece İstanbul ve Ankara’da|Toplam yedi fakülte vardı.
-13|5|İletişim fakülteleri|1992-93 döneminde iletişim fakültelerine kaç öğrenci alındı?|1428|479|5955|792|Toplam öğrenci 5955, mezun 792, lisansüstü 738 oldu.
-13|5|İletişim fakülteleri|Bugün yaklaşık kaç iletişim fakültesi vardır?|50|7|14|100|5’i Kıbrıs’ta, 1’i Kırgızistan’dadır.
-13|6|Haber ajansları|Gerçek anlamda ilk haber ajansı kim tarafından kuruldu?|Charles Louis Havas (1835)|Julius Reuter (1851)|James Gordon Bennett (1848)|Wolff (1885)|Havas’ın çeviri bürosu Ağustos 1835’te Fransa’da kuruldu.
-13|6|Haber ajansları|Reuters haber ajansı nerede kuruldu?|Londra|Berlin|Paris|New York|Alman asıllı Julius Reuter 1851’de Londra’da kurdu.
-13|6|Associated Press|Kooperatif biçiminde, kâr amacı gütmeden kurulan ilk haber ajansı hangisidir?|Associated Press|Reuters|Havas|Wolff|Mayıs 1848’de 6 gazeteyi temsil eden 10 kişi kurdu.
-13|6|Associated Press|New York Associated Press hangi yıl Associated Press adını aldı?|1892|1848|1885|1941|1885’te Western Associated Press, 1892’de Associated Press oldu.
-13|6|Associated Press|Türk medyasının dış haberlerdeki ana kaynağı hangisidir?|Anadolu Ajansı|Reuters|AP|AFP|AP’nin Türkiye bülteninin bir kısmını AA çevirip dağıtır.
-13|6|Reuters|Reuters’ın en belirgin özelliği nedir?|Yalnızca uluslararası haber yayımlaması|Yalnızca spor haberi yapması|Sadece İngilizce yayın yapması|Devlet ajansı olması|24 dilde günde 2 milyon kelime yayımlar.
-13|6|Reuters|Reuters’ın kurucusunun asıl adı nedir?|Israel Beer Josaphat|James Gordon Bennett|Charles Louis Havas|Bernhard Wolff|Hristiyanlığı seçince Paul Julius Reuter adını aldı.
-13|6|Reuters|Reuters 1941’de kim tarafından satın alınıp kooperatife dönüştürüldü?|Gazete Sahipleri Birliği|İngiliz hükümeti|BBC|Associated Press|Reuters o tarihten beri kooperatif yapıdadır.
-13|7|Reuters|Reuters gelirinin yüzde kaçı İngiltere dışındaki abonelerden gelir?|%85|%15|%50|%100|Müşteri sayısı 2001’de 558.000’e yükseldi.
-13|7|Reuters|Türkiye’de en geniş servis ağına sahip ajans hangisidir?|Reuters|AP|AFP|DPA|Reuters’in Türkiye Yatırım Servisi mali piyasa haberleri verir.
-13|7|AFP|AFP’nin fotoğraf ve grafik dağıtımındaki beş kutuptan biri hangisidir?|Lefkoşe|Ankara|Londra|Tokyo|Kutuplar Paris, Washington, Hong Kong, Lefkoşe ve Montevideo’dur.
-13|7|AFP|AFP üç büyük ajanstan biri olmasını neye borçludur?|1985’te başlattığı telefoto hizmetine|Radyo yayınlarına|Devlet desteğine|İnternet sitesine|165 ülkede 2000 çalışanı vardır.
-13|7|DPA|DPA hangi yıl kuruldu?|1949|1835|1992|1955|Batı Almanya’daki gazete ve radyo sahipleri kurdu.
-13|7|DPA|DPA’nın merkezi neresidir?|Hamburg|Berlin|Münih|Frankfurt|DPA’nın hisselerinin %75’i Alman gazetelerine aittir.
-13|7|ITAR-TASS|ITAR ajansı hangi yıl TASS ile birleşti?|1992|1949|1937|1985|TASS ulusal, ITAR uluslararası servisleri yönetir.
-13|7|ITAR-TASS|ITAR-TASS bütçesinin yüzde kaçı kamu kaynaklarından gelir?|%60|%80|%13|%100|Geri kalanı abone gelirleridir.
-13|7|ANSA|ANSA hangi ülkenin haber ajansıdır?|İtalya|İspanya|Mısır|Japonya|ANSA, İtalyan gazetelerinin sahibi olduğu kooperatif bir ajanstır.
-13|8|MENA|Ortadoğu’nun en eski ve en güçlü ajansı hangisidir?|MENA|XinHua|Bernama|EFE|MENA 1955’te Mısırlı gazetelerin ortak sermayesiyle kuruldu.
-13|8|MENA|MENA’nın Türkiye ofisi nerededir?|Ankara|İstanbul|İzmir|Adana|MENA 8 dilde yayın yapar.
-13|8|EFE|İber Yarımadası ve Latin Amerika’nın en büyük haber kaynağı olan ajans hangisidir?|EFE|ANSA|AFP|MENA|Çoğunluk hisseleri İspanyol hükümetine aittir.
-13|8|Kyodo|Japonya’da kitap yayıncıları, bankalar ve ticari merkezlere haber ulaştıran ticari şirket hangisidir?|Jiji Press|Kyodo|NHK|Asahi|Kyodo ise gazetelere ve radyolara haber aktaran bir kooperatiftir.
-13|8|XinHua|Çin Halk Cumhuriyeti’nin resmî haber ajansı hangisidir?|XinHua|Kyodo|Bernama|ITAR-TASS|XinHua bu adı 1937’de aldı; merkezi Pekin’dedir.
-13|8|Bernama|Bernama hangi ülkenin ajansıdır?|Malezya|Endonezya|Tayland|Filipinler|1968’de faaliyete geçti; AFP’nin ülkedeki tek dağıtıcısıdır.
-13|8|Anadolu Ajansı|Anadolu Ajansı kimlerin çalışmaları sonucu kuruldu?|Halide Edip ve Yunus Nadi|Sedat Simavi ve Burhan Felek|Ahmet Emin Yalman ve Zekeriya Sertel|Falih Rıfkı Atay ve Hıfzı Topuz|Kurtuluş Savaşı sırasında kuruldu.
-13|8|Anadolu Ajansı|Telgrafhane olmayan yerlerde AA haberlerinin nasıl duyurulması önerildi?|Camilere ilan asılarak|Radyodan okunarak|Davulcuyla|Gazete dağıtılarak|Telgrafhane olan yerlere telgrafla ulaşılacaktı.
-13|9|Anadolu Ajansı|Anadolu Ajansı ilk haberini hangi tarihte duyurdu?|13 Nisan 1920|23 Nisan 1920|29 Ekim 1923|1 Mart 1925|Kuruluş yıllarında ajansı bir kişi yönetiyordu.
-13|9|Anadolu Ajansı|Anadolu Ajansı hangi tarihte anonim şirket statüsüne geçti?|1 Mart 1925|8 Haziran 1920|13 Nisan 1920|30 Ocak 1968|Hisselerin %52’si kişilerde, %48’i devlettedir.
-13|9|Anadolu Ajansı|Anadolu Ajansı hisselerinin dağılımı nasıldır?|%52 kişilerde, %48 devlette|%100 devlette|%75 gazetelerde, %25 devlette|%60 kamu, %40 abone|AA bir devlet kurumu ya da KİT değildir.
+13|3|Gazetecilik Enstitüsü|Türkiye’de gazetecilik eğitimi için ilk girişim hangi yıl yapıldı?|1947|1946|1948|1949|Gazeteciler Cemiyeti Başkanı Sedat Simavi İstanbul Üniversitesi’ne yazdı.|1950
+13|3|Gazetecilik Enstitüsü|Gazetecilik eğitimi için İstanbul Üniversitesi’ne başvuran Gazeteciler Cemiyeti başkanı kimdir?|Sedat Simavi|Yunus Nadi|Ahmet Emin Yalman|Burhan Felek|Rektör öneriyi olumlu karşıladı.|Ahmet Rasim
+13|3|Gazetecilik Enstitüsü|Gazetecilik Enstitüsü hangi fakülteye bağlı olarak kuruldu?|İktisat Fakültesi|Hukuk Fakültesi|Edebiyat Fakültesi|Siyasal Bilgiler Fakültesi|24 Kasım 1949’da kuruluş kararı alındı.|Dil ve Tarih-Coğrafya Fakültesi
+13|3|Gazetecilik Enstitüsü|Gazetecilik Enstitüsü 1950’de kaç öğrenciyle derslere başladı?|479|379|429|529|Gazeteciler ve polis memurları diploma için öğrenci sayısını kabarttı.|579
+13|3|Gazetecilik Enstitüsü|Gazetecilik Enstitüsü’nde eğitim süresi başlangıçta kaç yıldı?|2|3|4|5|1960’ta 3 yıla, daha sonra 4 yıla çıktı.|1
+13|3|Gazetecilik Enstitüsü|Gazetecilik Enstitüsü’ne lise şartı olmadan kimler kabul ediliyordu?|İki yıl fiilen gazetecilik yapmış olanlar|Enstitünün hazırlık sınıfını bitirenler|Gazete dağıtımında iki yıl çalışanlar|Basın kuruluşundan yalnızca tavsiye yazısı getirenler|Geçici madde gereği bu kişiler öğrenim durumuna bakılmaksızın alındı.|Lise dışında herhangi bir meslek kursunu tamamlayanlar
+13|3|Gazetecilik Enstitüsü|Enstitüde ders veremeyen iki akademik gazeteci kimlerdir?|Ahmet Emin Yalman ve Zekeriya Sertel|Burhan Felek ve Şükrü Baban|Sedat Simavi ve Yunus Nadi|Hıfzı Topuz ve Oya Tokgöz|Yalman’ın zamanı yoktu, Sertel yurtdışındaydı.|Ahmet Emin Yalman ve Burhan Felek
+13|3|Gazetecilik Enstitüsü|1982 YÖK yasasıyla İstanbul’daki okulun adı ne oldu?|İstanbul Üniversitesi Basın Yayın Yüksek Okulu|İletişim Fakültesi|Gazetecilik Enstitüsü|Haberleşme Enstitüsü|Okul İstanbul Üniversitesi Rektörlüğüne bağlandı.|İstanbul Üniversitesi Gazetecilik Yüksek Okulu
+13|3|Ankara BYYO|Ankara’da yeni bir iletişim okulu kurulmasını gündeme getiren kurum hangisidir?|Ankara Gazeteciler Cemiyeti|TRT|Basın İlan Kurumu|Anadolu Ajansı|Cemiyet Şubat 1962’de ODTÜ’ye başvurdu.|Türkiye Gazeteciler Sendikası
+13|3|Ankara BYYO|UNESCO’nun Türkiye’ye inceleme için gönderdiği kişi kimdir?|Dr. Hıfzı Topuz|Prof. Roger Clausse|Prof. Bedri Gürsoy|Fahir Armaoğlu|Topuz UNESCO Haberleşme Bölümü’nde görevliydi.|Oya Tokgöz
+13|3|Ankara BYYO|ODTÜ’nün iletişim okulu için uygun bulunmamasının nedeni nedir?|Kuruluş aşamasında olması ve eğitim dilinin İngilizce olması|Öğretim süresini bir yılla sınırlaması ve radyo dersleri istememesi|Basın eğitimi için yalnızca İstanbul’da bir birim açmayı planlaması|İktisat dersleri yürütmesi ve matbaacılığı tek alan olarak görmesi|Bu yüzden istek Ankara Üniversitesi SBF’ye iletildi.|Haberleşme eğitimini yalnızca mezunlara yönelik kurs olarak tasarlaması
+13|3|Ankara BYYO|SBF Profesörler Kurulu “Haberleşme Enstitüsü”nü hangi tarihte ilke olarak kabul etti?|20 Haziran 1962|7 Kasım 1965|30 Haziran 1964|24 Kasım 1949|Kararda SBF Dekanı Prof. Bedri Gürsoy’un çağrısı etkiliydi.|20 Haziran 1964
+13|4|Ankara BYYO|Ankara’daki okulun yalnızca gazeteciliği değil neleri kapsaması istendi?|Televizyon, radyo, sinema ve halkla ilişkileri|Fotoğrafçılık, matbaacılık, reklam ve dizgiyi|Dergi yayıncılığı, kitap editörlüğü ve grafik tasarımı|Radyo, haberleşme hukuku, basın tarihi ve istatistiği|Uygulamaya ve meslek çevreleriyle ilişkilere de önem verilmeliydi.|Televizyon, gazete dağıtımı, kâğıt üretimi ve basımı
+13|4|Ankara BYYO|Program hazırlanması için UNESCO’nun Ankara’ya gönderdiği profesör kimdir?|Roger Clausse|Hıfzı Topuz|Georges Pitoeff|Bedri Gürsoy|Clausse Brüksel Üniversitesi Sosyal İletişim Bölümü yöneticisiydi.|Fahir Armaoğlu
+13|4|Ankara BYYO|Ankara Üniversitesi SBF Basın Yayın Yüksek Okulu hangi tarihte eğitime başladı?|7 Kasım 1965|1 Eylül 1962|24 Ağustos 1964|13 Nisan 1920|Okul ilk müdür Prof. Dr. Fahir Armaoğlu yönetiminde açıldı.|7 Kasım 1964
+13|4|Ankara BYYO|Ankara BYYO’nun ilk müdürü kimdir?|Prof. Dr. Fahir Armaoğlu|Dr. Hıfzı Topuz|Prof. Suut Kemal Yetkin|Oya Tokgöz|Okul 7 Kasım 1965’te kapılarını açtı.|Prof. Dr. Bedri Gürsoy
+13|4|Ankara BYYO|UNESCO bursuyla yurtdışına gönderilen gençlerden biri hangisidir?|Aysel Aziz|Sedat Simavi|Burhan Felek|Enver Ören|Yurdakul Fincancı, Haluk Şahin, Oya Tokgöz ve Aysel Aziz gönderildi.|Vedat Nedim Tör
+13|4|Ankara BYYO|Ankara BYYO’da hangi bölümler bulunuyordu?|Gazetecilik, radyo-televizyon, halkla ilişkiler|Gazetecilik, sinema, matbaacılık|Radyo-televizyon, reklamcılık, fotoğraf|Halkla ilişkiler, grafik, uygulamalı haberleşme|5 yıl meslekte çalışmış lise mezunları da sınavla alınabiliyordu.|Gazetecilik, yayın yönetimi, televizyon mühendisliği
+13|4|Özel okullar|Özel yüksek okulların açılmasının yolunu açan kanun hangisidir?|625 sayılı Özel Öğretim Kurumları Kanunu|2547 sayılı YÖK Kanunu|3837 sayılı kanun|41 sayılı kararname|Kanun 8 Haziran 1965’te TBMM’den geçti.|1739 sayılı Millî Eğitim Temel Kanunu
+13|4|Özel okullar|İstanbul Özel Gazetecilik Yüksek Okulu hangi yıl öğretime açıldı?|1966|1965|1967|1971|Başkent 1967’de, Karataş 1968’de açıldı.|1968
+13|4|Özel okullar|1968’de İzmir’de açılan özel gazetecilik okulu hangisidir?|Karataş Özel Gazetecilik Okulu|Başkent Özel Gazetecilik Yüksek Okulu|Ege Gazetecilik Enstitüsü|Konak Basın Okulu|Mithatpaşa Özel Eğitim Kurumları İşletmeciliği tarafından açıldı.|İstanbul Özel Gazetecilik Yüksek Okulu
+13|4|Özel okullar|Eylül 1971’de çıkan yasayla özel yüksek okullar ne oldu?|Devlet okullarına katıldı|Bağımsız özel yüksekokul olarak yeniden yetkilendirildi|Üniversitelerin sürekli eğitim merkezlerine dönüştürüldü|Yalnızca mesleki lise düzeyinde çalışma izni verildi|İktisadi ve Ticari İlimler Akademilerine bağlandılar.|Meslek kuruluşlarının yönetimine bırakıldı
+13|4|Özel okullar|Eskişehir’deki Televizyon ile Eğitim Enstitüsü 1975’te neye dönüştü?|Sinema TV Yüksek Okulu’na|İletişim Fakültesi’ne|Basın Yayın Yüksek Okulu’na|Açıköğretim Fakültesi’ne|Sonra İletişim Sanatları bölümleri oluşturuldu.|Televizyon ve Radyo Araştırmaları Merkezi’ne
+13|4|YÖK dönemi|Yüksek Öğretim Kurulu hangi sayılı yasayla kuruldu?|2547|3837|625|41|YÖK’le tüm üniversitelerde yeni düzenlemeler gündeme geldi.|1750
+13|5|YÖK dönemi|1982’de yüksek öğretim kurumlarını yeniden düzenleyen kararname kaç sayılıdır?|41|2547|3837|625|Basın-yayın yüksek okulları tek bir biçime indirgendi.|1750
+13|5|YÖK dönemi|41 sayılı kararnameyle hangi şehirdeki oluşumda değişiklik yapılmadı?|Eskişehir|Ankara|İstanbul|İzmir|Diğer okullar Basın-Yayın Yüksek Okulu adıyla rektörlüklere bağlandı.|Konya
+13|5|İletişim fakülteleri|Basın-Yayın Yüksek Okullarını İletişim Fakültesine dönüştüren yasa kaç sayılıdır?|3837|2547|41|625|Yasa 1992’de çıkarıldı.|1739
+13|5|İletişim fakülteleri|1992’de kaç Basın-Yayın Yüksek Okulu iletişim fakültesine dönüştü?|Beş|Üç|Dört|Altı|Ayrıca Selçuk ve Anadolu’da iki fakülte kuruldu; toplam yedi oldu.|Yedi
+13|5|İletişim fakülteleri|1992’de Eskişehir’de kurulan fakültenin adı nedir?|Anadolu Üniversitesi İletişim Bilimleri Fakültesi|Osmangazi İletişim Fakültesi|Eskişehir Sinema Fakültesi|Anadolu Basın Yayın Yüksek Okulu|Adı farklı olsa da iletişim fakültesi sayısını yediye çıkardı.|Anadolu Üniversitesi Sinema ve Televizyon Fakültesi
+13|5|İletişim fakülteleri|1992’den sonra iletişim fakültelerinin şehirlere dağılımı nasıldı?|İstanbul 2, Ankara 2, İzmir 1, Eskişehir 1, Konya 1|İstanbul 1, Ankara 2, İzmir 2, Eskişehir 1, Konya 1|İstanbul 2, Ankara 1, İzmir 1, Eskişehir 2, Konya 1|İstanbul 2, Ankara 2, İzmir 2, Eskişehir 1|Toplam yedi fakülte vardı.|İstanbul 2, Ankara 2, İzmir 1, Konya 2
+13|5|İletişim fakülteleri|1992-93 döneminde iletişim fakültelerine kaç öğrenci alındı?|1428|1228|1328|1528|Toplam öğrenci 5955, mezun 792, lisansüstü 738 oldu.|1628
+13|5|İletişim fakülteleri|Bugün yaklaşık kaç iletişim fakültesi vardır?|50|35|40|60|5’i Kıbrıs’ta, 1’i Kırgızistan’dadır.|65
+13|6|Haber ajansları|Gerçek anlamda ilk haber ajansı kim tarafından kuruldu?|Charles Louis Havas (1835)|Julius Reuter (1851)|James Gordon Bennett (1848)|Wolff (1885)|Havas’ın çeviri bürosu Ağustos 1835’te Fransa’da kuruldu.|William Howard Russell (1854)
+13|6|Haber ajansları|Reuters haber ajansı nerede kuruldu?|Londra|Berlin|Paris|New York|Alman asıllı Julius Reuter 1851’de Londra’da kurdu.|Viyana
+13|6|Associated Press|Kooperatif biçiminde, kâr amacı gütmeden kurulan ilk haber ajansı hangisidir?|Associated Press|Reuters|Havas|Wolff|Mayıs 1848’de 6 gazeteyi temsil eden 10 kişi kurdu.|DPA
+13|6|Associated Press|New York Associated Press hangi yıl Associated Press adını aldı?|1892|1888|1890|1896|1885’te Western Associated Press, 1892’de Associated Press oldu.|1900
+13|6|Associated Press|Türk medyasının dış haberlerdeki ana kaynağı hangisidir?|Anadolu Ajansı|Reuters|AP|AFP|AP’nin Türkiye bülteninin bir kısmını AA çevirip dağıtır.|DPA
+13|6|Reuters|Reuters’ın en belirgin özelliği nedir?|Yalnızca uluslararası haber yayımlaması|Ulusal ve uluslararası haberleri aynı bültene ayırmadan vermesi|Dış haber yerine yalnızca ülke içi haberleri derlemesi|Dış haberde yalnızca fotoğraf hizmeti sunması|24 dilde günde 2 milyon kelime yayımlar.|Uluslararası haberleri sadece resmî bir görevlendirmeyle dağıtması
+13|6|Reuters|Reuters’ın kurucusunun asıl adı nedir?|Israel Beer Josaphat|James Gordon Bennett|Charles Louis Havas|Bernhard Wolff|Hristiyanlığı seçince Paul Julius Reuter adını aldı.|Joseph Medill
+13|6|Reuters|Reuters 1941’de kim tarafından satın alınıp kooperatife dönüştürüldü?|Gazete Sahipleri Birliği|İngiliz hükümeti|BBC|Associated Press|Reuters o tarihten beri kooperatif yapıdadır.|İngiliz haber dağıtım şirketi
+13|7|Reuters|Reuters gelirinin yüzde kaçı İngiltere dışındaki abonelerden gelir?|%85|%65|%75|%90|Müşteri sayısı 2001’de 558.000’e yükseldi.|%95
+13|7|Reuters|Türkiye’de en geniş servis ağına sahip ajans hangisidir?|Reuters|AP|AFP|DPA|Reuters’in Türkiye Yatırım Servisi mali piyasa haberleri verir.|EFE
+13|7|AFP|AFP’nin fotoğraf ve grafik dağıtımındaki beş kutuptan biri hangisidir?|Lefkoşe|Ankara|Londra|Tokyo|Kutuplar Paris, Washington, Hong Kong, Lefkoşe ve Montevideo’dur.|Viyana
+13|7|AFP|AFP üç büyük ajanstan biri olmasını neye borçludur?|1985’te başlattığı telefoto hizmetine|İç haber ağının genişlemesine|Küresel radyo bültenlerine|E-posta tabanlı ekonomi servisine|165 ülkede 2000 çalışanı vardır.|Basılı gazete ekleri dağıtmasına
+13|7|DPA|DPA hangi yıl kuruldu?|1949|1945|1947|1951|Batı Almanya’daki gazete ve radyo sahipleri kurdu.|1955
+13|7|DPA|DPA’nın merkezi neresidir?|Hamburg|Berlin|Münih|Frankfurt|DPA’nın hisselerinin %75’i Alman gazetelerine aittir.|Köln
+13|7|ITAR-TASS|ITAR ajansı hangi yıl TASS ile birleşti?|1992|1988|1989|1991|TASS ulusal, ITAR uluslararası servisleri yönetir.|1993
+13|7|ITAR-TASS|ITAR-TASS bütçesinin yüzde kaçı kamu kaynaklarından gelir?|%60|%45|%50|%70|Geri kalanı abone gelirleridir.|%75
+13|7|ANSA|ANSA hangi ülkenin haber ajansıdır?|İtalya|İspanya|Mısır|Japonya|ANSA, İtalyan gazetelerinin sahibi olduğu kooperatif bir ajanstır.|Fransa
+13|8|MENA|Ortadoğu’nun en eski ve en güçlü ajansı hangisidir?|MENA|XinHua|Bernama|EFE|MENA 1955’te Mısırlı gazetelerin ortak sermayesiyle kuruldu.|ANSA
+13|8|MENA|MENA’nın Türkiye ofisi nerededir?|Ankara|İstanbul|İzmir|Adana|MENA 8 dilde yayın yapar.|Bursa
+13|8|EFE|İber Yarımadası ve Latin Amerika’nın en büyük haber kaynağı olan ajans hangisidir?|EFE|ANSA|AFP|MENA|Çoğunluk hisseleri İspanyol hükümetine aittir.|DPA
+13|8|Kyodo|Japonya’da kitap yayıncıları, bankalar ve ticari merkezlere haber ulaştıran ticari şirket hangisidir?|Jiji Press|Kyodo|NHK|Asahi|Kyodo ise gazetelere ve radyolara haber aktaran bir kooperatiftir.|Yomiuri Shimbun
+13|8|XinHua|Çin Halk Cumhuriyeti’nin resmî haber ajansı hangisidir?|XinHua|Kyodo|Bernama|ITAR-TASS|XinHua bu adı 1937’de aldı; merkezi Pekin’dedir.|Korean Central News Agency
+13|8|Bernama|Bernama hangi ülkenin ajansıdır?|Malezya|Endonezya|Tayland|Filipinler|1968’de faaliyete geçti; AFP’nin ülkedeki tek dağıtıcısıdır.|Singapur
+13|8|Anadolu Ajansı|Anadolu Ajansı kimlerin çalışmaları sonucu kuruldu?|Halide Edip ve Yunus Nadi|Sedat Simavi ve Burhan Felek|Ahmet Emin Yalman ve Zekeriya Sertel|Falih Rıfkı Atay ve Hıfzı Topuz|Kurtuluş Savaşı sırasında kuruldu.|Yunus Nadi ve Falih Rıfkı Atay
+13|8|Anadolu Ajansı|Telgrafhane olmayan yerlerde AA haberlerinin nasıl duyurulması önerildi?|Camilere ilan asılarak|Belediye meydanında yalnız gezici haber standı kurularak|Yalnızca matbaa bulunan yerlerde bülten basılarak|Her mahalleye özel gazete aboneliği verilerek|Telgrafhane olan yerlere telgrafla ulaşılacaktı.|Askerî birliklerin iç yazışmasıyla yetinilerek
+13|9|Anadolu Ajansı|Anadolu Ajansı ilk haberini hangi tarihte duyurdu?|13 Nisan 1920|23 Nisan 1920|29 Ekim 1923|1 Mart 1925|Kuruluş yıllarında ajansı bir kişi yönetiyordu.|6 Nisan 1920
+13|9|Anadolu Ajansı|Anadolu Ajansı hangi tarihte anonim şirket statüsüne geçti?|1 Mart 1925|8 Haziran 1920|13 Nisan 1920|30 Ocak 1968|Hisselerin %52’si kişilerde, %48’i devlettedir.|1 Mart 1926
+13|9|Anadolu Ajansı|Anadolu Ajansı hisselerinin dağılımı nasıldır?|%52 kişilerde, %48 devlette|%48 kişilerde, %52 devlette|%50 kişilerde, %50 devlette|%55 kişilerde, %45 devlette|AA bir devlet kurumu ya da KİT değildir.|%60 kişilerde, %40 devlette
 `;

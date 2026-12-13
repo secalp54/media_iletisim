@@ -247,7 +247,7 @@ export const rows = `
 14|8|Evler|Türk ev mimarisinde iki oda arasındaki, bir tarafı dışarıya açık oda hangisidir?|Eyvan|Sofa|Kerevet|Selamlık|Eyvan bir tarafı açık odadır.
 14|8|Evler|Klasik Türk evinde pencereler nasıldı?|Camsız, ahşap kapaklı|Büyük camlı|Demir parmaklıklı ve camlı|Hiç pencere yoktu|Pencereler camsız ve ahşap kapaklıydı.
 14|8|Evler|Ahşap ev Türklerin başlıca konut tipi olarak ne zamana kadar sürdü?|20. yüzyılın ilk çeyreğine kadar|16. yüzyıla kadar|18. yüzyıla kadar|Günümüze kadar|20. yüzyılın ilk çeyreğine kadar sürdü.
-14|8|Evler|Kitaba göre ahşabın evde kullanımını belirleyen en önemli faktörler nelerdir?|Yaşama biçimleri ve gelenekler|Sadece iklim|Sadece fiyat|Devlet kararları|En önemli faktörler yaşama biçimi ve geleneklerdir.
+14|8|Evler|Kitaba göre ahşabın evde kullanımını belirleyen en önemli faktörler nelerdir?|Yaşama biçimleri ve gelenekler|Malzemenin fiyatı ve ulaşım ağları|Mimarlık mevzuatı ve imar kararları|Orman rezervleri ve bölgesel iklim|En önemli faktörler yaşama biçimi ve geleneklerdir.|Usta loncaları ve kereste ticaret yolları
 14|8|Köy|Yakup Kadri’ye göre 1921’de köylüler neyle geçiniyordu?|İki taş arasında öğüttükleri yarı yanmış buğdayla|Pirinçle|Etle|Yardım unuyla|Yarı yanmış buğday tanelerinden yapılan sert hamurla geçiniyorlardı.
 14|8|Köy|Köylü kadınları ve evlatlarını kaybetmiş ihtiyarları anlatan kimdir?|Mustafa Necati|Mehmet Akif|Peyami Safa|Vehbi Efendi|Mustafa Necati bu görüşleri dile getirdi.
 14|8|Köy|Köylünün yoksulluğunu Safahat’ta anlatan şair kimdir?|Mehmet Akif|Yahya Kemal|Namık Kemal|Ziya Gökalp|Safahat Mehmet Akif’indir.

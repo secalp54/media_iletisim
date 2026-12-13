@@ -119,7 +119,7 @@ export const unit = {
 export const rows = `
 3|3|Kodlama|Bilginin, düşüncenin ve duygunun iletilmeye hazır mesaja dönüştürülmesine ne denir?|Kodlama|Kod açma|Geri bildirim|Gürültü|Bu işleme kodlama, yani şifreleme denir.
 3|3|Kodlama|Kodlamanın diğer adı nedir?|Şifreleme|Çözümleme|Filtreleme|Algılama|Kodlama şifreleme olarak da adlandırılır.
-3|3|Kodlama|Kodlama hangi alanı kapsar?|Basit el hareketinden karmaşık matematik formülüne kadar|Sadece yazıyı|Sadece konuşmayı|Sadece resmi|Kodlama çok geniş bir alanı kapsar.
+3|3|Kodlama|Kodlama hangi alanı kapsar?|Basit el hareketinden karmaşık matematik formülüne kadar|Yalnız dil kurallarına uyan yazılı cümleleri kapsar|Yalnız görsel simgelerin bir dizgeye çevrilmesiyle sınırlıdır|Konuşulan seslerin kayda alınmasıyla sınırlı bir işlemdir|Kodlama çok geniş bir alanı kapsar.|Sözlü ifadeleri kapsar ancak sayı ve işaret sistemlerini dışarıda bırakır
 3|3|Simge|Mesajı iletmek için verilen fiziksel biçime ne denir?|Simge, yani sinyal|Kanal|Filtre|Alıcı|Simge mesajın fiziksel biçimidir.
 3|3|Simge|Simgenin mesajın içeriğiyle ilişkisi nedir?|Hiçbir ilgisi yoktur|Anlamın kendisidir|İçeriği belirler|Anlamı değiştirir|Simge sadece mesajın fiziksel varlığını ifade eder.
 3|3|Kod açma|Mesajın yorumlanarak anlamlı şekilde algılanmasına ne denir?|Kod açma|Kodlama|Kanal|Simge|Bu işleme kod açma denir.
@@ -129,14 +129,14 @@ export const rows = `
 3|3|Referans|İletişimin gerçekleştiği alan hangisidir?|Bireylerin izafet çerçevelerinin kesiştiği alan|Kaynağın tek başına bildiği alan|Alıcının bilmediği alan|Kanalın dışındaki alan|İzafet çerçevelerinin kesiştiği alan iletişimin gerçekleştiği alandır.
 3|3|Etkinlik|Gerçek iletişim etkinliği ne zaman gerçekleşir?|Hedefte istenen davranış sağlandığında|Mesaj yazıldığında|Kanal seçildiğinde|Kaynak konuştuğunda|Gerçek etkinlik, hedefte istenen davranışın sağlanmasıyla olur.
 3|3|Etkinlik|Kaynak “A” düşüncesini gönderir, alıcı “A” olarak alırsa iletişim nasıldır?|Tamdır|Eksiktir|Gürültülüdür|Başarısızdır|Alıcı mesajı aynı düşünceyle alırsa iletişim tamdır.
-3|3|Etkinlik|Kaynağın beklediği davranışın gerçekleşmesi neye bağlıdır?|Mesajın tam alınmasına ve alıcının tutumuna|Sadece kanalın hızına|Sadece kaynağın sesine|Sadece kâğıdın rengine|Mesajın tam alınması ve alıcının mesaja ve kaynağa tutumu belirleyicidir.
+3|3|Etkinlik|Kaynağın beklediği davranışın gerçekleşmesi neye bağlıdır?|Mesajın tam alınmasına ve alıcının tutumuna|Kanalı hızlandırmaya ve mesajın uzunluğunu artırmaya|Kaynağın ses yüksekliğine ve fiziksel ortama|Mesajın tekrarına ve alıcının mesajı yorumlamamasına|Mesajın tam alınması ve alıcının mesaja ve kaynağa tutumu belirleyicidir.|Mesajın alınmasına gerek kalmadan kaynağın tutumuna
 3|4|Kanal|Sinyali taşıyan herhangi bir fiziksel araca ne denir?|Kanal|Kod|Alıcı|Filtre|Kanal sinyali taşıyan fiziksel araçtır.
 3|4|Kanal|Telefon hangi tür kanala örnektir?|Teknik|Fiziksel|Toplumsal|Gayri resmi|Telefon teknik bir kanaldır.
 3|4|Kanal|Okullar ve gazeteler hangi tür kanala örnektir?|Toplumsal|Fiziksel|Teknik|Biyolojik|Okullar ve gazeteler toplumsal kanaldır.
 3|4|Kanal|Sesimiz ve bedenimiz hangi tür kanala örnektir?|Fiziksel|Teknik|Toplumsal|Resmi|Sesimiz ve bedenimiz fiziksel kanaldır.
 3|5|Kanal|Sözlü iletişimde kanal nedir?|Hava|Kablo|Frekans|Kâğıt|Sözlü iletişimde kanal havadır.
 3|5|Kanal|Radyo ve televizyonda kanal nedir?|Frekanslar|Hava|Kâğıt|Sinir sistemi|Radyo ve televizyonda kanal frekanslardır.
-3|5|Kanal|İnsanın iletişim kanalları nelerdir?|Beş duyu organı|Sadece gözleri|Sadece kulakları|Sadece elleri|İnsanın beş duyu organı onun iletişim kanallarıdır.
+3|5|Kanal|İnsanın iletişim kanalları nelerdir?|Beş duyu organı|Kaynak, kanal ve alıcı|Sözcük, cümle ve noktalama işaretleri|Jest, mimik ve beden duruşu|İnsanın beş duyu organı onun iletişim kanallarıdır.|Yazı, konuşma ve görsel simgeler
 3|4|Kanallar|Aşağıdakilerden hangisi resmi iletişim kanalıdır?|Emir komuta zinciri|Dedikodu|Söylenti|İşletme dışı gruplaşma|Emir komuta zinciri resmi bir kanaldır.
 3|4|Kanallar|Aşağıdakilerden hangisi gayri resmi iletişim kanalıdır?|Dedikodu|Şirket dergisi|İşletme toplantısı|Öneri kutusu|Dedikodu gayri resmi bir kanaldır.
 3|5|Alıcı|Kodlanmış mesajı alan ve kodunu açan kişiye ne denir?|Alıcı|Kaynak|Kanal|Kodlayıcı|Bu kişiye alıcı denir.

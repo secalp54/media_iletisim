@@ -132,7 +132,7 @@ export const unit = {
 };
 
 export const rows = `
-7|3|Tanım|Bir firmanın başarısı neye bağlıdır?|Doğru yerde, doğru zamanda, doğru insanlara sahip olmasına|Sadece sermayesine|Sadece binasına|Sadece reklamına|Başarı doğru yerde, doğru zamanda doğru insanlara bağlıdır.
+7|3|Tanım|Bir firmanın başarısı neye bağlıdır?|Doğru yerde, doğru zamanda, doğru insanlara sahip olmasına|Fiziksel yatırımların kısa sürede ve tek bir yerde toplanmasına|Pazarın en yüksek ücretlerini herkese aynı anda sunmasına|Personel sayısını görev ihtiyacından bağımsız sürekli artırmasına|Başarı doğru yerde, doğru zamanda doğru insanlara bağlıdır.|Bütün işlerde aynı yetkinliğe sahip insanları görevlendirmesine
 7|4|Tanım|Başvuran adaylar arasından en nitelikli olanı belirlemeyi öngören süreç hangisidir?|Seçim süreci|Tedarik süreci|Ücretlendirme|Emeklilik|Seçim süreci en nitelikli adayı belirler.
 7|5|Önem|Seçimde yapılan hataların sonucu nedir?|Sonradan düzeltilmesi güçtür ve para ile zaman kaybı yaratır|Hiçbir sonucu yoktur|Kolayca düzeltilir|Kâr getirir|Hataları düzeltmek güçtür ve büyük kayıp yaratır.
 7|6|Önem|Doğru işgöreni bulmak rekabet avantajı açısından nasıldır?|Gerekli ama yeterli değildir|Tek başına yeterlidir|Gereksizdir|Zararlıdır|Doğru işgören bulmak gerekli ama yeterli değildir.

@@ -110,7 +110,7 @@ export const unit = {
 export const rows = `
 9|3|Giriş|İletişimin etkinliğini engelleyen faktörlere ne denir?|İletişim engelleri|Geri bildirim|Pekiştirme|Empati|Bunlar iletişim engelleridir.
 9|3|Giriş|İletişim engellerini ortadan kaldırmanın en etkin yolunun ilk adımı nedir?|Engelin farkına varmak|Konuşmayı kesmek|Sesi yükseltmek|Konuyu değiştirmek|Önce engelin farkına varmak gerekir.
-9|3|Yöntem|Kaynağın mesajları yalnız sözlü olmamalıdır. Başka hangi biçimde olmalıdır?|Resim, çizim ve işaret gibi sembollerle|Sadece bağırarak|Sadece yazılı ceza olarak|Sadece müzikle|Mesaj resim, çizim ve işaretlerle de desteklenmelidir.
+9|3|Yöntem|Kaynağın mesajları yalnız sözlü olmamalıdır. Başka hangi biçimde olmalıdır?|Resim, çizim ve işaret gibi sembollerle|Yalnızca ses düzeyi ve vurgu değişiklikleriyle|Yalnızca açıklayıcı cümleleri daha hızlı söyleyerek|Yalnızca başka bir dilde sözel tekrar yaparak|Mesaj resim, çizim ve işaretlerle de desteklenmelidir.|Sözlü anlatımı yalnızca telaffuz alıştırmasına çevirerek
 9|3|Yöntem|Mesajın anlaşılıp anlaşılmadığı neyle kontrol edilir?|Geri bildirimle|Gürültüyle|Jargonla|Statüyle|Geri bildirim anlaşılmayı kontrol eder.
 9|3|Kişisel|Algılama farklılıklarından doğan engeli aşmanın yolu nedir?|Empatik iletişim kurmak|Daha hızlı konuşmak|Teknik terim kullanmak|Yazışmayı kesmek|Çözüm empatik iletişimdir.
 9|3|Kişisel|Dil farklılığını ortadan kaldırmaya ne yardımcı olur?|Doğal ve yalın bir dil|Yoğun jargon|Yabancı kelimeler|Uzun cümleler|Doğal ve yalın dil dil engelini azaltır.
@@ -126,7 +126,7 @@ export const rows = `
 9|4|Tedbir|Dilin gücü nerededir?|Herkesçe kolay anlaşılmasında|Karmaşık kullanımında|Yabancı kelimelerde|Uzun cümlelerde|Dilin gücü kolay anlaşılmasındadır.
 9|4|Yüz yüze|En etkin iletişim biçimi hangisidir?|Yüz yüze iletişim|Mektup|E-posta|Duyuru panosu|En etkin biçim yüz yüze iletişimdir.
 9|4|Yüz yüze|Yüz yüze iletişimin en etkin olmasının nedeni nedir?|Doğrudan geri bildirim alınması|Daha ucuz olması|Daha uzun sürmesi|Kayıt altına alınması|Gönderici doğrudan geri bildirim alır.
-9|4|Kanal|Sözlü bir konuyu sunarken ne yapmak yararlı olur?|Yazılı kanıtlarla pekiştirmek|Hiç yazı kullanmamak|Konuyu kısa kesmek|Sadece işaret dili kullanmak|Sözlü konu yazılı kanıtlarla pekiştirilmelidir.
+9|4|Kanal|Sözlü bir konuyu sunarken ne yapmak yararlı olur?|Yazılı kanıtlarla pekiştirmek|Sözlü içeriğin kanıtlarını yalnızca sunum bitince hatırlamak|Örnek vermeden görüşleri birbirinin ardına sıralamak|Yazılı kanıtı konuyla ilişkilendirmeden ayrı bir yerde sunmak|Sözlü konu yazılı kanıtlarla pekiştirilmelidir.|Anlatımı yazılı iz bırakmadan yalnızca sözlü tekrarlarla sürdürmek
 9|5|Empati|Kendini karşındakinin yerine koyup olaylara onun bakış açısıyla bakmaya ne denir?|Empati|Sempati|Fanatizm|Ben-merkezcilik|Bu tanım empatiye aittir.
 9|5|Empati|Empatinin en önemli noktası olarak vurgulanan kelime hangisidir?|Doğru|Hızlı|Gizli|Güçlü|Empatide duyguları doğru anlamak esastır.
 9|5|Empati|Empati için hangisi söylenebilir?|Körü körüne bağlılık değildir|Fanatizmdir|Ben-merkezciliktir|Yargılamaktır|Empati bir fanatizm değildir.

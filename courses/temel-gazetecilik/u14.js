@@ -131,7 +131,7 @@ export const rows = `
 14|4|Neden|Gazetecilikte hangi iki kavram eşanlamlı sayılır?|Sorumluluk ve ahlak|Hız ve kâr|Reklam ve haber|Yorum ve haber|Sorumluluk ve ahlak eşanlamlıdır.
 14|4|Neden|Ahlaklı medya neye katkıda bulunur?|Kamuoyunun özgürce oluşmasına|Kamuoyunu yönlendirmeye|Reklam gelirine|Sansüre|Ahlaklı medya kamuoyunun özgür oluşmasına katkı yapar.
 14|4|Neden|Ahlaklı medya demokrasinin neye indirgenmesini önler?|Yılda bir sandığa gitmeye|Mahkemeye|Gazete okumaya|Vergi ödemeye|Demokrasi sadece sandığa indirgenmez.
-14|4|Sorumluluk|Gazeteci meslek özellikleri nedeniyle kime karşı sorumludur?|Tüm topluma|Sadece patrona|Sadece kendine|Sadece devlete|Gazeteci tüm topluma sorumludur.
+14|4|Sorumluluk|Gazeteci meslek özellikleri nedeniyle kime karşı sorumludur?|Tüm topluma|Yalnızca kendisini görevlendiren haber kuruluşuna|Yalnızca haberin konusu olan kişilere|Yalnızca resmî yayın izinlerini veren kurumlara|Gazeteci tüm topluma sorumludur.|Sadece düzenli abonelik ödeyen okuyuculara
 14|4|Sorumluluk|Ahlak ve sorumluluktan yoksun bir gazeteci için ne anlam taşımaz?|Özgürlük|Maaş|Unvan|Kamera|Özgürlük anlam taşımaz.
 14|4|Sorumluluk|Liberal rejimlerde ahlak yasaları ağırlıklı olarak kimi korur?|Halktan kişileri|Gazetecileri|Patronları|Devleti|Liberal rejimde halk korunur.
 14|4|Sorumluluk|Baskıcı rejimlerde ahlak yasası neye yol olabilir?|Mağdur gazetecilere destek ve dayanışmaya|Sansüre|Reklama|Rekabete|Baskıcı rejimde gazeteciye destek olur.

@@ -323,7 +323,7 @@ const mcq = (q, label = 'Soru', { feedback = true } = {}) => ({
     opts.forEach((o, k) => list.append(h('button', {
       class: 'option', type: 'button', 'data-key': k + 1,
       onclick: e => choose(o, e.currentTarget),
-    }, h('span', { class: 'opt-key', 'aria-hidden': 'true' }, 'ABCD'[k]), h('span', {}, o))));
+    }, h('span', { class: 'opt-key', 'aria-hidden': 'true' }, 'ABCDE'[k]), h('span', {}, o))));
 
     function choose(o, el) {
       if (answered) return; answered = true;
@@ -348,7 +348,7 @@ const mcq = (q, label = 'Soru', { feedback = true } = {}) => ({
     stage.append(
       h('div', { class: 'q-head', style: { '--unit': u.color } }, unitChip(q.unit), h('span', { class: 'muted' }, q.topic)),
       h('p', { class: 'question', tabindex: -1, 'data-focus': '' }, q.q),
-      h('div', { class: 'row' }, listenBtn([q.q, ...opts.map((o, k) => `${'ABCD'[k]}. ${o}`)])),
+      h('div', { class: 'row' }, listenBtn([q.q, ...opts.map((o, k) => `${'ABCDE'[k]}. ${o}`)])),
       list, after);
   },
 });
@@ -610,6 +610,8 @@ function unitPage(n) {
   const u = unitOf(n);
   if (!u) return home();
   const pr = S.unitProgress(n);
+  const optionCounts = new Set(S.questions.filter(q => q.unit === n).map(q => q.wrong.length + 1));
+  const optionLabel = optionCounts.size > 1 ? '4–5' : optionCounts.size ? [...optionCounts][0] : 4;
   const status = c => {
     const s = S.state.cards[c.id];
     if (!s) return ['new', 'Yeni'];
@@ -622,7 +624,7 @@ function unitPage(n) {
     ['🧩', 'Eşleştir', 'Kavram ve eşi', () => runFlow({ title: u.title, color: u.color, steps: [match(u.pairs), match(u.pairs)], onFinish: () => unitPage(n) })],
     hasTimeline(u) && ['⏳', 'Sırala', 'Tarihleri diz', () => runFlow({ title: u.title, color: u.color, steps: [order(u.timeline), order(u.timeline)], onFinish: () => unitPage(n) })],
     ['❓', 'Kısa test', '10 soru', () => quizFlow([n], 10, u)],
-    ['🏁', 'Ünite sonu testi', `${Math.min(30, pr.qTotal)} soru · 4 şık`, () => unitExam(n)],
+    ['🏁', 'Ünite sonu testi', `${Math.min(30, pr.qTotal)} soru · ${optionLabel} şık`, () => unitExam(n)],
   ].filter(Boolean);
   page(
     h('a', { class: 'back', href: '#/' }, '← Ana sayfa'),
@@ -660,7 +662,7 @@ function quizFlow(unitList, count, u) {
   });
 }
 
-// Ünite sonu testi: ünitenin soru bankasından 30 soru, 4 şık.
+// Ünite sonu testi: ünitenin soru bankasından en çok 30 soru, 4 veya 5 şık.
 // Dikkat dağılmasın diye her 10 soruda bir kısa mola verilir; sonunda konu konu geri bildirim gelir.
 const lastUnitTest = n => [...S.state.finals].reverse().find(f => f.kind === 'unite' && f.unit === n);
 function unitExam(n) {
@@ -868,10 +870,10 @@ function route() {
   document.querySelector('#main h1, #main h2')?.focus({ preventScroll: true });
 }
 
-// Klavye: 1-4 seçenek, Enter/Boşluk ana düğme.
+// Klavye: 1-5 seçenek, Enter/Boşluk ana düğme.
 document.addEventListener('keydown', e => {
   if (e.target.matches('input, textarea, select')) return;
-  if (/^[1-4]$/.test(e.key)) { document.querySelector(`.option[data-key="${e.key}"]:not(:disabled)`)?.click(); return; }
+  if (/^[1-5]$/.test(e.key)) { document.querySelector(`.option[data-key="${e.key}"]:not(:disabled)`)?.click(); return; }
   if ((e.key === 'Enter' || e.key === ' ') && !e.target.matches('button, a, summary')) {
     const p = [...document.querySelectorAll('[data-primary]')].filter(x => x.offsetParent && !x.disabled).pop();
     if (p) { e.preventDefault(); p.click(); }

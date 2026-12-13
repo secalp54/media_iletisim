@@ -128,9 +128,9 @@ export const rows = `
 14|6|Boyut|Giddens küreselleşmenin boyutlarını hangi kitabında inceler?|Modernliğin Sonuçları|Sosyoloji|Yalnız Kalabalık|Kapital|Kitap Modernliğin Sonuçları’dır.
 14|6|Boyut|Giddens küreselleşmeyi kaç boyutta inceler?|Dört|Üç|Beş|İki|Dört boyut vardır.
 14|6|Boyut|Aşağıdakilerden hangisi Giddens’ın boyutlarından biridir?|Askeri dünya düzeni|Kast sistemi|Dinsel düzen|Aile düzeni|Askeri dünya düzeni bir boyuttur.
-14|6|Boyut|Ulus ötesi şirketler hangi noktada devletlerle rekabet edemez?|Toprak bütünlüğü ve şiddet araçları|Bütçe|Reklam|Teknoloji|Bu iki noktada devlet üstündür.
+14|6|Boyut|Ulus ötesi şirketler hangi noktada devletlerle rekabet edemez?|Toprak bütünlüğü ve şiddet araçları|Bütçe ve yatırım sermayesi|Pazarlama ve tüketiciye erişim|Teknoloji ve yeni ürün geliştirme|Bu iki noktada devlet üstündür.|Küresel üretim zinciri ve ticari ağlar
 14|6|Boyut|Devletin özerklik savı neyle onaylanır?|Sınırlarının diğer devletlerce tanınmasıyla|Ordusunun büyüklüğüyle|Nüfusuyla|Zenginliğiyle|Sınırlar başka devletlerce tanınmalıdır.
-14|7|Boyut|Küreselleşmenin dördüncü boyutu neyle ilgilidir?|Endüstriyel gelişme ve uluslararası işbölümü|Din|Aile|Spor|Dördüncü boyut uluslararası işbölümüdür.
+14|7|Boyut|Küreselleşmenin dördüncü boyutu neyle ilgilidir?|Endüstriyel gelişme ve uluslararası işbölümü|Ulus-devletlerin uluslararası siyasal ilişkileriyle|Dünya kapitalist ekonomisindeki sermaye dolaşımıyla|Dünya askerî düzenindeki ittifak ve silahlanmayla|Dördüncü boyut uluslararası işbölümüdür.|Dünya iletişim ağlarında mesaj dolaşımıyla
 14|7|Boyut|İkinci Dünya Savaşı’ndan sonra Üçüncü Dünya’da hangi ülkeler çıktı?|Yeni Sanayileşen Ülkeler|Feodal ülkeler|Sömürge ülkeler|Tarım ülkeleri|Yeni Sanayileşen Ülkeler çıktı.
 14|7|Karşıt|Yeni toplumsal hareketler hangi politikalara dayanır?|Kimlik politikalarına|Sınıf politikalarına|Feodal politikalara|Askeri politikalara|Bunlar kimlik politikalarına dayanır.
 14|7|Karşıt|Küreselleşme karşıtı hareket 1999’da hangi şehirdeki toplantıyı protesto etti?|Seattle|New York|Londra|Paris|Protesto Seattle’daydı.

@@ -115,7 +115,7 @@ export const unit = {
 };
 
 export const rows = `
-13|3|Tanım|Eşitsizliklere hangi toplumlarda rastlanır?|Bütün insan toplumlarında|Sadece sanayi toplumlarında|Sadece tarım toplumlarında|Hiçbir toplumda|Eşitsizlik bütün toplumlarda vardır.
+13|3|Tanım|Eşitsizliklere hangi toplumlarda rastlanır?|Bütün insan toplumlarında|Nüfusu belli büyüklüğü aşan toplumlarda|Yazılı hukuk kullanan toplumlarda|Sanayileşme sonrasında oluşan toplumlarda|Eşitsizlik bütün toplumlarda vardır.|Mülkiyet yapısı resmî kayda bağlanan toplumlarda
 13|3|Tanım|Farklı insan grupları arasındaki yapılaşmış eşitsizliklere ne denir?|Toplumsal tabakalaşma|Toplumsal sapma|Kentleşme|Sekülerleşme|Bu toplumsal tabakalaşmadır.
 13|3|Tanım|Tabakalaşmayı neye benzetmek yararlıdır?|Jeolojik kaya katmanlarına|Ağaç dallarına|Nehir yatağına|Örümcek ağına|Tabakalaşma kaya katmanlarına benzer.
 13|3|Tanım|Aşağıdakilerden hangisi dört ana tabakalaşma sisteminden biri değildir?|Anomi|Kölelik|Kast|Sınıf|Anomi bir tabakalaşma sistemi değildir.
@@ -136,7 +136,7 @@ export const rows = `
 13|5|Mülk|Avrupa’da en yüksek mülk kimlerden oluşuyordu?|Aristokrasi ve soylu toprak beyliği|Din adamları|Tüccarlar|Serfler|En yüksek mülk aristokrasidir.
 13|5|Mülk|Üçüncü mülk kimlerden oluşuyordu?|Serfler, köylüler, tüccarlar ve zanaatkârlar|Krallar|Din adamları|Brahminler|Üçüncü mülk halktır.
 13|5|Mülk|Mülk sisteminin kalıntısı bugün hangi ülkede sürmektedir?|İngiltere|ABD|Hindistan|Türkiye|İngiltere’de unvanlar sürer.
-13|5|Mülk|Mülkler kastlardan hangi yönüyle ayrılır?|Mülkler arası evliliğe bir ölçüde izin verilir|Hiç evlilik yoktur|Dine dayanmaz|Hiç hiyerarşi yoktur|Mülklerde evliliğe bir ölçüde izin vardır.
+13|5|Mülk|Mülkler kastlardan hangi yönüyle ayrılır?|Mülkler arası evliliğe bir ölçüde izin verilir|Mülkler arası evlilik kesin olarak yasaktır|Bir mülke ait olmakla evlilik hiçbir ilişkisi olmayan bağımsız konudur|Toplumsal tabakalar var olsa da tabaka içi evlilik mümkün değildir|Mülklerde evliliğe bir ölçüde izin vardır.|Mülkler arasında geçişte aile bağları hiçbir zaman etkili olamaz
 13|5|Sınıf|Değişime ve dinamizme en açık tabakalaşma sistemi hangisidir?|Sosyal sınıf|Kast|Kölelik|Mülk|Sınıf sistemi en açık olandır.
 13|5|Sınıf|Sosyal sınıflar neyle yapılanmaz?|Kanunla ya da dinsel açıklamayla|Ekonomiyle|Meslekle|Gelirle|Sınıflar kanunla ya da dinle kurulmaz.
 13|6|Sınıf|Sosyal sınıf farkları özellikle neye dayanır?|Ekonomik temelli farklara|Dine|Soya|Unvana|Sınıf farkı ekonomiktir.
@@ -158,9 +158,9 @@ export const rows = `
 13|8|Marks|Marks’a göre iki temel sınıf hangileridir?|Burjuvazi ve proletarya|Brahmin ve dokunulmaz|Soylu ve serf|Orta ve alt sınıf|İki sınıf burjuvazi ve proletaryadır.
 13|8|Marks|Marks’a göre ara sınıflara ne olacaktır?|Zamanla ortadan kalkacaktır|Güçlenecektir|İktidara gelecektir|Değişmeyecektir|Ara sınıflar ortadan kalkacaktır.
 13|8|Marks|Weber’e göre proletaryayı devrimci güce dönüştürmek için ne gerekir?|Örgütleme ve liderlik|Para|Din|Savaş|Örgütleme ve liderlik gerekir.
-13|8|Weber|Weber’e göre tabakalaşma nasıl en iyi anlaşılır?|Ekonomi, prestij ve siyasal eşitsizliğe bakarak|Sadece ekonomiye bakarak|Sadece dine bakarak|Sadece soya bakarak|Weber üç boyuta bakar.
+13|8|Weber|Weber’e göre tabakalaşma nasıl en iyi anlaşılır?|Ekonomi, prestij ve siyasal eşitsizliğe bakarak|Yalnızca iktisadi sınıfa bakarak|Yalnızca mesleki prestij ve saygınlığa bakarak|Yalnızca siyasal iktidara erişime bakarak|Weber üç boyuta bakar.|Yalnızca aile kökeni ve akrabalık bağlarına bakarak
 13|9|Weber|Weber’e göre sahiplik mülkiyetin tek önemli boyutu mudur?|Hayır, kontrol de önemlidir|Evet, tek boyuttur|Mülkiyet önemsizdir|Sadece devlet sahibidir|Yöneticiler sahip olmadan kontrol edebilir.
 13|9|Weber|İnsanlara başkalarının yüklediği olumlu ya da olumsuz anlama ne denir?|Statü|Sınıf|Kast|Mülk|Bu statüdür.
-13|9|Weber|Weber’e göre statü nasıl bir kavramdır?|Sübjektif değerlendirmelere bağlı|Tamamen objektif|Sadece ekonomik|Yasal|Statü sübjektiftir.
+13|9|Weber|Weber’e göre statü nasıl bir kavramdır?|Sübjektif değerlendirmelere bağlı|Yalnızca gelir ve mal varlığıyla ölçülen|Yasal sıralamayla değişmez biçimde belirlenen|Nüfus sayımıyla nesnel olarak saptanan|Statü sübjektiftir.|Yalnız meslek eğitiminin süresine göre kararlaştırılan
 13|9|Weber|Zenginliğini kaybettiği hâlde saygı gören soylu aileler neye örnektir?|Statünün ekonomiden ayrı olabileceğine|Kast sistemine|Köleliğe|Proletaryaya|Statü zenginlikten ayrı olabilir.
 `;

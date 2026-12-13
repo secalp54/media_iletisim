@@ -222,8 +222,8 @@ export const rows = `
 9|3|Seçim|Seçim kanunu niteliğindeki genelge hangi tarihte gönderildi?|19 Mart 1920|17 Mart 1920|28 Mayıs 1919|21/22 Haziran 1919|19 Mart 1920 genelgesi seçim usulünü belirledi.
 9|4|Seçim|19 Mart genelgesine göre seçim bölgesi neydi?|Sancak|Köy|Vilayet|Kolordu bölgesi|Sancaklar seçim bölgesi olacaktı.
 9|4|Seçim|19 Mart genelgesine göre her sancaktan kaç üye seçilecekti?|5|3|10|1|Her sancaktan beş üye seçilecekti.
-9|4|Seçim|19 Mart genelgesine göre Ankara’da nasıl bir meclis toplanacaktı?|Olağanüstü yetkili|Sadece danışma yetkili|Padişaha bağlı|Yalnızca askeri|Olağanüstü yetkili bir meclis toplanacaktı.
-9|5|Seçim|19 Mart genelgesine göre adaylık için hangisi doğrudur?|Herkes istediği yerden bağımsız aday olabilir|Sadece Müdafaa-i Hukuk aday gösterebilir|Sadece askerler aday olabilir|Padişah adayları belirler|Her ferdin bağımsız adaylık hakkı vardı.
+9|4|Seçim|19 Mart genelgesine göre Ankara’da nasıl bir meclis toplanacaktı?|Olağanüstü yetkili|Danışma göreviyle sınırlı bir kurul|Padişahın atadığı üyelerden oluşan bir meclis|Yalnız askerî komutanların katıldığı bir meclis|Olağanüstü yetkili bir meclis toplanacaktı.|Yalnız İstanbul’a talimat veren ama karar yetkisi olmayan bir meclis
+9|5|Seçim|19 Mart genelgesine göre adaylık için hangisi doğrudur?|Herkes istediği yerden bağımsız aday olabilir|Adayları yalnızca müdafaa-i hukuk merkez heyeti gösterebilir|Aday yalnızca kendi nüfusa kayıtlı olduğu yerden çıkabilir|Bağımsız adaylık yoktur; bütün adaylar hükûmetçe belirlenir|Her ferdin bağımsız adaylık hakkı vardı.|Bağımsız adaylık yalnız mevcut mebuslara tanınır
 9|5|Seçim|19 Mart genelgesine göre seçimlere kim başkanlık edecekti?|Her yerin en büyük sivil yöneticisi|Kolordu komutanı|Müftü|Belediye başkanı|En büyük sivil yönetici başkanlık edecekti.
 9|5|Seçim|19 Mart genelgesine göre seçim nasıl yapılacaktı?|Gizli oy ve salt çoğunlukla|Açık oyla|Kura ile|Atamayla|Seçim gizli oy, salt çoğunlukla yapılacaktı.
 9|5|Seçim|Seçim tutanağı kaç nüsha düzenlenecekti?|3|1|2|5|Üç nüsha tutanak düzenlenecekti.
@@ -240,7 +240,7 @@ export const rows = `
 9|7|Başkan|Mustafa Kemal TBMM’de hangi ilin milletvekiliydi?|Ankara|Erzurum|Sivas|Samsun|TBMM’de Ankara milletvekiliydi.
 9|8|Önerge|Mustafa Kemal’in önergesine göre hangisi mümkün değildir?|Padişaha bir vekil tanımak|Hükümet kurmak|Meclisten heyet seçmek|Yasama yetkisini kullanmak|Geçici hükümet başkanı veya padişah vekili seçilemezdi.
 9|8|Önerge|“Büyük Millet Meclisinin üstünde bir kuvvet yoktur.” ifadesi neyi gösterir?|Milli egemenliği|Saltanatı|Hilafeti|Manda yönetimini|Milli irade en üstün güçtür.
-9|8|Önerge|Önergeye göre TBMM hangi yetkileri kendinde toplar?|Yasama ve yürütme|Sadece yasama|Sadece yargı|Yürütme ve yargı|Yasama ve yürütme mecliste toplandı.
+9|8|Önerge|Önergeye göre TBMM hangi yetkileri kendinde toplar?|Yasama ve yürütme|Yalnız yasama|Yalnız yürütme|Yasama ve yargı|Yasama ve yürütme mecliste toplandı.|Yürütme ve yargı
 9|8|Önerge|Önergeye göre hükümet işlerine bakan heyetin başkanı kimdir?|Meclis başkanı|Padişah|Sadrazam|En yaşlı üye|Meclis başkanı bu heyetin de başkanıdır.
 9|9|Hükümet|24 Nisan-2 Mayıs 1920 arasında hükümet işlerini kim yürüttü?|Mustafa Kemal ve birkaç yardımcısı|İstanbul hükümeti|Temsil Heyeti üyeleri|Şerif Bey|Hükümet kurulamadığı için işleri Mustafa Kemal yürüttü.
 9|9|Kanun|Hıyanet-i Vataniye Kanunu hangi tarihte kabul edildi?|29 Nisan 1920|23 Nisan 1920|2 Mayıs 1920|11 Nisan 1920|29 Nisan 1920’de kabul edildi.

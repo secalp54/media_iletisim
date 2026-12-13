@@ -123,7 +123,7 @@ export const unit = {
 
 export const rows = `
 11|3|Giriş|Ücret bareminin tabanını ne oluşturur?|Asgari ücret|Brüt ücret|Prim|İkramiye|Asgari ücret baremin tabanıdır.
-11|3|Giriş|Ücret bareminin tavanını hangi faktörler belirler?|Ekonomik şartlar, maliyetler ve rakip fiyatları|Sadece sendika|Sadece devlet|Sadece çalışan|Tavanı ekonomik şartlar ve rakipler belirler.
+11|3|Giriş|Ücret bareminin tavanını hangi faktörler belirler?|Ekonomik şartlar, maliyetler ve rakip fiyatları|Bireysel kıdem, eğitim ve yükselme hızı|İş tanımı, yetkinlik puanı ve görev sıralaması|Önceki ücret, prim oranı ve bireysel hedefler|Tavanı ekonomik şartlar ve rakipler belirler.|Yalnızca sendika üyeliği, unvan ve çalışma süresi
 11|4|Kavram|İşverenin iş karşılığında emek sahibine ödediği bedele ne denir?|Ücret|Vergi|Kâr|Faiz|Bu bedel ücrettir.
 11|4|Kavram|Ödenecek ücretin belirlenmesine ne ad verilir?|Ücretlendirme|Bütçeleme|Muhasebe|Denetim|Bu ücretlendirmedir.
 11|5|Kavram|Prim ve ikramiye ücretin hangi parçasıdır?|Performans ücreti|Ana-kök ücret|Sosyal yardım|Ek olanak|Prim ve ikramiye performans ücretidir.
@@ -147,8 +147,8 @@ export const rows = `
 11|16|Sistem|Zaman temelli sistemde ücretin ölçüsü nedir?|İşte geçirilen zaman|Üretilen ürün|İşin bütünü|Yetkinlik|Bu sistemde ölçü zamandır.
 11|17|Sistem|Parça başı ücret sisteminde ücretin ölçüsü nedir?|Üretilen ürün miktarı|Harcanan zaman|Kıdem|Eğitim düzeyi|Parça başında ölçü ürün miktarıdır.
 11|17|Sistem|Götürü ücret sisteminde ücretin ölçüsü nedir?|Bir işin bütünü|Saat|Ürün adedi|Yaş|Götürü sistemde ölçü işin bütünüdür.
-11|17|Sistem|Performansa dayalı sistemlerde hangi performans düzeyleri esas alınabilir?|Bireysel, grup ya da örgütsel|Sadece bireysel|Sadece yönetici|Sadece rakip|Bireysel, grup ya da örgütsel düzey esas alınabilir.
-11|18|Sistem|İşi yapan bireye dayalı ücret sistemleri neye dayanır?|Bilgi, beceri ve yetkinliğe|Sadece zamana|Sadece ürün miktarına|Sadece piyasaya|Bu sistemler bilgi, beceri ve yetkinliğe dayanır.
+11|17|Sistem|Performansa dayalı sistemlerde hangi performans düzeyleri esas alınabilir?|Bireysel, grup ya da örgütsel|Yalnız bireysel sonuçlar ve rakiplerin bütçesi|Sadece takım çalışması, ancak bireysel ve örgütsel düzeyler hariç|Yalnız örgütsel sonuç ve kişisel kıdem|Bireysel, grup ya da örgütsel düzey esas alınabilir.|Sadece amir görüşü ve piyasa ücretleri
+11|18|Sistem|İşi yapan bireye dayalı ücret sistemleri neye dayanır?|Bilgi, beceri ve yetkinliğe|Kıdem, çalışma süresi ve görev sırası|Üretim miktarı, birim maliyet ve çıktı fiyatı|Asgari ücret, dış rekabet ve sendika baremi|Bu sistemler bilgi, beceri ve yetkinliğe dayanır.|Unvan, işin göreli değeri ve örgüt hiyerarşisi
 11|19|Sistem|Yetkinliğe dayalı ücret sisteminin en önemli özelliği nedir?|İşi yapan bireye odaklanması|İşin önemini artırması|Zamana bakması|Piyasaya bakması|Bu sistem bireye odaklanır.
 11|20|Amaç|Aşağıdakilerden hangisi ücret yönetiminin amaçlarındandır?|Nitelikli insanları çekmek ve elde tutmak|Personeli işten çıkarmak|Sendikayla çatışmak|Yasaları atlamak|Nitelikli insanları çekmek bir amaçtır.
 11|21|Amaç|Ücret yönetimiyle neyin düşürülmesi amaçlanır?|Personel devir hızının|İş tatmininin|Verimliliğin|Bağlılığın|Personel devir hızı düşürülmek istenir.

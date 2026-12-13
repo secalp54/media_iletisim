@@ -177,7 +177,7 @@ export const rows = `
 3|4|Nicel|Son 50 yılda hangi yöntemler öne geçmiştir?|Nicel yöntemler|Nitel yöntemler|Tarihsel yöntemler|Felsefi yöntemler|Son 50 yılda nicel yöntemler öne geçmiştir.
 3|5|Survey|Sosyal bilim araştırmalarında en fazla kullanılan bilgi toplama tekniği hangisidir?|Survey|Deney|Etnografi|Örnek olay|Survey en çok kullanılan tekniktir.
 3|5|Survey|Surveyin en önemli şartı nedir?|Temsili örneklem|Laboratuvar ortamı|Katılımcı gözlem|Tarihsel belge|Surveyin en önemli şartı temsili örneklemdir.
-3|5|Survey|Aşağıdakilerden hangisi surveyin avantajlarından biridir?|Kısa sürede geniş bir kitleye ulaşmak|Detaya kolayca inmek|Hiç yanıltıcı olmamak|Sadece küçük gruplarla çalışmak|Survey kısa sürede geniş kitleye ulaşmayı sağlar.
+3|5|Survey|Aşağıdakilerden hangisi surveyin avantajlarından biridir?|Kısa sürede geniş bir kitleye ulaşmak|Az sayıda kişiyle yıllar boyunca ayrıntılı görüşmeyi sağlaması|Araştırmacıya tek bir yaşam öyküsünü derinlemesine izletmesi|Gözlenen kişilerin davranışlarını uzun süre doğal ortamında izlemesi|Survey kısa sürede geniş kitleye ulaşmayı sağlar.|Örneklem ve soru formu hazırlamadan otomatik sonuç vermesi
 3|5|Survey|Aşağıdakilerden hangisi surveyin dezavantajıdır?|Detaya inmenin zor olması|Geniş kitleye ulaşması|İstatistiğe uygun olması|Mahrem konularda kullanılabilmesi|Anket yöntemiyle detaya inmek zordur.
 3|6|Deney|Deney yöntemi özellikle hangi ilişkiyi test etmek için kullanılır?|Neden-sonuç ilişkisi|Akrabalık ilişkisi|Komşuluk ilişkisi|Ticari ilişki|Deney nedensellik ilişkisini test eder.
 3|6|Deney|Deneyde kontrol ve deney grupları nasıl seçilir?|Tamamen rastlantısal|Araştırmacının arkadaşlarından|Sadece gönüllü kadınlardan|Sadece yaşlılardan|Gruplar tamamen rastlantısal olarak seçilir.
@@ -189,11 +189,11 @@ export const rows = `
 3|7|İkincil veri|“Kim, kime, niçin, nasıl ve nasıl bir etkiyle ne söylüyor?” sorusu hangi teknikle ilgilidir?|İçerik analizi|Deney|Survey|Gözlem|İçerik analizi iletişim araştırmalarının bu klasik sorusuna cevap arar.
 3|7|Nitel|Nitel araştırma yöntemi hangi yaklaşıma dayanır?|Yorumlayıcı|Pozitivist|Evrimci|Organizmacı|Nitel yöntem yorumlayıcı yaklaşıma dayanır.
 3|7|Nitel|Nitel araştırmada araştırmacı hangi ilkeyle verilerini toplar?|Tümevarım|Tümdengelim|Rastlantı|Sezgi|Nitel araştırma tümevarım ilkesiyle çalışır.
-3|7|Nitel|Nitel yöntemde toplanan veriler nasıl sunulur?|Sayıya çevrilmeden, derinliğiyle|Sadece tablolarla|Sadece yüzdelerle|Sadece grafiklerle|Nitel veriler sayısallaştırılmaz, derinliğiyle sunulur.
+3|7|Nitel|Nitel yöntemde toplanan veriler nasıl sunulur?|Sayıya çevrilmeden, derinliğiyle|Verileri yalnızca frekans tablolarında özetleyerek|Yanıtları yüzde dağılımına çevirerek|Açık uçlu anlatımları yalnız ortalama puanla vererek|Nitel veriler sayısallaştırılmaz, derinliğiyle sunulur.|Metinleri yalnız sayısal ölçüme dayalı grafikle sunarak
 3|7|Nitel|Kaynağa göre nitel veri toplamanın kaç türü vardır?|Yedi|Üç|Beş|On|Nitel veri toplamanın yedi türü vardır.
 3|7|Gözlem|Gözlem tekniğini diğerlerinden ayıran en önemli özellik nedir?|Bilgilerin doğrudan elde edilmesi|Bilgilerin raporlardan alınması|Çok pahalı olması|Laboratuvarda yapılması|Gözlemde bilgiler doğrudan elde edilir.
 3|8|Gözlem|Gözlem çizelgelerinin kullanıldığı gözleme ne denir?|Yapılandırılmış gözlem|Serbest gözlem|Katılımcı gözlem|Gizli gözlem|Gözlem çizelgeleri yapılandırılmış, yani denetimli gözlemde kullanılır.
-3|8|Gözlem|Gözlem tekniği özellikle hangi kesimlerin çalışılmasında kullanılır?|Fakir, güçsüz ve marjinal kesimler|Sadece zenginler|Sadece yöneticiler|Sadece öğrenciler|Gözlem bu kesimlerin çalışılmasında kullanılır.
+3|8|Gözlem|Gözlem tekniği özellikle hangi kesimlerin çalışılmasında kullanılır?|Fakir, güçsüz ve marjinal kesimler|Yalnızca üst gelir grubundaki seçilmiş yatırımcılar|Yalnızca resmî hiyerarşide karar alan yöneticiler|Yalnızca büyük kuruluşların kurumsal temsilcileri|Gözlem bu kesimlerin çalışılmasında kullanılır.|Yalnızca tabakalı anketle tanımlanmış ev sahipleri
 3|8|Gözlem|Gözlem tekniğinde ihtiyaç duyulan tek unsur nedir?|Zaman|Para|Laboratuvar|Bilgisayar|Gözlem ucuzdur, ihtiyaç duyulan tek unsur zamandır.
 3|8|Görüşme|Önceden belirlenmiş soruların yer almadığı, keşifsel görüşmeye ne denir?|Yapılandırılmamış görüşme|Yapılandırılmış görüşme|Survey|Deney|Yapılandırılmamış görüşmede hazır sorular yoktur.
 3|8|Örnek olay|Belirli kişi, grup veya olayların derinlemesine incelenmesine ne denir?|Örnek olay incelemesi|Survey|Deney|İçerik analizi|Bu araştırma tasarımına örnek olay denir.

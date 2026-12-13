@@ -116,7 +116,7 @@ export const rows = `
 11|3|Tür|Trafik kazası haberi hangi tür habere örnektir?|Eylem haberi|Söylem haberi|Eylem-söylem haberi|Yorum haberi|Trafik kazası eylem haberidir.
 11|3|Tür|Konferans haberi hangi tür habere örnektir?|Söylem haberi|Eylem haberi|Eylem-söylem haberi|Spor haberi|Konferans söylem haberidir.
 11|3|Tür|Tören haberleri hangi tür habere örnektir?|Eylem-söylem haberi|Eylem haberi|Söylem haberi|Magazin haberi|Törende eylem ve söylem eşittir.
-11|3|Yenilik|Henüz meydana gelmiş olayları anlatan haberler genelde nasıl haberlerdir?|Rutin ya da spontane|Araştırmacı|Yorum|Arşiv|Bunlar rutin ya da spontane haberlerdir.
+11|3|Yenilik|Henüz meydana gelmiş olayları anlatan haberler genelde nasıl haberlerdir?|Rutin ya da spontane|Derinlemesine araştırma ya da dosya|Geçmişe dönük derleme ya da arşiv|Editoryal yorum ya da eleştiri|Bunlar rutin ya da spontane haberlerdir.|Önceden hazırlanmış profil ya da portre
 11|4|Yenilik|Unutulmuş bilgiyi gün yüzüne çıkaran haberler hangi gazeteciliğin ürünüdür?|Araştırmacı gazeteciliğin|Magazin gazeteciliğinin|Spor gazeteciliğinin|Ajans gazeteciliğinin|Bunlar araştırmacı gazeteciliğin ürünüdür.
 11|4|Yenilik|Araştırmacı haber için gazetecinin temel koşulu nedir?|Güçlü bir ilişkiler ağı|Pahalı bir kamera|Büyük bir ofis|Çok sayıda takipçi|Gazetecinin ilişkiler ağı güçlü olmalıdır.
 11|4|İlginçlik|İlginçlikten kasıt nedir?|Sıradanlıktan uzaklaşma|Olağan olanı anlatma|Kısa yazma|Resmî dil kullanma|İlginçlik sıradanlıktan uzaklaşmaktır.
@@ -134,7 +134,7 @@ export const rows = `
 11|5|Önem|Haberin genişliği neye bağlıdır?|Hedef kitlenin sayısal fazlalığına|Haberin uzunluğuna|Fotoğraf sayısına|Yazı tipine|Genişlik hedef kitlenin sayısına bağlıdır.
 11|5|Anlaşılırlık|Haber dili nasıl olmalıdır?|Kısa ve açık|Uzun ve süslü|Teknik|Devrik|Haber dili kısa ve açık olmalıdır.
 11|5|Anlaşılırlık|Haberde terim kullanmak zorunluysa ne yapılmalıdır?|Anlamı açıklanmalıdır|Büyük harfle yazılmalıdır|Tırnak içine alınmalıdır|Hiçbir şey|Zorunlu terimin anlamı açıklanmalıdır.
-11|5|Anlaşılırlık|Gazetecilikte uzun cümleler neyin aracıdır?|Konuya hâkim olmayan gazetecinin kaçışının|İyi gazeteciliğin|Hızlı yazmanın|Objektifliğin|Uzun cümle bir kaçış aracıdır.
+11|5|Anlaşılırlık|Gazetecilikte uzun cümleler neyin aracıdır?|Konuya hâkim olmayan gazetecinin kaçışının|Karmaşık bir konunun okunmasını her durumda kolaylaştırmanın|Kesinlik sağlamak için ana bilgiyi doğrudan aktarmanın|Haber girişini hızla ve somut ayrıntılarla kurmanın|Uzun cümle bir kaçış aracıdır.|Kaynağın görüşünü az sözcükle nesnel biçimde ayırmanın
 11|5|Anlaşılırlık|Haberde hiç kullanılmaması gereken cümle türü hangisidir?|Devrik cümle|Kısa cümle|Basit cümle|Olumlu cümle|Devrik cümle haberde kullanılmamalıdır.
 11|5|Bağımsızlık|Sansüre uğramayan medya neyin temel yapı taşıdır?|Özgürlükçü demokrasinin|Monarşinin|Diktatörlüğün|Feodalizmin|Bu medya özgürlükçü demokrasinin yapı taşıdır.
 11|5|Bağımsızlık|Aşağıdakilerden hangisi medyanın bağımsızlık ölçüsünü belirleyen dört etkenden biridir?|Teamüllere uygunluk|Reklam geliri|Tiraj|Muhabir sayısı|Teamüllere uygunluk dört etkenden biridir.

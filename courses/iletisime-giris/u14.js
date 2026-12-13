@@ -93,7 +93,7 @@ export const unit = {
 };
 
 export const rows = `
-14|3|Tanım|İletişim teknolojisi neyi olanaklı kılar?|Uzaktaki bilgisayarların kurallarla haberleşmesini|Sadece yüz yüze konuşmayı|Sadece mektuplaşmayı|Sadece radyo yayınını|İletişim teknolojisi bilgisayarlar arası haberleşmeyi sağlar.
+14|3|Tanım|İletişim teknolojisi neyi olanaklı kılar?|Uzaktaki bilgisayarların kurallarla haberleşmesini|Uzak bilgisayarların iletişimde ortak kural kullanmadan veri aktarmasını|Aynı ortamda konuşulmadan ağların kendiliğinden kurulmasını|Sinyal taşıyan bir bağlantı olmaksızın bilgisayarların veri alışverişini|İletişim teknolojisi bilgisayarlar arası haberleşmeyi sağlar.|Bilgisayarların yalnızca aynı odadaki cihazlarla kapalı devre çalışmasını
 14|3|Tanım|Aşağıdakilerden hangisi bilgisayarlar arası haberleşme yollarından biridir?|Uydu bağlantıları|Güvercin|Duman|Davul|Uydu bağlantısı bir haberleşme yoludur.
 14|3|Tanım|Günümüzde internetten bilgiye ulaşmak ne kadar uzaktır?|Bir tık kadar|Bir gün kadar|Bir hafta kadar|Bir ay kadar|İnternette bilgi bir tık uzaktadır.
 14|3|Yön|Aşağıdakilerden hangisi tek yönlü iletişim aracıdır?|Televizyon|Telefon|İnternet|Görüntülü sohbet|Televizyon tek yönlüdür.
@@ -108,7 +108,7 @@ export const rows = `
 14|3|Telefon|Telefon özellikle ne zaman daha çok önem kazandı?|Taşınabilir olduktan sonra|Kablolu olduğunda|Pahalılaştığında|Yasaklandığında|Taşınabilir telefon önemini artırdı.
 14|3|Telefon|Aşağıdakilerden hangisi telefonun faydalarından biridir?|Acil durumlarda hızlı bağlantı|Uyku sağlaması|Yemek pişirmesi|Hava durumunu değiştirmesi|Telefon acil durumda hızlı bağlantı sağlar.
 14|3|Telefon|Telefonun fatura işlerini hızlandırması hangi faydadır?|Zamandan tasarruf|Para harcatma|Yorgunluk|Gürültü|Bu zamandan tasarruftur.
-14|3|Teknik|Telefonda konuşma teknikleri nerede ders olarak okutulur?|Üniversitelerin bazı bölümlerinde|Sadece ilkokulda|Hiçbir yerde|Sadece askerlikte|Üniversitelerde ders olarak okutulur.
+14|3|Teknik|Telefonda konuşma teknikleri nerede ders olarak okutulur?|Üniversitelerin bazı bölümlerinde|Personel birimlerinde, herhangi bir eğitim programına girmeden|Yalnız ortaöğretim programlarında zorunlu ders olarak|Yalnız askerî eğitimde, üniversite dışında|Üniversitelerde ders olarak okutulur.|Sadece meslek içi hizmet seminerlerinde, örgün öğretim dışında
 14|3|Teknik|Telefon görüşmesi öncesinde ne yapılmalıdır?|Görüşme planlanmalı|Hemen aranmalı|Konu unutulmalı|Başka iş yapılmalı|Görüşme planlanmalıdır.
 14|4|Kural|Telefon konuşmasına nasıl başlanmalıdır?|Günaydın ya da İyi günler diyerek|Alo kim o diyerek|Hiç selam vermeden|Sessiz kalarak|Selamla başlanmalıdır.
 14|4|Kural|Telefona en geç kaçıncı çalmada bakılmalıdır?|2. ya da 3.|5. ya da 6.|8.|10.|En geç 2. ya da 3. çalmada bakılır.
@@ -117,15 +117,15 @@ export const rows = `
 14|4|Kural|Telefonda sesin özelliği nasıl olmalıdır?|Nazik, içten ve yumuşak|Sert ve yüksek|Alaycı|Monoton|Ses nazik ve içten olmalıdır.
 14|4|Kural|Görünmeseniz bile telefonda neyle görüntü oluşturursunuz?|Sesinizle|Kıyafetinizle|Masanızla|Fotoğrafınızla|Sesiniz görüntü oluşturur.
 14|4|İnternet|İnternetten iletişim çoğunlukla nasıl bir iletişimdir?|İnformal|Formal|Resmî yazışma|Hiyerarşik|İnternet iletişimi çoğunlukla informaldir.
-14|4|İnternet|Kamu kurumlarında internet bazı kullanıcılarca nasıl kullanıldı?|Amaç dışı, gazete okuma ve sohbet için|Sadece iş için|Hiç kullanılmadı|Sadece eğitim için|Bazıları interneti amaç dışı kullandı.
+14|4|İnternet|Kamu kurumlarında internet bazı kullanıcılarca nasıl kullanıldı?|Amaç dışı, gazete okuma ve sohbet için|Yalnız kurumsal arşiv dosyalarını güncellemek için|Yalnızca resmî yazışmaları ve başvuruları yürütmek için|Sadece taslakları elektronik imzaya sunmak için|Bazıları interneti amaç dışı kullandı.|Sadece uzaktan mesleki eğitim programlarını izlemek için
 14|4|Grafik|En çok kullanılan görsel iletişim araçları hangileridir?|Grafikler ve tablolar|Tepegöz ve slayt|Radyo ve telefon|SMS ve mektup|En çok grafik ve tablo kullanılır.
 14|4|Grafik|Tepegöz ve slayt makinesi yerini neye bırakmıştır?|Projeksiyona|Radyoya|Gazeteye|Telefona|Yerlerini projeksiyon aldı.
-14|4|Grafik|Grafik ne zaman iletişimin anlamını güçlendirir?|Kelimelerin anlamlarının yetmediği yerde|Hiçbir zaman|Sadece konuşurken|Sadece şarkıda|Grafik kelimelerin yetmediği yerde kullanılır.
+14|4|Grafik|Grafik ne zaman iletişimin anlamını güçlendirir?|Kelimelerin anlamlarının yetmediği yerde|Metin kolay anlaşılırken onu aynı sırayla tekrar ettiği yerde|Alıcıya konuyla ilgisiz yeni ayrıntılar eklediği yerde|Metindeki terimleri bağlam vermeden başka simgelere çevirdiği yerde|Grafik kelimelerin yetmediği yerde kullanılır.|Kelimelerin anlamını açıklamadan sadece sayfayı süslediği yerde
 14|4|Grafik|Sütun grafiklerde değerler hangi eksen boyunca düzenlenir?|Dikey eksen|Yatay eksen|Çapraz eksen|Dairesel eksen|Değerler dikey eksendedir.
 14|4|Grafik|Eşit aralıktaki eğilimleri göstermek için ideal grafik hangisidir?|Çizgi grafiği|Pasta grafiği|Çubuk grafik|Tablo|Eğilimler için çizgi grafiği idealdir.
 14|4|Grafik|Öğelerin toplama oranını gösteren grafik hangisidir?|Pasta grafiği|Çizgi grafiği|Sütun grafiği|Akış şeması|Pasta grafiği oranı gösterir.
 14|4|Grafik|Tek tek öğeler arasındaki karşılaştırmayı gösteren grafik hangisidir?|Çubuk grafik|Pasta grafiği|Çizgi grafiği|Akış şeması|Çubuk grafik bunu gösterir.
-14|5|Tablo|Tablo neyden oluşur?|Hücre satırları ve sütunlarından|Sadece çizgilerden|Sadece resimlerden|Sadece seslerden|Tablo satır ve sütunlardan oluşur.
+14|5|Tablo|Tablo neyden oluşur?|Hücre satırları ve sütunlarından|Başlık ve madde işareti kümelerinden|Serbest metin paragrafları ve dipnotlardan|Eksen, veri serisi ve grafik noktalarından|Tablo satır ve sütunlardan oluşur.|Düğümler ve bağlantı oklarından
 14|5|Tablo|Tabloların faydalarından biri nedir?|Birçok veriyi aynı anda görmeyi sağlar|Veriyi gizler|Zaman kaybettirir|Sadece süs içindir|Tablo birçok veriyi aynı anda gösterir.
 14|5|Tablo|Organizasyonun hızlı ve basit gösterimi için ne kullanılır?|Akış şeması|Pasta grafiği|SMS|Radyo|Bunun için akış şeması kullanılır.
 `;

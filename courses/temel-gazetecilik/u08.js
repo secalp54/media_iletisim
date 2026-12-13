@@ -121,7 +121,7 @@ export const rows = `
 8|3|Konuşma|Radyo ve televizyonla benimsenen yeni haber akımına ne ad verilir?|Konuşma şeklinde haber verme|Sarı gazetecilik|Magazin gazeteciliği|Araştırmacı gazetecilik|Bu akım konuşma şeklinde haber vermedir.
 8|3|Konuşma|Konuşma şeklinde haber vermede izleyiciye nasıl yaklaşılır?|Arkadaşça ve basit bir dille|Resmî ve ağır bir dille|Yabancı terimlerle|Sadece rakamlarla|İzleyiciye arkadaşça ve basit bir dille yaklaşılır.
 8|3|Konuşma|Konuşma şeklinde haber verme yerleşik haber yazma kurallarını ne yaptı?|Radyo ve televizyona uyarladı|Tamamen kaldırdı|Yasakladı|Değiştirmeden bıraktı ve kullanmadı|Kurallar kaldırılmadı, uyarlandı.
-8|3|Yazılı|Radyo ve televizyon karşısında yazılı basın ne sunmak zorundadır?|Derinlemesine açıklama ve yorum|Daha kısa haber|Sadece fotoğraf|Sadece reklam|Yazılı basın derinlik ve yorum sunmak zorundadır.
+8|3|Yazılı|Radyo ve televizyon karşısında yazılı basın ne sunmak zorundadır?|Derinlemesine açıklama ve yorum|Olayı sadece zaman sırasıyla ve kısa başlıklarla sıralama|Rakip yayınlardaki kısa haberleri aynı sırayla tekrar etme|Haberin bağlamını vermeden yalnızca görsel malzemeyi çoğaltma|Yazılı basın derinlik ve yorum sunmak zorundadır.|Yayın hızını artırmak için yorum ve nedenleri tamamen kaldırma
 8|3|Radyo|Radyo yayınları pek çok ülkede hangi yıllarda başladı?|1920’lerde|1880’lerde|1950’lerde|1970’lerde|Radyo yayınları 1920’lerde başladı.
 8|3|Radyo|Az gelişmiş ülkelerde radyonun topluma girişi ne zaman oldu?|1930-1940 arasında|1900-1910 arasında|1960-1970 arasında|1980’lerde|Az gelişmiş ülkelere radyo 1930-1940 arasında girdi.
 8|3|Radyo|Radyonun olgunluk çağı hangi dönemdir?|1927 ile II. Dünya Savaşı sonu arası|1900-1910|1970-1990|2000 sonrası|Radyo 1927 ile savaş sonu arasında olgunluk çağını yaşadı.
@@ -144,7 +144,7 @@ export const rows = `
 8|4|Tarih|Hollandalıların el yazması haber bültenlerine verdiği ad nedir?|Zeytungen|Avvisi|Courant|Nouvelles|Hollandalılar zeytungen adını verdi.
 8|4|Tarih|Elle yazılmış haber mektuplarının Fransızca adı nedir?|Nouvelles a la main|Avvisi|Zeytungen|Journal|Bunlara nouvelles a la main denir.
 8|5|Olay|Olguların belirli bir yer ve zamanda geçmesi sürecine ne denir?|Olay|Haber|Yorum|Söylem|Bu süreç olaydır.
-8|5|Olay|Bir olay ne zaman haber olmaya adaydır?|Gözlemleyen biri varsa|Her zaman|Sadece gece olursa|Sadece yurtdışında olursa|Gözlemleyen varsa olay haber adayıdır.
+8|5|Olay|Bir olay ne zaman haber olmaya adaydır?|Gözlemleyen biri varsa|Yalnızca yayımlanmış bir bültenden alınırsa|Bütün ayrıntıları önceden resmî olarak onaylanmışsa|Daha önce başka bir gazete tarafından manşet yapılmışsa|Gözlemleyen varsa olay haber adayıdır.|Sadece kurumun haber arşivinde önceden kayıtlıysa
 8|5|Olay|Haber üretmek ne demektir?|Gözlemleri ve duyumları iletmek|Yorum yapmak|Değerlendirme eklemek|Tahmin yürütmek|Haber üretmek gözlemleri iletmektir, yorum değil.
 8|5|Olay|Gazetecilikte haber genellikle nasıl tanımlanır?|Olayın hikâyesi ya da özeti|Gazetecinin görüşü|Reklam metni|Okur mektubu|Haber olayın hikâyesi ya da özetidir.
 8|5|Schramm|“Haber bir olay değildir” diyen Amerikalı yazar kimdir?|Wilbur Schramm|Pulitzer|Hearst|Lasswell|Bu tanım Wilbur Schramm’a aittir.

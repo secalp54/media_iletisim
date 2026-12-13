@@ -154,7 +154,7 @@ export const rows = `
 12|8|Anayasa|Ücretin emeğin karşılığı olduğunu belirten madde hangisidir?|55. madde|61. madde|49. madde|18. madde|Bu 55. maddedir.
 12|8|Anayasa|Herkesin sosyal güvenlik hakkına sahip olduğunu belirten madde hangisidir?|61. madde|56. madde|50. madde|53. madde|Bu 61. maddedir.
 12|9|Kanun|2821 sayılı kanun hangi kanundur?|Sendikalar Kanunu|İş Kanunu|Sosyal Sigortalar Kanunu|Borçlar Kanunu|2821 Sendikalar Kanunudur.
-12|9|Kanun|2822 sayılı kanun neyi düzenler?|Toplu iş sözleşmesi, grev ve lokavtı|Vergiyi|Trafiği|Seçimleri|2822 TİS, grev ve lokavtı düzenler.
+12|9|Kanun|2822 sayılı kanun neyi düzenler?|Toplu iş sözleşmesi, grev ve lokavtı|Bireysel iş sözleşmesinin ve kıdem tazminatının esaslarını|İş sağlığı ve güvenliği yükümlülüklerini|Sosyal sigortalar ve genel sağlık sigortasını|2822 TİS, grev ve lokavtı düzenler.|Mesleki eğitim ve çıraklık koşullarını
 12|9|Kanun|506 sayılı kanun hangisidir?|Sosyal Sigortalar Kanunu|İş Kanunu|Sendikalar Kanunu|Cemiyetler Kanunu|506 Sosyal Sigortalar Kanunudur.
 12|10|Sendika|İşçilerin ekonomik ve sosyal haklarını korumak için kurulan mesleki örgütlere ne denir?|Sendika|Kooperatif|Vakıf|Holding|Bunlar sendikalardır.
 12|11|Sendika|Sendikalar neyin sonucu olarak ortaya çıktı?|Endüstri devriminin|Rönesans’ın|Reformun|Coğrafi keşiflerin|Sendikalar endüstri devriminin sonucudur.
@@ -204,6 +204,6 @@ export const rows = `
 12|40|Yapı|2821 sayılı kanuna göre konfederasyon en az kaç sendika ile kurulur?|5|3|10|28|Konfederasyon en az 5 sendika ile kurulur.
 12|41|Yapı|Sendikalar Kanunu’nda işkolu sayısı kaç ile sınırlıdır?|28|5|50|73|İşkolu sayısı 28’dir.
 12|45|Yapı|50 işçiye kadar olan işyerlerinde kaç sendika temsilcisi atanabilir?|1|2|3|8|50’ye kadar 1 temsilci atanır.
-12|48|Yapı|Türkiye’de toplu iş sözleşmelerinin süresi ne kadardır?|1 yıldan az, 3 yıldan uzun olamaz|En az 5 yıl|Süresizdir|Sadece 6 ay|Süre 1 ile 3 yıl arasıdır.
+12|48|Yapı|Türkiye’de toplu iş sözleşmelerinin süresi ne kadardır?|1 yıldan az, 3 yıldan uzun olamaz|6 aydan az, 2 yıldan uzun olamaz|2 yıldan az, 5 yıldan uzun olamaz|Süre için hiçbir alt veya üst sınır yoktur|Süre 1 ile 3 yıl arasıdır.|Her durumda tam 3 yıl olmak zorundadır
 12|48|Yapı|Sendikaya üye olmayan işçi toplu sözleşmeden nasıl yararlanır?|Dayanışma aidatı ödeyerek|Hiç yararlanamaz|Grev yaparak|Dilekçe vererek|Dayanışma aidatı ödeyerek yararlanır.
 `;

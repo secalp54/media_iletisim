@@ -139,7 +139,7 @@ export const rows = `
 10|4|Tanım|Performans değerleme ile performans yönetimi arasındaki ilişki nedir?|Değerleme yönetimin bir parçasıdır|Yönetim değerlemenin parçasıdır|İkisi ilgisizdir|İkisi aynı şeydir|Performans değerleme, performans yönetiminin bir parçasıdır.
 10|5|Tarih|Ticari işletmelerde liyakata dayalı performans değerlemesinin ilk örneğini kim kullandı?|Robert Owen|Frederick Taylor|Henri Fayol|Max Weber|İlk örnek Robert Owen’a aittir.
 10|5|Tarih|Robert Owen hangi şehirde pamuk işleme tesisi işletiyordu?|New Lanark|Londra|Manchester|Paris|Owen New Lanark’ta faaliyet gösteriyordu.
-10|5|Tarih|Performans değerleme önce hangi kurumlarda sıklıkla kullanıldı?|Askerî ve kamu kurumlarında|Sadece okullarda|Sadece hastanelerde|Sadece bankalarda|Önce askerî ve kamu kurumlarında kullanıldı.
+10|5|Tarih|Performans değerleme önce hangi kurumlarda sıklıkla kullanıldı?|Askerî ve kamu kurumlarında|Ticari bankalarda ve sigorta şirketlerinde|Özel okullarda ve kolejlerde|Üniversite hastanelerinde ve özel kliniklerde|Önce askerî ve kamu kurumlarında kullanıldı.|Sendikalar ve meslek odalarında
 10|6|Tarih|Türkiye’de performans değerleme ilk kez hangi yıl uygulandı?|1948|1923|1960|1980|İlk uygulama 1948’dedir.
 10|6|Tarih|Türkiye’de ilk performans değerlemesi nerede uygulandı?|Karabük Demir Çelik fabrikalarında|Sümerbank’ta|DDY’de|Bir özel bankada|İlk uygulama Karabük Demir Çelik’tedir.
 10|6|Tarih|Türkiye’de özel sektör kuruluşlarında performans değerleme hangi yıldan itibaren uygulandı?|1960|1948|1923|1990|1960’tan itibaren özel sektörde uygulandı.

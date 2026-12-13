@@ -111,18 +111,18 @@ export const unit = {
 };
 
 export const rows = `
-14|3|Giriş|İş kazaları ve meslek hastalıkları sonucu ne kaybedilir?|Zor yetişen, nitelikli insanlar|Sadece makineler|Sadece binalar|Hiçbir şey|Nitelikli insanlar kaybedilir.
+14|3|Giriş|İş kazaları ve meslek hastalıkları sonucu ne kaybedilir?|Zor yetişen, nitelikli insanlar|Yalnız çalışanın kullandığı araç ve gereçler|Yalnız işletmenin kısa vadeli pazar payı|Yalnız stoklar ve malzeme kayıtları|Nitelikli insanlar kaybedilir.|Yalnız üretim işinin bir vardiyası
 14|3|Giriş|İşgören sağlığı ve güvenliği kimin en önemli sorumluluk alanlarındandır?|İnsan kaynakları yönetiminin|Muhasebenin|Pazarlamanın|Halkla ilişkilerin|Bu İKY’nin sorumluluğudur.
 14|4|Giriş|Aşağıdakilerden hangisi iş sağlığı ve güvenliğinin amaçlarındandır?|Çalışanları uygun işlere yerleştirmek|Ücretleri düşürmek|Mesaiyi uzatmak|Denetimi kaldırmak|Uygun işe yerleştirme bir amaçtır.
-14|6|Tanım|İş sağlığı neyi amaçlar?|İşi insana, insanı işe adapte etmeyi|Sadece üretimi artırmayı|Sadece kâr etmeyi|Sadece cezalandırmayı|İş sağlığı uyumu amaçlar.
-14|6|Tanım|İş sağlığı kavramı bugün neyi kapsar?|Fiziksel ve ruhsal sağlığı|Sadece fiziksel sağlığı|Sadece ruhsal sağlığı|Sadece ücreti|İş sağlığı ikisini birlikte kapsar.
+14|6|Tanım|İş sağlığı neyi amaçlar?|İşi insana, insanı işe adapte etmeyi|Çalışanı sağlık durumuna bakılmaksızın mevcut işe uydurmayı|İşin tasarımını sağlık koşullarından ayrı tutup yalnız verimi artırmayı|İş ve çalışma ortamını değiştirmeden yalnız istirahat süresini uzatmayı|İş sağlığı uyumu amaçlar.|Yalnız işin ekonomik amacını çalışanın görevine göre belirlemeyi
+14|6|Tanım|İş sağlığı kavramı bugün neyi kapsar?|Fiziksel ve ruhsal sağlığı|Yalnız bedensel sağlık ve iş güvenliği eğitimi|Yalnız ruhsal sağlık ve kariyer danışmanlığı|Yalnız fiziksel risk takibi ve ücret planlaması|İş sağlığı ikisini birlikte kapsar.|Yalnız mesleki beceri ve işe etkinlik ölçümü
 14|7|Tanım|Güvenlik hangi sağlığın korunmasıyla ilgilidir?|Fiziksel sağlık|Ruhsal sağlık|Ekonomik sağlık|Toplumsal sağlık|Güvenlik fiziksel sağlıkla ilgilidir.
 14|7|Tanım|İşyerlerini tehlikelerden uzaklaştıran sistemli çalışmalara ne denir?|İş güvenliği|İş analizi|İş zenginleştirme|İş rotasyonu|Bu iş güvenliğidir.
 14|8|Önem|İş kazalarından en çok kim etkilenir?|Risklerle karşılaşan işgörenler|Müşteriler|Rakipler|Tedarikçiler|En çok işgörenler etkilenir.
 14|9|Önem|Sakat kalan işgören kendini nasıl hisseder?|Ailesine ve topluma yük olarak|Daha güçlü|Daha zengin|Mutlu|Kendini yük gibi hisseder.
 14|10|Önem|Güvenli ve sağlıklı çalışma ortamı yaratmak nasıl bir işletmenin önceliği olmalıdır?|Sosyal sorumluluğa sahip|Sadece kâr odaklı|Küçük|Yabancı|Sosyal sorumlu işletmenin önceliğidir.
 14|13|Meslek|Meslek hastalığı hangi kanunun 11. maddesinde tanımlanır?|506 sayılı Sosyal Sigortalar Kanunu|4857 sayılı İş Yasası|6331 sayılı kanun|2821 sayılı kanun|Tanım 506 sayılı kanundadır.
-14|14|Meslek|Zararlı maddeler varsa meslek hastalıkları kimleri etkiler?|Tüm çalışanları|Sadece yöneticileri|Sadece yeni gelenleri|Hiç kimseyi|Meslek hastalığı tüm çalışanları etkiler.
+14|14|Meslek|Zararlı maddeler varsa meslek hastalıkları kimleri etkiler?|Tüm çalışanları|Yalnızca üretim hattını yönetenleri|Sadece işe yeni başlamış ve deneyimsiz çalışanları|Sadece yönetim kademesindeki personeli|Meslek hastalığı tüm çalışanları etkiler.|Yalnızca dışarıdan gelen ziyaretçileri
 14|14|Meslek|AB’de tehlikeli maddelerden etkilenen işçi oranı yaklaşık nedir?|Dörtte bir|Yarısı|Tamamı|Onda bir|Yaklaşık dörtte biri etkilenir.
 14|15|Neden|Meslek hastalıklarının nedenleri kaç grupta incelenir?|Dört|İki|Üç|Beş|Dört grupta incelenir.
 14|15|Neden|Endüstride meslek hastalığına en fazla neden olan etkenler hangileridir?|Kimyasal etkenler|Fiziksel etkenler|Biyolojik etkenler|Sosyo-psikolojik etkenler|En fazla kimyasal etkenler neden olur.
@@ -147,9 +147,9 @@ export const rows = `
 14|27|Kaza|İş kazalarının yaklaşık yüzde kaçı güvensiz hareketlerden kaynaklanır?|%80|%20|%50|%57|Yaklaşık %80’i güvensiz hareketlerdendir.
 14|28|Kaza|İş kazalarının yaklaşık yüzde kaçı güvensiz şartlardan kaynaklanır?|%20|%80|%50|%5|Yaklaşık %20’si güvensiz şartlardandır.
 14|28|Kaza|Makinelerin bakımsızlığı hangi kaza nedenidir?|Güvensiz şartlar|Güvensiz hareketler|Kalıtım|Stres|Bu güvensiz şarttır.
-14|29|Önleme|Türkiye’de iş kazalarıyla ilgili hangi inanç hâlâ vardır?|Kader ve alın yazısı olduğu|Hiç olmadığı|Devletin suçu olduğu|Sadece yabancılarda olduğu|Kader inancı hâlâ vardır.
+14|29|Önleme|Türkiye’de iş kazalarıyla ilgili hangi inanç hâlâ vardır?|Kader ve alın yazısı olduğu|Yalnız eğitim eksikliğinin sonucu olduğu|Sadece üretim hedefleri nedeniyle ortaya çıktığı|Ancak işyerinin eski oluşundan kaynaklandığı|Kader inancı hâlâ vardır.|Çalışma şartlarından bağımsız yalnız yaşa bağlı olduğu
 14|29|Önleme|2002’de Metal iş kolunda kazaların yüzde kaçı kurallara uymamaktan kaynaklandı?|%57|%80|%20|%99|Bu oran %57’dir.
-14|30|Önleme|İş kazalarını önlemek kimin sorumluluğudur?|Hem işgörenin hem yönetimin|Sadece işgörenin|Sadece yönetimin|Sadece devletin|İki tarafın da sorumluluğudur.
+14|30|Önleme|İş kazalarını önlemek kimin sorumluluğudur?|Hem işgörenin hem yönetimin|Yalnız işgörenin, yönetimden bağımsız|Yalnız yönetimin, işgöreni sürece katmadan|Yalnız işyeri dışındaki kamu denetçilerinin|İki tarafın da sorumluluğudur.|Yalnız çalışan temsilcisinin, yönetim ve çalışanlardan bağımsız
 14|30|Önleme|İSG kurallarına uymayı bir yaşam biçimi olarak kabul etmeye ne denir?|İSG kültürü|İş rotasyonu|Performans değerlendirme|Ücret yönetimi|Bu İSG kültürüdür.
 14|31|Program|Sağlık ve güvenlik programlarının temel amacı nedir?|Sorunları ortaya çıkmadan önlemek|Sorun çıktıktan sonra ceza vermek|Ücret belirlemek|Reklam yapmak|Amaç önlemektir.
 14|31|Program|İSG Yönetim Sistemi hangi yaklaşım çerçevesinde çalışır?|Sürekli iyileştirme|Tek seferlik çözüm|Cezalandırma|Bekle gör|Sürekli iyileştirme yaklaşımıdır.
@@ -163,5 +163,5 @@ export const rows = `
 14|38|Yasa|Anayasa’nın hangi maddesi sağlıklı çevrede yaşama hakkını belirtir?|56|50|18|61|Bu 56. maddedir.
 14|39|Yasa|Türkiye’de müstakil İSG kanunu hangi yıl çıkarıldı?|2012|1930|2003|1983|Müstakil kanun 2012’de çıktı.
 14|39|Yasa|Müstakil İş Sağlığı ve Güvenliği Kanunu’nun sayısı nedir?|6331|4857|506|1593|Kanun 6331 sayılıdır.
-14|39|Yasa|6331 sayılı kanun kimlere uygulanır?|Çırak ve stajyerler dahil tüm çalışanlara|Sadece memurlara|Sadece madencilere|Sadece yöneticilere|Kanun tüm çalışanlara uygulanır.
+14|39|Yasa|6331 sayılı kanun kimlere uygulanır?|Çırak ve stajyerler dahil tüm çalışanlara|Sadece iş sözleşmesi olan yetişkinlere; stajyerler dışında|Yalnız kamu personeline ve kamudaki stajyerlere|Yalnız özel sektördeki tam zamanlı işçilere|Kanun tüm çalışanlara uygulanır.|Yalnız ağır ve tehlikeli işlerdeki kadrolu çalışanlara
 `;

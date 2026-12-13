@@ -102,7 +102,7 @@ export const rows = `
 13|3|Tanım|İkna sade bir tanımla nedir?|Hedefte olumlu tutum oluşturma ya da tutumu değiştirme çabası|Bilgiyi gizleme|Zorla yaptırma|Sessiz kalma|İkna tutum oluşturma ya da değiştirme çabasıdır.
 13|3|Aristo|İknaya ilişkin ilk önemli çalışma hangisidir?|Aristo’nun Rhetoric’i|Platon’un Devlet’i|Marx’ın Kapital’i|Weber’in Ekonomi ve Toplum’u|İlk önemli çalışma Rhetoric’tir.
 13|3|Aristo|Aristo iknada hangisinin etkisinden söz etmiştir?|Konuşmacının kişiliğinin|Hava durumunun|Kâğıt kalitesinin|Fiyatın|Aristo konuşmacının kişiliğinden söz etti.
-13|3|Tutum|İkna girişimi nereye yönelik olabilir?|Bilince ya da bilinçaltına|Sadece bilince|Sadece bedene|Sadece yazıya|İkna bilince ya da bilinçaltına yönelebilir.
+13|3|Tutum|İkna girişimi nereye yönelik olabilir?|Bilince ya da bilinçaltına|Yalnız bilinçli değerlendirmeye|Yalnız bilinçaltındaki süreçlere|Sadece fiziksel tepkiye; düşünceye değil|İkna bilince ya da bilinçaltına yönelebilir.|Yalnız önceki davranışın kaydına; tutuma değil
 13|3|Tutum|Bireyin bir objeyle ilgili düşünce, duygu ve davranışlarındaki eğilime ne denir?|Tutum|Güdü|Algı|Rol|Bu tutumdur.
 13|3|Tutum|Aşağıdakilerden hangisi tutumun bileşenlerinden biridir?|Bilişsel bileşen|Ekonomik bileşen|Coğrafi bileşen|Teknik bileşen|Tutumun bilişsel bileşeni vardır.
 13|3|Tutum|Çelişkiler kullanılırken neye dikkat edilmelidir?|Dinleyicinin önyargılarını tetiklememeye|Daha yüksek sesle konuşmaya|Daha çok rakam kullanmaya|Hızlı konuşmaya|Önyargıları tetiklememek gerekir.
@@ -130,5 +130,5 @@ export const rows = `
 13|4|Otorite|Araştırmalara göre üstlerden gelen emirler nasıl karşılanır?|Neredeyse tamamı sorgulanmadan kabul edilir|Hepsi reddedilir|Yarısı kabul edilir|Hiç dikkate alınmaz|Emirler neredeyse sorgusuz kabul edilir.
 13|4|Zor|Ürün ve hizmetler azaldıkça ne olur?|Değerlenir|Değersizleşir|Unutulur|Ucuzlar|Az olan değerlenir.
 13|4|Zor|Promosyonların süreyle sınırlanması hangi ikna davranışıdır?|Zor bulunma|Otorite|Karşılık verme|Toplumsal onay|Bu zor bulunmadır.
-13|5|Zor|Az bulunurluk sadece ürüne mi bağlıdır?|Hayır, kişiye özel bilgi de az bulunur olabilir|Evet, sadece ürüne bağlıdır|Sadece fiyata bağlıdır|Sadece reklama bağlıdır|Kişiye özel bilgi de az bulunur sayılır.
+13|5|Zor|Az bulunurluk sadece ürüne mi bağlıdır?|Hayır, kişiye özel bilgi de az bulunur olabilir|Evet, ancak ürün fiyatı sonradan artmış olmalıdır|Evet, yalnızca stok sayısı ile sınırlıdır|Hayır, ancak her erişilebilir bilgiye az bulunur denir|Kişiye özel bilgi de az bulunur sayılır.|Hayır, sadece bedeli olan bilgiler az bulunur sayılır
 `;

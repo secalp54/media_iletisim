@@ -129,5 +129,5 @@ export const rows = `
 11|5|Anlam kötüleşmesi|“Canavar” kelimesi hangi dilden alıntıdır?|Farsça|Arapça|Moğolca|Fransızca|Canavar Farsçadan alıntılanmıştır.
 11|5|Anlam kötüleşmesi|“Canavar” kelimesi önceleri hangi anlamda kullanılıyordu?|Canlı, hayvan|Korkunç yaratık|Kahraman|Kötü insan|Önceleri Farsçadaki gibi canlı, hayvan anlamındaydı.
 11|5|Anlam kötüleşmesi|“Canavar” kelimesi hangi anlam değişmesine örnektir?|Anlam kötüleşmesi|Anlam iyileşmesi|Örnekseme|Geçişme|Bugünkü anlamını kazanırken anlam kötüleşmesine sahne olmuştur.
-11|5|Sonuç|Ünitenin sonucuna göre kelimelerdeki değişim hangi alanlarda gerçekleşebilir?|Morfolojik, fonolojik ya da anlamla ilgili|Yalnızca yazımla ilgili|Yalnızca alfabeyle ilgili|Sadece noktalama ile ilgili|Değişim morfolojik, fonolojik ya da anlamla ilişkili olabilir.
+11|5|Sonuç|Ünitenin sonucuna göre kelimelerdeki değişim hangi alanlarda gerçekleşebilir?|Morfolojik, fonolojik ya da anlamla ilgili|Yazım, alfabe ve noktalama|Noktalama, satır düzeni ve vurgu|Söz dizimi, paragraf yapısı ve yazım|Değişim morfolojik, fonolojik ya da anlamla ilişkili olabilir.|Alfabe, heceleme ve el yazısı
 `;

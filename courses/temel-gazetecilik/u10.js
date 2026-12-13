@@ -97,7 +97,7 @@ export const unit = {
 export const rows = `
 10|3|Değer|Haber değerinin İngilizce karşılığı nedir?|News values|News beats|Breaking news|Hard news|Haber değerlerine news values denir.
 10|3|Değer|Batı’daki yaygın anlayışa göre hangisi haberdir?|Bir adamın köpeği ısırması|Bir köpeğin adamı ısırması|Güneşin doğması|Trafiğin akması|Adam köpeği ısırırsa haberdir.
-10|3|Değer|Batı anlayışına göre haber için ne söylenir?|Tanımlanamaz ama sezilebilir|Kolayca tanımlanır|Hiç sezilmez|Sadece ölçülür|Haber tanımlanamaz ama sezilebilir.
+10|3|Değer|Batı anlayışına göre haber için ne söylenir?|Tanımlanamaz ama sezilebilir|Bir tek ölçütle kesin biçimde tanımlanır|Teknik kurala göre ölçülür, sezgiye gerek yoktur|Tanımı yapılır ancak hiçbir durumda sezilemez|Haber tanımlanamaz ama sezilebilir.|Hem tanımlaması hem sezilmesi olanaksızdır
 10|3|Değer|Aşağıdakilerden hangisi haber sezgisiyle ilgili bir kavramdır?|Haber kokusu|Haber pazarı|Haber bütçesi|Haber binası|Haber kokusu alma yaygın bir kavramdır.
 10|3|Değer|Haber değeri nedir?|Kitle iletişim yetkililerinin kullandığı profesyonel kodlar|Habercinin kişisel yakıştırması|Gazetenin fiyatı|Reklam geliri|Haber değeri profesyonel kodlardır.
 10|3|Değer|Haber değerleri kaç ana kümede toplanır?|Beş|Üç|Dört|Yedi|Haber değerleri beş ana kümede toplanır.
@@ -113,7 +113,7 @@ export const rows = `
 10|4|Zaman|Gazeteler için zamanlılığın hangi bileşkesi ön plandadır?|Geçerlilik|Anilik|Yenilik|Yakınlık|Gazetelerde geçerlilik öndedir.
 10|4|Zaman|Gazetelerde geçerliliğin ön plana çıkmasının nedeni nedir?|Gazetenin hazırlanmasının uzun zaman alması|Gazetenin ucuz olması|Gazetenin renkli olması|Gazetenin az okunması|Gazete hazırlamak uzun zaman alır.
 10|4|Yakınlık|“Nerede” sorusu hangi haber değerine işaret eder?|Yakınlık|Zamanlılık|Sonuç|Önemlilik|Nerede sorusu yakınlığa işaret eder.
-10|4|Yakınlık|İzleyiciler birinci derecede neye ilgi duyar?|Aşina oldukları yerlere ve adlara|Hiç bilmedikleri yerlere|Sadece yabancı ülkelere|Sadece rakamlara|İzleyiciler aşina oldukları yerlere ilgi duyar.
+10|4|Yakınlık|İzleyiciler birinci derecede neye ilgi duyar?|Aşina oldukları yerlere ve adlara|Konuşma dilinden uzak resmî kurum kataloglarına|Hayatlarıyla ilgisi olmayan anonim olaylara|Yalnız uluslararası ajansların tanıttığı yabancı adlara|İzleyiciler aşina oldukları yerlere ilgi duyar.|Yer ve kişi bilgisi verilmeden aktarılan soyut verilere
 10|5|Yakınlık|Yerel medya ulusal haberlere nasıl yaklaşır?|Yerel bir açıdan|Hiç yer vermeyerek|Uluslararası bir açıdan|Sadece başlık atarak|Yerel medya ulusal haberlere yerel açıdan yaklaşır.
 10|5|Sonuç|Haberi haber yapan asıl öğe nedir?|Sonuç|Yakınlık|Zamanlılık|Fotoğraf|Haberi haber yapan asıl öğe sonuçtur.
 10|5|Sonuç|Sonuç ilkesini hangi soru verir?|Ne|Nerede|Ne zaman|Kim|Ne sorusu sonuç ilkesini verir.

@@ -125,7 +125,7 @@ export const rows = `
 9|4|Eğitim|Gazetecilik bir yönüyle ne sayılmaktadır?|Kamu görevi|Hobi|Ticari sır|Askerî görev|Gazetecilik kamu görevi sayılır.
 9|4|Eğitim|Gazetecilik kişilere neyi öğretmeye yoğunlaşmalıdır?|Düşünmeyi ve akılcı davranmayı|Ezberlemeyi|Tüketmeyi|Taklit etmeyi|Gazetecilik düşünmeyi ve akılcı davranmayı öğretmelidir.
 9|4|Gazeteci|Gazeteci için her şeyden önce gerekli olan nedir?|Geniş ve derin bir kültür|Pahalı bir kamera|Çok takipçi|Yüksek ses|Gazeteci için geniş ve derin bir kültür gereklidir.
-9|4|Gazeteci|Bugünün gazetecisi bilgi toplayıcı olmanın yanında ne olmalıdır?|Filtre edici ve yorumlayıcı|Sadece daktilocu|Sadece fotoğrafçı|Sadece satıcı|Gazeteci filtre edici ve yorumlayıcı olmalıdır.
+9|4|Gazeteci|Bugünün gazetecisi bilgi toplayıcı olmanın yanında ne olmalıdır?|Filtre edici ve yorumlayıcı|En hızlı gelen bilgiyi olduğu gibi çoğaltan|Yayın çizelgesini hazırlayıp içeriğe karışmayan|Arşiv verisini incelemeden depolayan|Gazeteci filtre edici ve yorumlayıcı olmalıdır.|Yalnızca olayın görsel malzemesini seçen
 9|4|Gazeteci|Düzenli kitap okuma oranı yüzde 14 olan ülke hangisidir?|Japonya|ABD|İngiltere|Fransa|Japonya’da oran %14’tür.
 9|4|Gazeteci|ABD’de düzenli kitap okuma oranı yüzde kaçtır?|%12|%14|%11|%5|ABD’de oran %12’dir.
 9|4|Gazeteci|Türkiye’de düzenli kitap okuma oranı ne kadardır?|On binde bir civarı|Yüzde 14|Yüzde 11|Yüzde 50|Türkiye’de oran on binde bir civarındadır.

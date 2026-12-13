@@ -151,7 +151,7 @@ export const rows = `
 9|21|Bireysel|“Ben nasıl bir insanım?” sorusu hangi aşamada sorulur?|Kendini tanıma ve değerleme|Bir öneriyi seçme|İş önerileri alma|İşlerin iyi gitmesi|Bu soru kendini tanıma aşamasında sorulur.
 9|24|Bireysel|İş önerisi hemen gelmediğinde ne yapılmamalıdır?|Kötümserliğe kapılmak|Bilinçli davranmak|Bilinçli tercih yapmak|Beklemek|Kötümserliğe kapılmamak gerekir.
 9|25|Örgütsel|Firma içindeki bireyler için kariyer yolları ve faaliyetleri oluşturma sürecine ne denir?|Örgütsel kariyer planlaması|Bireysel kariyer planlaması|Seçim|Disiplin|Bu örgütsel kariyer planlamasıdır.
-9|26|Örgütsel|Firma kariyer planlamasını kimler için yapmalıdır?|Tüm çalışanlar için|Sadece yöneticiler için|Sadece yeni gelenler için|Sadece emekliler için|Firma tüm çalışanlar için plan yapmalıdır.
+9|26|Örgütsel|Firma kariyer planlamasını kimler için yapmalıdır?|Tüm çalışanlar için|Yalnızca yönetim kadrosu için|Yalnızca işe yeni giren çalışanlar için|Yalnızca terfi listesine alınmış çalışanlar için|Firma tüm çalışanlar için plan yapmalıdır.|Yalnızca emekliliği yaklaşan çalışanlar için
 9|27|Örgütsel|Etkili kariyer yönetiminde kilit rolü kim oynar?|İK yöneticileri|Muhasebe|Güvenlik|Rakip firmalar|İK yöneticileri kilit rol oynar.
 9|28|Yöntem|İş duyurularının yaygın kullanımı neyi gösterir?|Örgütün iç terfiyi tercih ettiğini|Örgütün dışarıdan yönetici aldığını|Örgütün küçüldüğünü|Örgütün kapanacağını|İş duyuruları iç terfi tercihini gösterir.
 9|29|Yöntem|Avrupa’da yönetsel yeteneği geliştirmek için en çok kullanılan biçimsel program hangisidir?|MBA|Çıraklık|Staj|Lise eğitimi|MBA en çok kullanılan programlardandır.

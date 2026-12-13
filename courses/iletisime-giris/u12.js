@@ -116,12 +116,12 @@ export const rows = `
 12|3|Pasif|Aynı ortamdaki insanların iletişim kurmamasının imkânsız olduğunu söyleyen kimdir?|Cüceloğlu|Dökmen|Gürdal|Özer|Bu görüş Cüceloğlu’na aittir.
 12|3|Varoluş|Sabah herkesin kendi derdini sorduğu evdeki çatışma hangisidir?|Varoluş çatışması|Tümden reddetme|Yoğunluk çatışması|Aktif çatışma|Bu varoluş çatışmasıdır.
 12|3|Red|“Polis her zaman haklıdır” sözü hangi çatışmaya örnektir?|Tümden reddetme|Kısmi algılama|Pasif çatışma|Varoluş çatışması|Bu tümden reddetmeye örnektir.
-12|3|Red|Tümden reddetmede gerçeği görmeyi ne engeller?|İnanç, fanatizm ve sempati|Bilgi|Merak|Dinleme|İnanç ve fanatizm gerçeği görmeyi engeller.
+12|3|Red|Tümden reddetmede gerçeği görmeyi ne engeller?|İnanç, fanatizm ve sempati|Önceki kanaatleri sorgulama, dikkat ve esnek düşünme|Karşılıklı bilgi toplama, gözlem ve geri bildirim|Dışarıdan kanıt arama, değerlendirme ve tartışma|İnanç ve fanatizm gerçeği görmeyi engeller.|Dinleme, farklı yorumları karşılaştırma ve doğrulama
 12|3|Önyargı|“Ateş olmayan yerden duman çıkmaz” düşüncesi hangi çatışmaya örnektir?|Önyargılı çatışma|Yoğunluk çatışması|Alıkoyma çatışması|Pasif çatışma|Bu önyargılı çatışmadır.
 12|4|Yoğunluk|Ortaklar arasındaki küçük bir tersliğin ortaklığı bitirmesi hangi çatışmadır?|Yoğunluk çatışması|Varoluş çatışması|Aktif çatışma|Kısmi algılama|Bu yoğunluk çatışmasıdır.
 12|4|Kısmi|Mesaj tam anlaşılmayınca alıcının kendi anlamını yüklemesiyle oluşan çatışma hangisidir?|Kısmi algılama çatışması|Alıkoyma çatışması|Pasif çatışma|Yoğunluk çatışması|Bu kısmi algılama çatışmasıdır.
 12|4|Alıkoyma|Kulaktan kulağa oyunu hangi çatışmaya örnektir?|Alıkoyma çatışması|Varoluş çatışması|Önyargılı çatışma|Aktif çatışma|Bu alıkoyma çatışmasıdır.
-12|4|Alıkoyma|Alıkoyma çatışması işletmelerde ne zaman yaşanır?|Astın mesajı aracılarla üste giderken|Yönetici tatildeyken|Toplantı yokken|Maaş günü|Mesaj aracılardan geçerken değişir.
+12|4|Alıkoyma|Alıkoyma çatışması işletmelerde ne zaman yaşanır?|Astın mesajı aracılarla üste giderken|Üst yöneticinin astlara mesajı doğrudan ve aracısız aktarması sırasında|İki astın aynı anda birbiriyle yüz yüze konuşması sırasında|Gönderilen ve alınan iletilerin açıkça birbirini doğrulaması sırasında|Mesaj aracılardan geçerken değişir.|Astın üstüyle görüşüp mesajın aynen alındığını teyit etmesi sırasında
 12|4|Neden|Aşağıdakilerden hangisi kişilerarası çatışma nedenlerinden biridir?|Biliş|Hava durumu|Boy uzunluğu|Göz rengi|Biliş çatışma nedenlerindendir.
 12|4|Biliş|Uyarıcıların algılanması, depolanması ve kullanılması sürecine ne denir?|Biliş|Duygu|İhtiyaç|Rol|Bu biliştir.
 12|4|Biliş|Duygu, düşünce ve davranışı etkileyen iki düşünce şekli hangileridir?|Gerçekçi ve kalıplaşmış|Olumlu ve olumsuz|Eski ve yeni|Kısa ve uzun|İki düşünce şekli gerçekçi ve kalıplaşmıştır.

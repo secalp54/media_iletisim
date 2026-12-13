@@ -116,15 +116,15 @@ export const unit = {
 };
 
 export const rows = `
-1|3|Tanım|İletişimin en kısa tanımı aşağıdakilerden hangisidir?|Kaynaktan hedefe mesaj aktarımı sürecidir|Sadece yazışma yapmaktır|Yalnızca televizyon izlemektir|Bir makinenin çalışmasıdır|Ünitede iletişim, kaynaktan hedefe mesaj aktarımı süreci olarak tanımlanır.
+1|3|Tanım|İletişimin en kısa tanımı aşağıdakilerden hangisidir?|Kaynaktan hedefe mesaj aktarımı sürecidir|Bilginin hedef olmaksızın kaynağında saklanması sürecidir|Alıcının mesaj üretmeden fiziksel kanalı değiştirmesidir|Göndericinin iletiyi hiçbir aracıyla hedefe ulaştırmamasıdır|Ünitede iletişim, kaynaktan hedefe mesaj aktarımı süreci olarak tanımlanır.|İletinin gönderici ve alıcıdan bağımsız depolanmasıdır
 1|3|Tanım|Ünitedeki tanıma göre iletişim iki birim arasında neyin alışverişidir?|Bilgi, duygu ve düşüncenin|Paranın|Malların|Toprağın|İletişim iki birim arasındaki bilgi, duygu ve düşünce alışverişidir.
 1|3|Süreç|İletişim sürecinin üç temel parçası hangileridir?|Kaynak, ileti, alıcı|Kalem, kâğıt, masa|Soru, cevap, not|Ses, ışık, renk|Ünitede süreç “Kaynak - İleti - Alıcı” olarak gösterilir.
 1|3|Davranış|Aşağıdakilerden hangisi ünitede insanın mesaj ilettiği davranışlar arasında sayılır?|Susması|Uyuması|Doğması|Büyümesi|İnsanın konuşması, susması, duruşu ve oturma biçimi kendini ifade etmesidir.
-1|3|Davranış|Ünitede iletişim için hangi yargı doğrudur?|Yalnızca sözel bir süreç değildir|Sadece konuşmayla olur|Sadece yazıyla olur|Sadece kurumlarda olur|İletişim yalnızca sözel değildir, insanın ilişki kurduğu her yerde yaşanır.
+1|3|Davranış|Ünitede iletişim için hangi yargı doğrudur?|Yalnızca sözel bir süreç değildir|İletinin oluşması için mutlaka konuşma gerekir|Sözsüz işaretler yalnızca konuşmadan sonra iletişim sayılır|İletişim sadece resmî yazılı mesajlarla kurulabilir|İletişim yalnızca sözel değildir, insanın ilişki kurduğu her yerde yaşanır.|İletişim yalnızca düzenli bir kurum içinde gerçekleşebilir
 1|3|Köken|İletişim kelimesi hangi kelimeden türetilmiştir?|Communis|Logos|Socius|Media|İletişim “communis” kelimesinden türetilmiştir.
 1|3|Köken|“Commun” kelimesi ne anlama gelir?|Ortak|Uzak|Hızlı|Yazılı|Commun ortak anlamına gelir.
 1|3|Köken|İletişim kurulabilmesi için ne gerekir?|Ortak anlamlı semboller ve kavramlar|Aynı yaşta olmak|Aynı şehirde yaşamak|Pahalı araçlar|Commun ortak demektir, bu yüzden ortak anlamlı semboller gerekir.
-1|3|Tanım|İletişim için ünitede hangisi söylenir?|Yüzlerce tanımı vardır, net tanım yapmak zordur|Tek bir tanımı vardır|Hiç tanımı yoktur|Sadece hukukta tanımlanır|Kaynaklar tarandığında iletişimin yüzlerce tanımı olduğu görülür.
+1|3|Tanım|İletişim için ünitede hangisi söylenir?|Yüzlerce tanımı vardır, net tanım yapmak zordur|Tek bir evrensel tanım vardır, bağlam tanımı değiştirmez|Yalnız sözlü aktarımı ele alan bir tanım yerleşmiştir|Ortak tanım yalnız yazılı iletilere dayanır|Kaynaklar tarandığında iletişimin yüzlerce tanımı olduğu görülür.|İletişimi tanımlamak için alıcının anlamı dikkate alınmaz
 1|3|Tanım|Ünitede iletim yolları hangi üçü olarak sayılır?|Sözlü, yazılı ve sözsüz|Hızlı, yavaş ve orta|Resmî, gizli ve açık|Kısa, uzun ve orta|Duygu ve düşünceler sözlü, yazılı ve sözsüz olarak iletilir.
 1|3|Amaç|İletişimde asıl amaç nedir?|Anlaşılır mesajlarla alıcının tutum ve davranışını değiştirmek|Mesajı uzatmak|Alıcıyı yormak|Sadece ses çıkarmak|Asıl amaç, anlaşılır mesajlarla alıcıların tutum ve davranışlarında değişiklik yapmaktır.
 1|3|Amaç|Etkin iletişim ne zaman gerçekleşir?|Kaynağın istediği davranışı alıcı gösterdiğinde|Mesaj çok uzun olduğunda|Alıcı cevap vermediğinde|Kaynak sustuğunda|Kaynağın istediği davranış alıcı tarafından gösterilirse etkin iletişim olur.

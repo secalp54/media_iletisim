@@ -186,7 +186,7 @@ export const rows = `
 4|6|Frankfurt|Eleştirel teoriye 1980’lerde katkı veren düşünür kimdir?|Jürgen Habermas|Antonio Gramsci|Talcott Parsons|Herbert Blumer|Habermas’ın katkılarıyla eleştirel teori 1980’lerde yeni bir alan buldu.
 4|6|Frankfurt|Eleştirel teorinin kapitalizmde kültürü kitlesel eğlenceye indirgeyen yapıya verdiği ad nedir?|Kültür endüstrisi|Hegemonya|Anlamlı öteki|Disfonksiyon|Eleştirel teori kültür endüstrisini eleştirir.
 4|6|Çatışma|Çatışmacı sosyologlar toplumsal dünyayı nasıl görür?|Sürekli bir mücadele alanı|Kusursuz bir uyum|Biyolojik bir organizma|Sembollerden oluşan bir oyun|Çatışmacılar toplumu sürekli bir mücadele alanı olarak görür.
-4|6|Çatışma|Çatışmacı teoriye göre çatışmalar şiddet gerektirir mi?|Hayır, gerektirmez|Evet, her zaman|Sadece savaşta|Sadece ailede|Çatışmalar şiddet gerektirmez.
+4|6|Çatışma|Çatışmacı teoriye göre çatışmalar şiddet gerektirir mi?|Hayır, gerektirmez|Evet, ancak bütün taraflar birbirine denkse|Evet, ancak toplumda yazılı hukuk varsa|Evet, çatışma şiddet ortaya çıkmadıkça toplumsal sayılamaz|Çatışmalar şiddet gerektirmez.|Hayır, ama yalnızca tek bir kişi söz konusuysa
 4|7|Çatışma|Çatışmacı teorilerin çoğuna göre çatışma nasıldır?|Kaçınılmaz ve süreklidir|Kısa süre sonra biter|Hiç yoktur|Sadece ekonomiktir|Çoğu çatışmacıya göre çatışma kaçınılmaz ve süreklidir.
 4|7|Dahrendorf|Dahrendorf’a göre çatışmanın yeni kaynağı nedir?|Güç, yani otorite|Mülkiyet|Din|İklim|Dahrendorf’a göre çatışmanın kaynağı mülkiyetten güce kaymıştır.
 4|7|Sembolik|Sembolik etkileşimciliğin kurucusu kim kabul edilir?|George Herbert Mead|Herbert Spencer|Talcott Parsons|Louis Althusser|Kurucu olarak George Herbert Mead kabul edilir.
@@ -202,6 +202,6 @@ export const rows = `
 4|9|Feminizm|Comte’un Pozitif Felsefe Dersleri’ni İngilizceye çeviren öncü kadın sosyolog kimdir?|Harriet Martineau|Charlotte Perkins Gilman|Simone de Beauvoir|Virginia Woolf|Bu çeviriyi Harriet Martineau yapmıştır.
 4|9|Feminizm|Kadın ve Ekonomi adlı eseriyle Marksist-feminist yaklaşımın öncüsü sayılan kimdir?|Charlotte Perkins Gilman|Harriet Martineau|Rosa Luxemburg|Hannah Arendt|Bu eser Charlotte Perkins Gilman’a aittir.
 4|9|Postmodern|Postmodernizm hangi akıma karşıt olarak gelişmiştir?|Modernizm|Feminizm|İşlevselcilik|Marxizm|Postmodernizm modernizme karşıt olarak gelişmiştir.
-4|10|Postmodern|Postmodernistlere göre araştırma sonuçları nasıl sunulmalıdır?|Tarafsız sunumu reddederler|Sadece sayılarla|Sadece istatistikle|Mutlaka tarafsız|Postmodernistler sonuçların tarafsız sunulmasını reddeder.
+4|10|Postmodern|Postmodernistlere göre araştırma sonuçları nasıl sunulmalıdır?|Tarafsız sunumu reddederler|Sadece nesnel ve yorumdan arındırılmış sonuçlar verilmeli|Araştırmacının konumunu yok sayan tek geçerli yorum kullanılmalı|Bütün bulgular tarafsız tek bir anlatıya indirgenmeli|Postmodernistler sonuçların tarafsız sunulmasını reddeder.|Yalnız nicel veri sunulup farklı yorumlar dışlanmalı
 4|10|Postmodern|Postmodernistlere göre tüm tasvirler nasıldır?|Eşit şekilde geçerlidir|Bilim insanınınki daha üstündür|Hiçbiri geçerli değildir|Sadece istatistiksel olanlar geçerlidir|Postmodernizme göre tüm tasvirler eşit şekilde geçerlidir.
 `;

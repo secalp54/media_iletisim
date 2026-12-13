@@ -123,7 +123,7 @@ export const rows = `
 12|3|Laiklik|Laikleştirme terimi kilise tarafından hangi anlamda kullanılır?|Halksallaştırma|Kutsallaştırma|Modernleşme|Kentleşme|Kilisede halksallaştırma anlamındadır.
 12|3|Laiklik|Laisizm kelimesi hangi dilde icat edildi?|Fransızca|İngilizce|Almanca|Latince|Laisizm Fransızcada icat edildi.
 12|3|Laiklik|Laiklik için yeterli kıstas nedir?|Dinin siyaset alanından tamamen çekilmesi|Sadece din ve devletin ayrılması|Resmî bir din olması|Din adamlarının yönetmesi|Din siyasetten tamamen çekilmelidir.
-12|3|Seküler|Seküler kavramının en uygun Türkçe karşılığı hangisidir?|Din etkisinden kurtulmuş|Dinsiz|Kutsal|Geleneksel|Seküler din etkisinden kurtulmuş demektir.
+12|3|Seküler|Seküler kavramının en uygun Türkçe karşılığı hangisidir?|Din etkisinden kurtulmuş|Tanrı inancını tamamen reddeden|Bir dinî geleneğe sıkı sıkıya bağlı|Yalnız ibadet için ayrılan ve kutsal sayılan|Seküler din etkisinden kurtulmuş demektir.|Yalnız geçmişteki geleneklerin belirlediği
 12|3|Seküler|Dinin yaşam alanlarından çekilip küçülme sürecine ne denir?|Sekülerleşme|Laikleştirme|Rasyonelleşme|Kentleşme|Bu sekülerleşmedir.
 12|3|Seküler|Sekülerleşme hangi toplumlarda önü alınamaz bir süreçtir?|Bilimin ortaya çıktığı toplumlarda|Tarım toplumlarında|Kabile toplumlarında|Göçebe toplumlarda|Bilimin olduğu toplumda sekülerleşme önlenemez.
 12|3|Seküler|Laiklik nasıl bir kavramdır?|Tarih dışı politik bir ilke|Tarihsel bir süreç|Dinsel bir kural|Ekonomik bir model|Laiklik tarih dışı politik bir ilkedir.
@@ -134,7 +134,7 @@ export const rows = `
 12|4|Ekonomi|Marx’ın din ve kapitalizm ilişkisinde yola çıktığı nokta nedir?|Kapitalizmin kendisi|Dinsel etik|Aile|Ahlak|Marx kapitalizmin kendisinden yola çıkar.
 12|4|Ekonomi|Marx hangi eserinde piyasa sistemini dinsel bir sistem gibi anlatır?|Kapital|Yalnız Kalabalık|Toplumsal İş Bölümü|Protestan Ahlakı|Bu eser Kapital’dir.
 12|4|Ekonomi|Marx’a göre meta üretimi için en uygun din formu hangisidir?|Hristiyanlık|İslam|Budizm|Hinduizm|Marx’a göre bu Hristiyanlıktır.
-12|4|Kurum|Dinin ekonomi ve siyasetle yakınlaşması kabaca neyle açıklanabilir?|Kapitalist dönüşümle|Göçle|İklimle|Savaşla|Bu kapitalist dönüşümle açıklanır.
+12|4|Kurum|Dinin ekonomi ve siyasetle yakınlaşması kabaca neyle açıklanabilir?|Kapitalist dönüşümle|Yalnız coğrafi nüfus hareketleriyle|Kurumların ekonomik ilişkilerden bütünüyle uzaklaşmasıyla|Dinin siyaset ve ekonomi alanlarından tamamen ayrı kalmasıyla|Bu kapitalist dönüşümle açıklanır.|Tek başına ibadet biçimlerinin aynılaşmasıyla
 12|4|Siyaset|Modern toplum hangi görüş üzerine kuruludur?|Laisist görüş|Teokratik görüş|Feodal görüş|Mutlakiyetçi görüş|Modern toplum laisist görüşe dayanır.
 12|5|Siyaset|Din ile politik egemenlik ilişkisinde merkezî olan Weber kavramı hangisidir?|Karizmatik otorite|Teodise|Anomi|Hierophany|Bu karizmatik otoritedir.
 12|5|Siyaset|Weber’e göre karizma nedir?|Herhangi bir kimsenin olağanüstü yeteneği|Bir din kurumu|Bir ekonomik sistem|Bir yasa|Karizma olağanüstü yetenektir.

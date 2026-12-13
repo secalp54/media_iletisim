@@ -102,7 +102,7 @@ export const rows = `
 12|3|Kelime|Kamuoyu kavramındaki “kamu” sözcüğü ne anlama gelir?|Grup|Kanaat|Devlet|Medya|Kamu grup anlamına gelir.
 12|3|Kelime|Kamuoyu kavramındaki “oy” sözcüğü ne anlama gelir?|Kanaat|Grup|Seçim|Sandık|Oy kanaat anlamına gelir.
 12|3|Tanım|TDK Sözlüğü’ne göre kamuoyu nedir?|Bir konuyla ilgili halkın genel düşüncesi|Gazetelerin toplamı|Hükümet kararları|Seçim sonuçları|TDK kamuoyunu halkın genel düşüncesi diye tanımlar.
-12|3|Tanım|Kamuoyu sadece çoğunluğun kanaati midir?|Hayır, çoğunluk ve azınlığın etkileşiminin ürünüdür|Evet, sadece çoğunluğundur|Sadece azınlığındır|Sadece hükümetindir|Kamuoyu çoğunluk ve azınlığın etkileşimidir.
+12|3|Tanım|Kamuoyu sadece çoğunluğun kanaati midir?|Hayır, çoğunluk ve azınlığın etkileşiminin ürünüdür|Evet, azınlık görüşleri kamuoyunu oluşturamaz|Hayır, yalnızca azınlığın ortak görüşüdür|Evet, çoğunluğun yalnız seçimlerdeki oyuna eşittir|Kamuoyu çoğunluk ve azınlığın etkileşimidir.|Hayır, yalnızca siyasi yönetimin açıkladığı tutumdur
 12|3|Tanım|Kamuoyu tanımları genel olarak kaç bölümde incelenir?|İki|Üç|Dört|Beş|Politika bilimi ve diğer sosyal bilimler olarak ikidir.
 12|3|Tanım|Politika bilimine göre kamuoyu nedir?|Devlet organlarının davranışını belirleyen norm|Bireyin kişisel duygusu|Gazete tirajı|Reklam etkisi|Politika bilimine göre kamuoyu bir normdur.
 12|3|Key|Hükümet dışı çevrelerden hükümete yönelen kanaatler tanımı kime aittir?|Key|Kapani|Montaigne|Bentham|Bu tanım Key’e aittir.
@@ -128,5 +128,5 @@ export const rows = `
 12|5|Ayna|Aşağıdakilerden hangisi kamuoyunu oluşturan dolaylı araçlardandır?|Aile|Siyasi parti|Baskı grubu|Medya|Aile dolaylı bir araçtır.
 12|5|Ayna|“Medya eşittir kamuoyu” denebilir mi?|Hayır, medya tek başına yeterli değildir|Evet, tamamen aynıdır|Sadece seçimlerde|Sadece baskıcı rejimlerde|Medya tek başına kamuoyu değildir.
 12|5|Ayna|Birinci görüşe göre medya kamuoyunun nesidir?|Aynası|Yaratıcısı|Düşmanı|Sahibi|Birinci görüşe göre medya kamuoyunun aynasıdır.
-12|5|Ayna|Baskıcı rejimlerde kamuoyu için ne söylenir?|Yaratıldığı ya da yönlendirildiği|Serbestçe oluştuğu|Hiç olmadığı|Tamamen bağımsız olduğu|Baskıcı rejimlerde kamuoyu yönlendirilir.
+12|5|Ayna|Baskıcı rejimlerde kamuoyu için ne söylenir?|Yaratıldığı ya da yönlendirildiği|Kendiliğinden ve devlet denetiminden bağımsız oluştuğu|Yalnız yerel örgütlerin serbest tartışmasıyla oluştuğu|Bağımsız basının görüşlerine tamamen bırakıldığı|Baskıcı rejimlerde kamuoyu yönlendirilir.|Siyasi müdahale olmadan seçim dönemlerinde değiştiği
 `;

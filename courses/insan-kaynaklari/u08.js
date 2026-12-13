@@ -135,7 +135,7 @@ export const unit = {
 };
 
 export const rows = `
-8|3|Giriş|Rekabette başarı neyle mümkündür?|İyi eğitilmiş bir işgücüyle|Basit işçilikle|Sadece makineyle|Sadece reklamla|Başarı iyi eğitilmiş, sürekliliği olan bir işgücüyle mümkündür.
+8|3|Giriş|Rekabette başarı neyle mümkündür?|İyi eğitilmiş bir işgücüyle|Yalnız donanımı yenileyip becerileri geliştirmemekle|Eğitimi masraf sayıp çalışan devir hızını artırmakla|Müşteriye yönelik reklamı çoğaltıp personel becerisini aynı tutmakla|Başarı iyi eğitilmiş, sürekliliği olan bir işgücüyle mümkündür.|Yalnız başlangıçta ucuz işgücü sağlayıp sonraki gelişimi izlememekle
 8|4|Giriş|Sürdürülebilir rekabet üstünlüğünün anahtarı nedir?|Nitelikli işgören|Büyük bina|Çok sayıda şube|Düşük ücret|Nitelikli işgören rekabet üstünlüğünün anahtarıdır.
 8|5|Oryantasyon|Yeni işgörenlerin işlerine, arkadaşlarına ve örgüte tanıtılma ve uyum sürecine ne denir?|İşe alıştırma|Seçim|Tedarik|Değerlendirme|Bu süreç işe alıştırmadır.
 8|6|Oryantasyon|İşe alıştırmanın ana amacı nedir?|Yeni çalışanın iş çevresini öğrenmesine yardım etmek|Çalışanı işten çıkarmak|Maaş belirlemek|Terfi vermek|Ana amaç iş çevresini öğrenmeye yardım etmektir.
@@ -172,7 +172,7 @@ export const rows = `
 8|34|İş dışında|İş dışında eğitimin dezavantajı nedir?|Öğrenilenlerin iş ortamına aktarılmasının yetersizliği|Kaza riski|Makinelere zarar|Üretimin durmaması|Temel sorun öğrenilenin işe aktarılmasıdır.
 8|35|İş dışında|Aşağıdakilerden hangisi iş dışında eğitim yöntemlerindendir?|Rol oynama|Çıraklık|Stajyerlik|İş rotasyonu|Rol oynama iş dışında eğitim yöntemidir.
 8|36|Teknik|Konunun küçük bölümlere ayrıldığı ve her bölüm öğrenilmeden geçilmediği teknik hangisidir?|Programlanmış öğretim|Web temelli eğitim|Rol oynama|Konferans|Bu, programlanmış öğretimdir.
-8|37|Teknik|Programlanmış öğretimde katılımcılar nasıl öğrenir?|Kendi öğrenme hızlarında|Herkesle aynı hızda|Sadece hocanın hızında|Hiç öğrenmez|Katılımcılar kendi hızında öğrenir.
+8|37|Teknik|Programlanmış öğretimde katılımcılar nasıl öğrenir?|Kendi öğrenme hızlarında|Eğitmen gruba devam etmeden herkesin aynı basamağı bitirmesini bekleyerek|Tek bir sınıf temposunda, tüm içeriği aynı anda işleyerek|Yalnız eğitmenin ilerleme hızına göre sıradaki adıma geçerek|Katılımcılar kendi hızında öğrenir.|Kişisel geri bildirime bakılmadan eşit süre sonunda yeni aşamaya geçerek
 8|38|Teknik|Bilgisayar temelli, etkileşimli eğitime ne denir?|Elektronik öğrenme|Görsel-işitsel eğitim|Rol oynama|Koçluk|Bu, elektronik öğrenmedir.
 8|39|Teknik|Bilgisayar temelli eğitimi görsel-işitsel eğitimle birleştiren teknik hangisidir?|Multimedya eğitim|Web temelli eğitim|Programlanmış öğretim|Konferans|Bu, multimedya eğitimdir.
 8|39|Teknik|İnternet ya da intranet aracılığıyla verilen eğitim hangisidir?|Web temelli eğitim|Sınıf eğitimi|Rol oynama|Dört safha yöntemi|Bu, web temelli eğitimdir.

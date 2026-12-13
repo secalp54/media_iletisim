@@ -212,6 +212,6 @@ export const rows = `
 5|11|Çocuk|Özdeşleşmenin iki şekilde olduğunu söyleyen sosyolog kimdir?|Parsons|Durkheim|Mills|Aries|Bu ayrım Parsons’a aittir.
 5|11|Ergen|Sosyolojik olarak yetişkinlik nasıl tanımlanır?|Kendini ekonomik açıdan idare edebilmek|18 yaşına girmek|Evlenmek|Okulu bitirmek|Yetişkinlik, kendini ekonomik açıdan idare edebilmektir.
 5|12|Sosyalizasyon|Çocukluk ve ergenlik dönemindeki sosyalizasyona ne denir?|Birincil sosyalizasyon|İkincil sosyalizasyon|Üçüncül sosyalizasyon|Moratoryum|Bu döneme birincil sosyalizasyon denir.
-5|12|Sosyalizasyon|İkincil sosyalizasyonda hangi çevreler etkilidir?|İş, evlilik ve emeklilik|Sadece aile|Sadece okul|Sadece oyun|İkincil sosyalizasyonda iş, evlilik ve emeklilik çevresi etkilidir.
+5|12|Sosyalizasyon|İkincil sosyalizasyonda hangi çevreler etkilidir?|İş, evlilik ve emeklilik|Bebeklikteki bakım çevresi, ilk oyunlar ve dil edinimi|İlk aile içi öğrenmeler, bebeklik ve temel güven duygusu|Yalnız okul öncesi oyun, ilk kelimeler ve anne-baba ilişkisi|İkincil sosyalizasyonda iş, evlilik ve emeklilik çevresi etkilidir.|Yalnız birincil aile ortamı ve doğumla gelen biyolojik özellikler
 5|12|Sosyalizasyon|Yetişkinlerin değişime direnç göstermesinin nedeni nedir?|Sosyal birikimleri|Esnek olmaları|Okula gitmeleri|Çocuk olmaları|Yetişkinlerin sosyal birikimleri değişime direnç oluşturur.
 `;

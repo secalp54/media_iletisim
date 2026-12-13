@@ -214,7 +214,7 @@ export const unit = {
 
 export const rows = `
 8|4|Kuva-yı Milliye|Kuva-yı Milliye teriminin dar anlamı nedir?|Düzenli olmayan silahlı birlikler (Milli Kuvvetler)|Milletin her türlü fedakârlığı|Düzenli ordu|Temsil Heyeti|Dar anlamda düzensiz silahlı birliklerdir.
-8|4|Kuva-yı Milliye|Kuva-yı Milliye teriminin geniş anlamı nedir?|Milletin bağımsızlığı için yapılan her türlü girişim ve fedakârlık|Sadece efelerin birlikleri|İstanbul hükümetinin ordusu|Yabancı gönüllüler|Geniş anlamda her türlü girişim ve fedakârlıktır.
+8|4|Kuva-yı Milliye|Kuva-yı Milliye teriminin geniş anlamı nedir?|Milletin bağımsızlığı için yapılan her türlü girişim ve fedakârlık|Ege’deki silahlı direniş müfrezelerinin tamamı|Düzenli orduya bağlı bölgesel askerî birlikler|TBMM’nin kurduğu sınır ve güvenlik kuvvetleri|Geniş anlamda her türlü girişim ve fedakârlıktır.|Yerel direnişin yalnız asker toplama ve eğitim çalışmaları
 8|4|Kuva-yı Milliye|Kuva-yı Milliye’nin kurulmasındaki en büyük gerekçe nedir?|Mondros’a göre ordunun terhis edilip silahların depolanması|Paris Konferansı’nın açılması|Saltanatın kaldırılması|Sevr’in imzalanması|Ordusuz millet mücadele edemezdi.
 8|4|Kuva-yı Milliye|Kuva-yı Milliye ilk kez nerede kuruldu?|Batı Anadolu|Doğu Anadolu|Trakya|Karadeniz|İzmir’in işgalinden sonra Batı Anadolu’da kuruldu.
 8|4|Kuva-yı Milliye|Kuva-yı Milliye’nin kesin kuruluşunu işaret eden yazıyı 23 Mayıs’ta kim gönderdi?|Albay Mehmet Şefik (Aker) Bey|Ali Fuat Paşa|Kazım Karabekir|Mustafa Kemal|57. Tümen Komutanı Mehmet Şefik Bey gönderdi.

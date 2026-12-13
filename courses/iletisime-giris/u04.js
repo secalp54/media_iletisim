@@ -111,7 +111,7 @@ export const rows = `
 4|3|Geri bildirim|Geri bildirimli iletişimlere ne denir?|Çift yönlü iletişim|Tek yönlü iletişim|Kitle iletişimi|Sözsüz iletişim|Geri bildirimli iletişime çift yönlü iletişim denir.
 4|3|Geri bildirim|Geri bildirim iletişim sürecinin hangi unsurudur?|Son unsuru|İlk unsuru|Orta unsuru|Gereksiz unsuru|Geri bildirim iletişim sürecinin son unsurudur.
 4|3|Geri bildirim|Geri bildirim iletişim için nasıl bir mekanizmadır?|Kontrol mekanizması|Gürültü kaynağı|Kodlama aracı|Kanal türü|Geri bildirim bir tür kontrol mekanizmasıdır.
-4|3|Geri bildirim|Geri bildirimin en kolay olduğu iletişim hangisidir?|Yüz yüze iletişim|Mektup|Gazete|Afiş|Yüz yüze iletişimde bakış ve mimikler hemen kaynağa ulaşır.
+4|3|Geri bildirim|Geri bildirimin en kolay olduğu iletişim hangisidir?|Yüz yüze iletişim|Asenkron e-posta yazışması|Kurumsal dilekçe süreci|Geri dönüş bağlantısı içeren broşür|Yüz yüze iletişimde bakış ve mimikler hemen kaynağa ulaşır.|Sonradan yanıt alınabilen yazılı anket
 4|3|Geri bildirim|Geri bildirim yapılmazsa iletişim nasıl olur?|Eksik kalır|Tam olur|Daha etkin olur|Hızlanır|Geri bildirim yapılmazsa iletişim eksik kalır.
 4|3|Türler|Bir konuşma anındaki alkışlar hangi tür geri bildirimdir?|Olumlu|Olumsuz|Etkisiz|Gecikmiş|Alkışlar mesajı destekleyen olumlu geri bildirimdir.
 4|3|Türler|Sıkıntılı bakışlar ve itirazlar hangi tür geri bildirimdir?|Olumsuz|Olumlu|Yapıcı|Etkin|Bunlar olumsuz geri bildirime örnektir.
@@ -122,7 +122,7 @@ export const rows = `
 4|3|Etkin|Etkin olmayan geri bildirim neye dayanır?|Yoruma|Veriye|Bilgiye|Gözleme|Etkin olmayan geri bildirim veri içermez, yoruma dayalıdır.
 4|3|Türler|İletişim türleri hangi üç gruba ayrılır?|Sözlü, sözsüz ve yazılı|Resmi, gayri resmi ve kitle|Yerel, ulusal ve uluslararası|Kısa, orta ve uzun|İletişim türleri sözlü, sözsüz ve yazılı olarak ayrılır.
 4|3|Sözlü|Konuşma dili olarak da adlandırılan iletişim türü hangisidir?|Sözlü iletişim|Yazılı iletişim|Sözsüz iletişim|Görsel iletişim|Sözlü iletişim konuşma dili olarak da adlandırılır.
-4|3|Sözlü|Aşağıdakilerden hangisi sözlü iletişime örnektir?|Telefon görüşmesi|Mektup|Rapor|E-posta|Telefon görüşmesi sözlü iletişimdir.
+4|3|Sözlü|Aşağıdakilerden hangisi sözlü iletişime örnektir?|Telefon görüşmesi|Elektronik posta yazışması|İmzalı yazılı tutanak|Anlatıcısız piktogram|Telefon görüşmesi sözlü iletişimdir.|Metin tabanlı anlık mesaj
 4|4|Dil ötesi|Sözlü iletişim hangi iki bölüme ayrılır?|Dil ve dil ötesi|Resmi ve gayri resmi|Yazılı ve görsel|Kısa ve uzun|Sözlü iletişim dil ve dil ötesi olarak ikiye ayrılır.
 4|4|Dil ötesi|Ses tonu, hız ve duraklamalar hangi iletişime girer?|Dil ötesi iletişim|Yazılı iletişim|Dil ile iletişim|Kitle iletişimi|Bunlar sesin niteliğiyle ilgili dil ötesi iletişimdir.
 4|4|Dil ötesi|Dil ötesi iletişimde ne önemlidir?|Nasıl söylendiği|Ne söylendiği|Kim tarafından yazıldığı|Hangi kâğıda yazıldığı|Dil ötesinde kişilerin nasıl söyledikleri önemlidir.

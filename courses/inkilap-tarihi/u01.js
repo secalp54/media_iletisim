@@ -177,7 +177,7 @@ export const unit = {
 };
 
 export const rows = `
-1|2|Tarih|Ünitede tarih nasıl tanımlanır?|Geçmişteki insan ilişkilerini yer ve zaman göstererek sebep-sonuç içinde inceleyen bilim|Sadece savaşları anlatan bilim|Geleceği tahmin eden bilim|Sadece kralların hayatını anlatan bilim|Tarihin üç ölçüsü: yer, zaman, sebep-sonuç.
+1|2|Tarih|Ünitede tarih nasıl tanımlanır?|Geçmişteki insan ilişkilerini yer ve zaman göstererek sebep-sonuç içinde inceleyen bilim|Geçmiş olayları mekânlarından bağımsız bir yıl sırasıyla kaydeden disiplin|Geçmiş toplumları sadece efsane ve halk anlatıları üzerinden sınıflandıran disiplin|Geçmiş olayları ilişkileri dışında yalnız sayısal sonuçlarla betimleyen disiplin|Tarihin üç ölçüsü: yer, zaman, sebep-sonuç.|Yönetim biçimlerini zaman ve değişim boyutuna bakmadan sınıflandıran disiplin
 1|2|Tarih|Tarih neden “toplumların hafızası” sayılır?|Geçmişi inceleyip bugüne ışık tuttuğu için|Sadece yazılı belgeleri sakladığı için|Geleceği belirlediği için|Okullarda okutulduğu için|Tarih geçmişi inceler ama bugüne ışık tutar.
 1|2|Tarih|Aşağıdakilerden hangisi devletlerin tarihin konusu olan ilişki alanlarından biri değildir?|Biyolojik|Siyasi|İktisadi|Kültürel|Sunumda siyasi, iktisadi, sosyal ve kültürel alanlar sayılır.
 1|3|Osmanlı|18. yüzyıl sonunda dünyaya yeni kavramlar getiren iki gelişme hangisidir?|Sanayi İnkılabı ve Fransız İnkılabı|Rönesans ve Reform|Coğrafi Keşifler ve Haçlı Seferleri|Tanzimat ve Islahat|Sanayi ve Fransız İnkılabı önce Avrupa’yı sonra dünyayı etkiledi.

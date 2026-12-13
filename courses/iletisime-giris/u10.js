@@ -114,7 +114,7 @@ export const rows = `
 10|3|Dinleme|İyi empatinin ön koşulu nedir?|Dinlemek|Konuşmak|Yazmak|Eleştirmek|İyi empatinin ön koşulu dinlemektir.
 10|3|Önem|En önemli iletişim davranışı hangisidir?|Dinleme|Konuşma|Yazma|Okuma|Dinleme en önemli iletişim davranışıdır.
 10|3|Önem|Birini gerçekten dinlemek ona hangi mesajı verir?|Sen önemlisin, sana değer veriyorum|Sus ve beni dinle|Seninle ilgilenmiyorum|Acele et|Dinlemek değer verildiği mesajını iletir.
-10|4|Önem|İyi bir dinleyici sözlerin yanında neyi de duyar?|Yüz, el ve beden hareketlerini|Sadece sesi|Sadece kelimeleri|Hiçbir şeyi|İyi dinleyici sözsüz iletileri de duyar.
+10|4|Önem|İyi bir dinleyici sözlerin yanında neyi de duyar?|Yüz, el ve beden hareketlerini|Konuşmacının yalnızca ses yüksekliğini|Sözcüklerin yalnızca sözlükteki anlamını|Sözün geçtiği ortamın sadece akustik özelliklerini|İyi dinleyici sözsüz iletileri de duyar.|Yalnızca konuşmanın başında verilen resmî bilgileri
 10|4|Katman|“Merhaba, nasılsın?” gibi ifadeler dinlemenin hangi katmanıdır?|Klişeler|Olgular|Düşünceler|Duygular|Bunlar klişelerdir.
 10|4|Katman|“Bu kazağın fiyatı 60 TL” ifadesi hangi katmandadır?|Olgular|Klişeler|Düşünceler|Duygular|Dış olaylarla ilgili ifadeler olgudur.
 10|4|Katman|“Bu makineyi iyi ki aldık” ifadesi hangi katmandadır?|Düşünceler|Olgular|Klişeler|Duygular|Bu bir değerlendirme, yani düşüncedir.

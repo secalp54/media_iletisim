@@ -90,7 +90,7 @@ export const rows = `
 13|3|Gündem|“Suni gündem” ifadesindeki gündem ile yaklaşımdaki gündem aynı mıdır?|Hayır, farklıdır|Evet, aynıdır|Sadece TV’de aynıdır|Sadece gazetede aynıdır|İki anlam birbirinden farklıdır.
 13|3|Gündem|Gündem sıralamasına giren olayın ait olduğu konuya ne denir?|Gündem maddesi|Manşet|Spot|Kamuoyu|Bu gündem maddesidir.
 13|3|Gündem|Petrol fiyatları ve trafik kazaları neye örnektir?|Gündem maddesine|Suskunluk sarmalına|Kanaat önderine|Haber ajansına|Bunlar gündem maddeleridir.
-13|3|Tanım|Gündem belirleme neyi açıklar?|Medyanın öncelik verdiği konuların kamuda da öncelikli olmasını|Gazetenin fiyatını|Reklam gelirini|Muhabir sayısını|Gündem belirleme bu aktarımı açıklar.
+13|3|Tanım|Gündem belirleme neyi açıklar?|Medyanın öncelik verdiği konuların kamuda da öncelikli olmasını|Kamunun çoğunluk görüşüyle çelişen kişilerin görüş açıklamaktan kaçınmasını|Uzun süreli televizyon izlemenin gerçeklik algısını biçimlendirmesini|Alıcıların medyayı farklı ihtiyaçlarına göre seçmesini|Gündem belirleme bu aktarımı açıklar.|Haber metnindeki vurguların olayın nasıl yorumlandığını değiştirmesini
 13|3|Tanım|Medyada ve kamuoyunda önemli görülen konulara kim duyarsız kalamaz?|Siyasiler|Reklamcılar|Sporcular|Sanatçılar|Siyasiler bu konulara duyarsız kalamaz.
 13|3|Ölçüm|Bir gazetenin en önemli gördüğü konu nerede yayınlanır?|Manşette|Son sayfada|Bulmaca köşesinde|İlan sayfasında|En önemli konu manşettedir.
 13|3|Ölçüm|Bir televizyon kanalı için en önemli haber hangisidir?|İlk yayınlanan haber|Son haber|Hava durumu|Spor haberi|TV’de en önemli haber ilk yayınlanandır.
@@ -106,7 +106,7 @@ export const rows = `
 13|4|Tanım|Gündem belirlemeyi medya etkilerini açıklayan bir model olarak gören kimdir?|Kosicki|Noelle-Neumann|Shaw|Atabek|Bu görüş Kosicki’ye aittir.
 13|5|Kuram|Gündem belirleme etkisi hangi kişilerde daha az görülür?|Yüksek öğrenim görmüş kişilerde|Çocuklarda|Yaşlılarda|İşsizlerde|Yüksek öğrenimlilerde etki daha azdır.
 13|5|Suskunluk|Suskunluk sarmalı kuramı hangi yıl ortaya atıldı?|1974|1972|1984|1964|Kuram 1974’te ortaya atıldı.
-13|5|Suskunluk|Suskunluk sarmalı kuramını kim ortaya attı?|Elisabeth Noelle-Neumann|McCombs|Shaw|Rogers|Kuramı Noelle-Neumann ortaya attı.
+13|5|Suskunluk|Suskunluk sarmalı kuramını kim ortaya attı?|Elisabeth Noelle-Neumann|Maxwell McCombs|Donald Shaw|Everett Rogers|Kuramı Noelle-Neumann ortaya attı.|George Gerbner
 13|5|Suskunluk|Suskunluk sarmalına göre insanlar neden fikirlerini açıklamaktan çekinir?|Toplum tarafından dışlanma korkusuyla|Vergi korkusuyla|Zaman kaybı korkusuyla|Yasak olduğu için|İnsanlar dışlanmaktan korkar.
 13|5|Suskunluk|Medyadaki görüşler baskınlaştıkça karşıt görüş sahipleri ne yapar?|Sessiz kalır|Daha yüksek sesle konuşur|Medyayı satın alır|Hemen örgütlenir|Karşıt görüş sahipleri sessiz kalır.
 13|5|Suskunluk|Suskunluk sarmalında medyada çok yer bulan görüş ne olur?|Yeni taraftarlar kazanır|Taraftar kaybeder|Unutulur|Yasaklanır|Çok yer bulan görüş taraftar kazanır.

@@ -133,7 +133,7 @@ export const unit = {
 };
 
 export const rows = `
-2|3|Süreç|Ünitede iletişim hangi mesajlarla bilgi aktarma süreci olarak tanımlanır?|Yazılı, sözlü ve sözsüz|Sadece yazılı|Sadece sözlü|Sadece görsel|İletişim yazılı, sözlü ve sözsüz mesajlarla bilgi aktarma sürecidir.
+2|3|Süreç|Ünitede iletişim hangi mesajlarla bilgi aktarma süreci olarak tanımlanır?|Yazılı, sözlü ve sözsüz|Yazılı ve sözlü; sözsüz mesajlar hariç|Sözlü ve görsel; yazılı mesajlar hariç|Yazılı ve görsel; sözlü mesajlar hariç|İletişim yazılı, sözlü ve sözsüz mesajlarla bilgi aktarma sürecidir.|Yalnızca konuşma yoluyla ve sözlü
 2|3|Süreç|Aşağıdakilerden hangisi iletişimin üç önemli unsurundan biri değildir?|Gürültü|Kaynak|Mesaj|Alıcı|Üç temel unsur kaynak, mesaj ve alıcıdır.
 2|3|Süreç|İletim süreci neyle başlar?|Kaynağın düşüncelerini kodlaması ve hedefe göndermesiyle|Alıcının cevap vermesiyle|Gürültüyle|Filtrelemeyle|Süreç kaynağın kodlaması ve göndermesiyle başlar.
 2|3|Kodlama|Kaynağın mesajı hedefin anlayabileceği işaretlere dönüştürmesine ne denir?|Kodlama|Kod açma|Filtreleme|Geri bildirim|Bu işleme kodlama denir.
@@ -154,7 +154,7 @@ export const rows = `
 2|4|Kaynak özellikleri|Tanınmayan ya da olumsuz tanınan kaynağın mesajı alıcıda ne yapar?|Etki yapmaz|Çok etki yapar|Tam iletişim sağlar|Filtreyi kaldırır|Tanınmayan veya olumsuz tanınan kaynağın mesajı etki yapmaz.
 2|4|Semboller|Kitap, fotoğraf, harita, grafik ünitede nasıl adlandırılır?|Temsil eden iletişim araçları|Sözel olmayan mesajlar|Gürültü öğeleri|Filtreler|Bunlar temsil eden iletişim araçlarıdır.
 2|5|Mesaj|Kaynağın fikirlerinin sembollere dönüşmüş hâli nedir?|Mesaj|Kanal|Gürültü|Filtre|Mesaj, fikirlerin sembollere dönüşmüş hâlidir.
-2|5|Mesaj|Sembollere anlamı kim yükler?|Gönderici ve alıcı|Sadece kanal|Sadece gürültü|Hiç kimse|Sembollere anlamı gönderici ve alıcı yükler.
+2|5|Mesaj|Sembollere anlamı kim yükler?|Gönderici ve alıcı|Mesaj ve kanal|Gürültü ve geri bildirim|Yalnız fiziksel ortam|Sembollere anlamı gönderici ve alıcı yükler.|Kodun kendisi ve iletim aracı
 2|5|Mesaj|Alıcının ve göndericinin verdiği anlamlar uyumluysa ne söz konusu olur?|Tam iletişim|Filtreleme|Gürültü|Kod çatışması|Anlamlar uyumluysa tam iletişim olur.
 2|5|Mesaj|Jest nasıl bir mesajdır?|Görülen ve hissedilen mesaj|Okunan mesaj|Duyulan mesaj|Yazılan mesaj|Konuşma duyulan, yazı okunan, jest görülen ve hissedilen mesajdır.
 2|5|Mesaj|Aşağıdakilerden hangisi mesajın hedefe uygun olma şartlarından biri değildir?|Kaynağın memleketine uygun olması|Hedefin ilgi alanlarına uygun olması|Hedefin değer yargılarına uygun olması|Hedefin toplumdaki rolüne uygun olması|Mesaj hedefin bilgisine, değerlerine, ihtiyaçlarına, ilgisine ve rolüne uygun olmalıdır.

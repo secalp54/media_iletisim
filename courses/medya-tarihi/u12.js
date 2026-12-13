@@ -176,56 +176,56 @@ export const unit = {
 };
 
 export const rows = `
-12|3|Holdingleşme|Thompson’a göre medyanın büyük ticari şirkete dönüşümü ne zaman başladı?|19. yüzyılda|15. yüzyılda|20. yüzyılın sonunda|21. yüzyılda|Basım teknikleri, kentleşme ve okuma-yazma artışı bunu hızlandırdı.
-12|3|Holdingleşme|Okur sayısı artınca gazetelerin mali temelinde hangisi önemli rol oynadı?|Ticari reklamcılık|Devlet yardımı|Bağışlar|Abonelik vergisi|Reklam geliri okur sayısı ve profiliyle doğrudan bağlantılı hâle geldi.
-12|3|Gazeteci patronlar|Türkiye’de hangi yıla kadar gazete patronları hep gazetecilikten yetişmiş kişilerdi?|1948|1923|1980|1990|Patron genelde gazetenin başyazarıydı.
-12|3|Gazeteci patronlar|Başyazar olmayan az sayıdaki patrona örnek olan Sabah’ın sahibi kimdir?|Mihran Efendi|Yunus Nadi|Sedat Simavi|Falih Rıfkı Atay|Patronların çoğu başyazardı; Mihran Efendi istisnaydı.
-12|3|Gazeteci patronlar|Aşağıdakilerden hangisi gazeteci patronların son örneklerinden biridir?|Yunus Nadi|Aydın Doğan|Turgay Ciner|Erdoğan Demirören|Yunus Nadi, Ahmet Emin Yalman, Sedat Simavi gazeteci patronlardı.
-12|3|Holdingleşme|1990’larda medya sektöründe ne oldu?|Devlet tekeli kırıldı, sektör plansız ve kontrolsüz büyüdü|Medya tamamen devletleşti|Bütün gazeteler kapandı|Medya yalnızca gazetecilerin elinde kaldı|Medya, medya dışındaki büyük sermaye gruplarına geçti.
-12|3|Holdingleşme|Bir dönem reklamlarını bir havuzda toplamaya karar veren kanallar hangileridir?|Kanal D, Star TV, ATV ve Show TV|TRT 1, TRT 2, TRT 3 ve TRT 4|NTV, CNN Türk, Habertürk ve TGRT|Kanal 7, TV8, TV 4 ve 360|Ortak çıkarlar bu dört kanalı bir araya getirdi.
-12|4|Medya ve güç|Tekinalp’e göre patronlar az kâr etmesine rağmen medyayı neden tutar?|Diğer işletmelerini ve sistemi güvence altına almak için|Gazetecilik tutkusu için|Devlet zorunlu kıldığı için|Medya en kârlı sektör olduğu için|Medya reklam, baskı ve mücadele aracı olarak kullanılır.
-12|4|Medya ve güç|Aşağıdakilerden hangisi medyanın patronlara sağladığı güvencelerden biri değildir?|Kamuoyunu siyasi hatalar hakkında uyarmak|Diğer sektörlerin reklam aracı olmak|Siyasi erke baskı aracı olmak|Rakip sektörlerle mücadele aracı olmak|Tersine, medya kamuoyunu eğlendirip uyutarak sistemin yanlışlarından uzaklaştırır.
-12|4|Medya ve güç|Medya gruplarının sahiplik yapısı nasıl değişir?|El değiştirme, şirket evlilikleri ve taşeron şirketlerle|Hiç değişmez|Yalnızca devlet kararıyla|Sadece miras yoluyla|Siyaset, şirketler ve medya iç içe geçmiştir.
-12|4|Yasalar|2002 yasasıyla medya patronları için hangi yasak kaldırıldı?|Devlet ihalelerine ve borsaya girme yasağı|Gazete çıkarma yasağı|Yabancı yayın yasağı|Reklam yasağı|Yasa medya patronlarının arzusuna göre düzenlendi.
-12|4|Yasalar|Eski yasanın hangi maddesi medyadaki hisse paylarını sınırlıyordu?|29. madde|133. madde|3984. madde|1. madde|Sınırlama vardı ama gerçek sahiplik pek bilinmiyordu.
-12|4|El değiştirmeler|Dinç Bilgin hangi yolsuzluk nedeniyle mahkûm oldu?|Etibank yolsuzluğu|İnterbank yolsuzluğu|Pamukbank yolsuzluğu|İmar yolsuzluğu|Grubuna ait yayınlar Ciner ve Karamehmet tarafından alındı.
-12|4|El değiştirmeler|2006 yılında Türkiye’deki üç büyük medya grubu hangileriydi?|Doğan, Ciner ve Karamehmet|Doğan, Çalık ve Karamehmet|Doğuş, İhlas ve Albayrak|Demirören, Turkuvaz ve Star|2008’de Ciner’in yerini Çalık aldı.
-12|4|El değiştirmeler|2008 yılında Türkiye’deki üç büyük medya grubu hangileriydi?|Doğan, Çalık ve Karamehmet|Doğan, Ciner ve Karamehmet|Doğuş, Ciner ve İhlas|Turkuvaz, Demirören ve Doğan|Ciner grubu 2008’de tartışmalı biçimde Çalık’a satıldı.
-12|4|Doğan Grubu|Türk medyasında ilk büyük holdingleşmeyi kim gerçekleştirdi?|Aydın Doğan|Enver Ören|Turgay Ciner|Mehmet Nazif Günal|Aydın Doğan Koç Grubu’nun desteğini aldı.
-12|4|Doğan Grubu|Aydın Doğan medyaya hangi gazeteyle girdi?|Milliyet|Hürriyet|Sabah|Vatan|Abdi İpekçi’nin öldürülmesinden sonra Ercüment Karacan basından çekildi.
-12|4|Doğan Grubu|Milliyet’i 1979’da Aydın Doğan’ın almasını destekleyen grup hangisidir?|Koç Grubu|Çukurova Grubu|Doğuş Grubu|Sabancı Grubu|Herkes Koç’un alacağını düşünse de Koçlar Aydın Doğan’ı destekledi.
-12|5|Doğan Grubu|Aydın Doğan Milliyet’in tamamını hangi yıl aldı?|1980|1979|1989|1995|1979’da %75’ini, 1980’de tamamını aldı.
-12|5|Doğan Grubu|Doğan Grubu 2018’e kadar yaklaşık kaç şirketten oluşuyordu?|89|12|22|8|Sonra yazılı ve görsel medyanın büyük kısmını Demirören Holding’e devretti.
-12|5|Çukurova|Çukurova Grubu ilk endüstri işine 1925’te hangi fabrikayla girdi?|İplik fabrikası|Kâğıt fabrikası|Matbaa|Şeker fabrikası|Kurucular Çukurova’da büyük toprak sahipleriydi.
-12|5|Çukurova|Çukurova Grubu bilişim sektöründe hangi şirketi kurdu?|Turkcell|Türk Telekom|Avea|Digiturk|1996’da Superonline ile internet hizmetlerine de girdi.
-12|5|Çukurova|Çukurova Grubu 1999’da Show TV’nin yüzde kaçını aldı?|%83|%17|%50|%100|Erol Aksoy’un %17 hissesi kaldı.
-12|5|Çukurova|Çukurova Grubu’nun 5 Haziran 2001’de kurduğu haber kanalı hangisidir?|Sky Türk|NTV|Habertürk|TGRT Haber|Sky Türk Türksat uydusu ve kablo üzerinden yayın yaptı.
-12|6|Çukurova|TMSF hangi bankanın 455 milyon dolarlık borcu için Çukurova’nın 12 şirketine el koydu?|İnterbank|Pamukbank|Yapı Kredi|Etibank|Show TV, Akşam ve Sky Türk el konulanların başındaydı.
-12|6|Doğuş|Doğuş Grubu hangi yıl kuruldu?|1951|1978|1999|1925|Grup sekiz farklı sektörde faaliyet gösterir.
-12|6|Doğuş|Doğuş Grubu 1993’te Doğan Holding ile hangi kanalda ortak oldu?|Kanal D|Show TV|Star TV|ATV|1995’te hisselerinin tamamını Doğan Grubu’na devretti.
-12|6|Doğuş|Doğuş Grubu televizyondaki en güçlü çıkışını hangi kanalla yaptı?|NTV|Star TV|Kral TV|Kanal D|NTV’yi 1999’da Cavit Çağlar’dan satın aldı.
-12|6|Doğuş|Vogue ve GQ dergileri hangi gruba aittir?|Doğuş Yayın Grubu|Turkuvaz Medya Grubu|Doğan Grubu|İhlas Holding|Doğuş, Condé Nast gibi uluslararası yayıncılarla çalışır.
-12|6|İhlas|İhlas Grubu’nun kurucusu kimdir?|Enver Ören|Aydın Doğan|Recai Kutan|Cemal Kalyoncu|Ören 1970’te üniversitedeki görevini bırakıp Hakikat Gazetesi’ni kurdu.
-12|6|İhlas|Hakikat Gazetesi daha sonra hangi adla yayınlandı?|Türkiye Gazetesi|Yeni Şafak|Akşam|Tercüman|10-15 bin tiraj alan gazete Türkiye Gazetesi oldu.
-12|7|İhlas|Enver Ören abonelik sistemini hangi gazeteden örnek aldı?|Japonya’daki Asahi Shimbun|New York Times|Le Monde|The Times|Bu sistemle Türkiye Gazetesi 80’lerde büyük tiraj yaptı.
-12|7|İhlas|İhlas Grubu’nun ilk televizyon kanalı TGRT hangi yıl kuruldu?|1993|1970|2004|2010|TGRT 22 Nisan 1993’te kuruldu.
-12|7|İhlas|İhlas Yayın Holding hisselerini halka hangi yıl arz etti?|2010|2003|1993|2006|Aynı yıl İMKB’de işlem görmeye başladı.
-12|7|Kanal 7|Kanal 7 televizyonu hangi yıl yayına başladı?|1994|1990|1999|2008|İlk sahibi Hayat Görsel Yayıncılık A.Ş. idi.
-12|7|Kanal 7|Kanal 7’nin ilk kurulduğu dönemdeki yönetim kurulu başkanı kimdir?|Recai Kutan|Enver Ören|Turgay Ciner|Ali Özmen Safa|Yeni Dünya İletişim A.Ş. unvanıyla kurulmuştu.
-12|8|Turkuvaz|Çalık Holding’in medya grubu TMSF ihalesinde hangi tarihte satıldı?|5 Aralık 2007|15 Mart 2006|1 Mart 1992|13 Kasım 2013|Gruba ait tüm varlıklar Turkuvaz A.Ş. bünyesine geçti.
-12|8|Turkuvaz|Turkuvaz Medya Grubu’nun sahibi kimdir?|Cemal Kalyoncu|Turgay Ciner|Aydın Doğan|Erdoğan Demirören|Grup Türkiye’nin en büyük iki medya kuruluşundan biridir.
-12|8|Turkuvaz|Sabah gazetesi ve ATV bugün hangi gruba aittir?|Turkuvaz Medya Grubu|Ciner Yayın Grubu|Doğan Grubu|Star Medya Grubu|Takvim, Fotomaç, A Haber ve A Spor da bu gruptadır.
-12|8|Ciner|Show TV’nin ilk yayını nereden yapıldı?|Paris’ten|Londra’dan|Ankara’dan|Berlin’den|Özel TV yasası olmadığı için yayın 1 Mart 1992’de Paris’ten yapıldı.
-12|8|Ciner|Ünite 12’ye göre Show TV Türkiye’nin kaçıncı özel televizyon kanalıdır?|İkinci|Birinci|Üçüncü|Beşinci|Magic Box (Interstar) birinci, Show TV ikinci özel kanaldır.
-12|8|Ciner|Show TV merkezini hangi yıl İstanbul’a taşıdı?|1994|1992|2005|2007|Gerekli yasal düzenlemelerden sonra İstanbul’a taşındı.
-12|8|Ciner|Habertürk TV hangi yıl Ciner Grubu’na katıldı?|2007|1992|2009|2013|Gazete Habertürk ise 2009’da katıldı.
-12|9|Albayrak|Albayrak Grubu medya sektörüne hangi gazeteyle girdi?|Yeni Şafak|Akşam|Türkiye|Star|Yeni Şafak 1997’de satın alındı.
-12|9|Albayrak|ATR televizyonunun 2007’deki yeni adı nedir?|TV NET|TV 4|24 TV|Ülke TV|Albayrak Grubu ATR’yi 2005’te kurdu.
-12|9|Star Medya|Star Gazetesi’ni 2006 TMSF ihalesinde satın alan kimdir?|Ali Özmen Safa|Cemal Kalyoncu|Turgay Ciner|Acun Ilıcalı|8 milyon dolarlık teklifle Star’ı ve Kanal 24 isim hakkını aldı.
-12|9|Star Medya|“Türkiye’nin ilk kadın ve çocuk temalı kanalı” Karamel TV’nin yeni adı nedir?|TV 4|360 TV|24 TV|TV 8,5|Karamel TV 8 Temmuz 2013’te adını TV 4 yaptı.
-12|9|Demirören|Demirören Holding iş hayatına 1958’de hangi alanda başladı?|İlk LPG dağıtıcı şirketi|İnşaat|Bankacılık|Tekstil|2011’de Vatan ve Milliyet ile medyaya girdi.
-12|9|Demirören|Demirören Grubu medyaya hangi gazetelerle girdi?|Vatan ve Milliyet|Sabah ve Takvim|Akşam ve Güneş|Hürriyet ve Posta|Doğan Medya Grubu bu gazeteleri DK Gazetecilik’e devretti.
-12|9|MNG|MNG kısaltması neyin baş harfleridir?|Mehmet Nazif Günal|Medya Net Grubu|Milli Neşriyat Gazetesi|Merkez Nakliye Grubu|Şirketler topluluğu 1948’de kuruldu.
-12|9|MNG|MNG Holding medyaya hangi kanalla girdi?|TV8|TV 4|Kanal 7|Show TV|TV8 22 Şubat 1999’da yayına başladı.
-12|9|MNG|TV8 2013’te kime satıldı?|Acun Ilıcalı’nın Acun Medya’sına|Turkuvaz’a|Doğuş Grubu’na|Ciner Grubu’na|Acun Ilıcalı 2016’da TV 8,5’i de açtı.
+12|3|Holdingleşme|Thompson’a göre medyanın büyük ticari şirkete dönüşümü ne zaman başladı?|19. yüzyılda|18. yüzyılda|20. yüzyılın başında|20. yüzyılın ortasında|Basım teknikleri, kentleşme ve okuma-yazma artışı bunu hızlandırdı.|20. yüzyılın sonunda
+12|3|Holdingleşme|Okur sayısı artınca gazetelerin mali temelinde hangisi önemli rol oynadı?|Ticari reklamcılık|Kamu ilanı gelirleri|Okur abonelikleri|Yayıncı sermayesi|Reklam geliri okur sayısı ve profiliyle doğrudan bağlantılı hâle geldi.|Dağıtım ortaklıkları
+12|3|Gazeteci patronlar|Türkiye’de hangi yıla kadar gazete patronları hep gazetecilikten yetişmiş kişilerdi?|1948|1923|1980|1990|Patron genelde gazetenin başyazarıydı.|1946
+12|3|Gazeteci patronlar|Başyazar olmayan az sayıdaki patrona örnek olan Sabah’ın sahibi kimdir?|Mihran Efendi|Yunus Nadi|Sedat Simavi|Falih Rıfkı Atay|Patronların çoğu başyazardı; Mihran Efendi istisnaydı.|Ahmet Cevdet
+12|3|Gazeteci patronlar|Aşağıdakilerden hangisi gazeteci patronların son örneklerinden biridir?|Yunus Nadi|Aydın Doğan|Turgay Ciner|Erdoğan Demirören|Yunus Nadi, Ahmet Emin Yalman, Sedat Simavi gazeteci patronlardı.|Asil Nadir
+12|3|Holdingleşme|1990’larda medya sektöründe ne oldu?|Devlet tekeli kırıldı, sektör plansız ve kontrolsüz büyüdü|Gazete grupları bölgesel kooperatiflere dönüştü|Kamu yayıncılığı televizyonu bırakıp radyoya yöneldi|Medya pazarına giriş yalnızca kamu lisansına bağlandı|Medya, medya dışındaki büyük sermaye gruplarına geçti.|Medya kuruluşları diğer sektörlerden bütünüyle ayrıldı
+12|3|Holdingleşme|Bir dönem reklamlarını bir havuzda toplamaya karar veren kanallar hangileridir?|Kanal D, Star TV, ATV ve Show TV|TRT 1, TRT 2, TRT 3 ve TRT 4|NTV, CNN Türk, Habertürk ve TGRT|Kanal 7, TV8, TV 4 ve 360|Ortak çıkarlar bu dört kanalı bir araya getirdi.|HBB, Kanal 6, TGRT ve Kanal 7
+12|4|Medya ve güç|Tekinalp’e göre patronlar az kâr etmesine rağmen medyayı neden tutar?|Diğer işletmelerini ve sistemi güvence altına almak için|Bağımsız haber üretiminin maliyetini karşılamak için|Reklam giderlerini tüm sektörlerde sabitlemek için|Yayın pazarına yeni rakip girişini teşvik etmek için|Medya reklam, baskı ve mücadele aracı olarak kullanılır.|Yayın gelirini yatırım portföyünün ana kaynağı yapmak için
+12|4|Medya ve güç|Aşağıdakilerden hangisi medyanın patronlara sağladığı güvencelerden biri değildir?|Kamuoyunu siyasi hatalar hakkında uyarmak|Diğer sektörlerin reklam aracı olmak|Siyasi erke baskı aracı olmak|Rakip sektörlerle mücadele aracı olmak|Tersine, medya kamuoyunu eğlendirip uyutarak sistemin yanlışlarından uzaklaştırır.|Kamu kararlarını kendi sektörleri lehine etkilemek
+12|4|Medya ve güç|Medya gruplarının sahiplik yapısı nasıl değişir?|El değiştirme, şirket evlilikleri ve taşeron şirketlerle|Özellikle lisans devirleri ve kamu bütçesiyle|Yalnızca iç ortaklara miras aktarımıyla|Sadece yayın sözleşmelerinin yenilenmesiyle|Siyaset, şirketler ve medya iç içe geçmiştir.|Haber kadrosunun ve dağıtım şirketlerinin ayrılmasıyla
+12|4|Yasalar|2002 yasasıyla medya patronları için hangi yasak kaldırıldı?|Devlet ihalelerine ve borsaya girme yasağı|Özel yayın lisansı alma ve kanal kurma yasağı|Yabancı ortak edinme ve hisse devretme yasağı|Başka bir medya işletmesine ortak olma yasağı|Yasa medya patronlarının arzusuna göre düzenlendi.|Kamu ilanı alma ve reklam yayımlama yasağı
+12|4|Yasalar|Eski yasanın hangi maddesi medyadaki hisse paylarını sınırlıyordu?|29. madde|4. madde|16. madde|34. madde|Sınırlama vardı ama gerçek sahiplik pek bilinmiyordu.|39. madde
+12|4|El değiştirmeler|Dinç Bilgin hangi yolsuzluk nedeniyle mahkûm oldu?|Etibank yolsuzluğu|İnterbank yolsuzluğu|Pamukbank yolsuzluğu|İmar yolsuzluğu|Grubuna ait yayınlar Ciner ve Karamehmet tarafından alındı.|Demirbank yolsuzluğu
+12|4|El değiştirmeler|2006 yılında Türkiye’deki üç büyük medya grubu hangileriydi?|Doğan, Ciner ve Karamehmet|Doğan, Çalık ve Karamehmet|Doğuş, İhlas ve Albayrak|Demirören, Turkuvaz ve Star|2008’de Ciner’in yerini Çalık aldı.|Doğan, Doğuş ve Karamehmet
+12|4|El değiştirmeler|2008 yılında Türkiye’deki üç büyük medya grubu hangileriydi?|Doğan, Çalık ve Karamehmet|Doğan, Ciner ve Karamehmet|Doğuş, Ciner ve İhlas|Turkuvaz, Demirören ve Doğan|Ciner grubu 2008’de tartışmalı biçimde Çalık’a satıldı.|Doğan, Doğuş ve İhlas
+12|4|Doğan Grubu|Türk medyasında ilk büyük holdingleşmeyi kim gerçekleştirdi?|Aydın Doğan|Enver Ören|Turgay Ciner|Mehmet Nazif Günal|Aydın Doğan Koç Grubu’nun desteğini aldı.|Mehmet Emin Karamehmet
+12|4|Doğan Grubu|Aydın Doğan medyaya hangi gazeteyle girdi?|Milliyet|Hürriyet|Sabah|Vatan|Abdi İpekçi’nin öldürülmesinden sonra Ercüment Karacan basından çekildi.|Posta
+12|4|Doğan Grubu|Milliyet’i 1979’da Aydın Doğan’ın almasını destekleyen grup hangisidir?|Koç Grubu|Çukurova Grubu|Doğuş Grubu|Sabancı Grubu|Herkes Koç’un alacağını düşünse de Koçlar Aydın Doğan’ı destekledi.|Eczacıbaşı Grubu
+12|5|Doğan Grubu|Aydın Doğan Milliyet’in tamamını hangi yıl aldı?|1980|1979|1989|1995|1979’da %75’ini, 1980’de tamamını aldı.|1981
+12|5|Doğan Grubu|Doğan Grubu 2018’e kadar yaklaşık kaç şirketten oluşuyordu?|89|69|79|99|Sonra yazılı ve görsel medyanın büyük kısmını Demirören Holding’e devretti.|109
+12|5|Çukurova|Çukurova Grubu ilk endüstri işine 1925’te hangi fabrikayla girdi?|İplik fabrikası|Kâğıt fabrikası|Matbaa|Şeker fabrikası|Kurucular Çukurova’da büyük toprak sahipleriydi.|Cam fabrikası
+12|5|Çukurova|Çukurova Grubu bilişim sektöründe hangi şirketi kurdu?|Turkcell|Türk Telekom|Avea|Digiturk|1996’da Superonline ile internet hizmetlerine de girdi.|Telsim
+12|5|Çukurova|Çukurova Grubu 1999’da Show TV’nin yüzde kaçını aldı?|%83|%73|%87|%93|Erol Aksoy’un %17 hissesi kaldı.|%97
+12|5|Çukurova|Çukurova Grubu’nun 5 Haziran 2001’de kurduğu haber kanalı hangisidir?|Sky Türk|NTV|Habertürk|TGRT Haber|Sky Türk Türksat uydusu ve kablo üzerinden yayın yaptı.|CNN Türk
+12|6|Çukurova|TMSF hangi bankanın 455 milyon dolarlık borcu için Çukurova’nın 12 şirketine el koydu?|İnterbank|Pamukbank|Yapı Kredi|Etibank|Show TV, Akşam ve Sky Türk el konulanların başındaydı.|Demirbank
+12|6|Doğuş|Doğuş Grubu hangi yıl kuruldu?|1951|1948|1955|1965|Grup sekiz farklı sektörde faaliyet gösterir.|1975
+12|6|Doğuş|Doğuş Grubu 1993’te Doğan Holding ile hangi kanalda ortak oldu?|Kanal D|Show TV|Star TV|ATV|1995’te hisselerinin tamamını Doğan Grubu’na devretti.|Kanal 6
+12|6|Doğuş|Doğuş Grubu televizyondaki en güçlü çıkışını hangi kanalla yaptı?|NTV|Star TV|Kral TV|Kanal D|NTV’yi 1999’da Cavit Çağlar’dan satın aldı.|Habertürk TV
+12|6|Doğuş|Vogue ve GQ dergileri hangi gruba aittir?|Doğuş Yayın Grubu|Turkuvaz Medya Grubu|Doğan Grubu|İhlas Holding|Doğuş, Condé Nast gibi uluslararası yayıncılarla çalışır.|Ciner Medya Grubu
+12|6|İhlas|İhlas Grubu’nun kurucusu kimdir?|Enver Ören|Aydın Doğan|Recai Kutan|Cemal Kalyoncu|Ören 1970’te üniversitedeki görevini bırakıp Hakikat Gazetesi’ni kurdu.|Mehmet Emin Karamehmet
+12|6|İhlas|Hakikat Gazetesi daha sonra hangi adla yayınlandı?|Türkiye Gazetesi|Yeni Şafak|Akşam|Tercüman|10-15 bin tiraj alan gazete Türkiye Gazetesi oldu.|Güneş
+12|7|İhlas|Enver Ören abonelik sistemini hangi gazeteden örnek aldı?|Japonya’daki Asahi Shimbun|New York Times|Le Monde|The Times|Bu sistemle Türkiye Gazetesi 80’lerde büyük tiraj yaptı.|Japonya’daki Yomiuri Shimbun
+12|7|İhlas|İhlas Grubu’nun ilk televizyon kanalı TGRT hangi yıl kuruldu?|1993|1990|1992|1994|TGRT 22 Nisan 1993’te kuruldu.|1996
+12|7|İhlas|İhlas Yayın Holding hisselerini halka hangi yıl arz etti?|2010|2007|2008|2009|Aynı yıl İMKB’de işlem görmeye başladı.|2012
+12|7|Kanal 7|Kanal 7 televizyonu hangi yıl yayına başladı?|1994|1992|1993|1995|İlk sahibi Hayat Görsel Yayıncılık A.Ş. idi.|1996
+12|7|Kanal 7|Kanal 7’nin ilk kurulduğu dönemdeki yönetim kurulu başkanı kimdir?|Recai Kutan|Enver Ören|Turgay Ciner|Ali Özmen Safa|Yeni Dünya İletişim A.Ş. unvanıyla kurulmuştu.|Zekeriya Karaman
+12|8|Turkuvaz|Çalık Holding’in medya grubu TMSF ihalesinde hangi tarihte satıldı?|5 Aralık 2007|1 Nisan 2007|5 Aralık 2006|20 Aralık 2008|Gruba ait tüm varlıklar Turkuvaz A.Ş. bünyesine geçti.|13 Kasım 2013
+12|8|Turkuvaz|Turkuvaz Medya Grubu’nun sahibi kimdir?|Cemal Kalyoncu|Turgay Ciner|Aydın Doğan|Erdoğan Demirören|Grup Türkiye’nin en büyük iki medya kuruluşundan biridir.|Mehmet Emin Karamehmet
+12|8|Turkuvaz|Sabah gazetesi ve ATV bugün hangi gruba aittir?|Turkuvaz Medya Grubu|Ciner Yayın Grubu|Doğan Grubu|Star Medya Grubu|Takvim, Fotomaç, A Haber ve A Spor da bu gruptadır.|Çukurova Medya Grubu
+12|8|Ciner|Show TV’nin ilk yayını nereden yapıldı?|Paris’ten|Londra’dan|Ankara’dan|Berlin’den|Özel TV yasası olmadığı için yayın 1 Mart 1992’de Paris’ten yapıldı.|Amsterdam’dan
+12|8|Ciner|Ünite 12’ye göre Show TV Türkiye’nin kaçıncı özel televizyon kanalıdır?|İkinci|Birinci|Üçüncü|Beşinci|Magic Box (Interstar) birinci, Show TV ikinci özel kanaldır.|Dördüncü
+12|8|Ciner|Show TV merkezini hangi yıl İstanbul’a taşıdı?|1994|1992|1993|1995|Gerekli yasal düzenlemelerden sonra İstanbul’a taşındı.|1997
+12|8|Ciner|Habertürk TV hangi yıl Ciner Grubu’na katıldı?|2007|2004|2006|2008|Gazete Habertürk ise 2009’da katıldı.|2009
+12|9|Albayrak|Albayrak Grubu medya sektörüne hangi gazeteyle girdi?|Yeni Şafak|Akşam|Türkiye|Star|Yeni Şafak 1997’de satın alındı.|Vakit
+12|9|Albayrak|ATR televizyonunun 2007’deki yeni adı nedir?|TV NET|TV 4|24 TV|Ülke TV|Albayrak Grubu ATR’yi 2005’te kurdu.|TGRT Haber
+12|9|Star Medya|Star Gazetesi’ni 2006 TMSF ihalesinde satın alan kimdir?|Ali Özmen Safa|Cemal Kalyoncu|Turgay Ciner|Acun Ilıcalı|8 milyon dolarlık teklifle Star’ı ve Kanal 24 isim hakkını aldı.|Ethem Sancak
+12|9|Star Medya|“Türkiye’nin ilk kadın ve çocuk temalı kanalı” Karamel TV’nin yeni adı nedir?|TV 4|360 TV|24 TV|TV 8,5|Karamel TV 8 Temmuz 2013’te adını TV 4 yaptı.|Beyaz TV
+12|9|Demirören|Demirören Holding iş hayatına 1958’de hangi alanda başladı?|İlk LPG dağıtıcı şirketi|Akaryakıt istasyonu işletmeciliği|Petrol ürünü rafinerisi|Boru hattı işletmeciliği|2011’de Vatan ve Milliyet ile medyaya girdi.|Tüpgaz cihazı imalatı
+12|9|Demirören|Demirören Grubu medyaya hangi gazetelerle girdi?|Vatan ve Milliyet|Sabah ve Takvim|Akşam ve Güneş|Hürriyet ve Posta|Doğan Medya Grubu bu gazeteleri DK Gazetecilik’e devretti.|Posta ve Fanatik
+12|9|MNG|MNG kısaltması neyin baş harfleridir?|Mehmet Nazif Günal|Medya Net Grubu|Milli Neşriyat Gazetesi|Merkez Nakliye Grubu|Şirketler topluluğu 1948’de kuruldu.|Mehmet Nuri Gür
+12|9|MNG|MNG Holding medyaya hangi kanalla girdi?|TV8|TV 4|Kanal 7|Show TV|TV8 22 Şubat 1999’da yayına başladı.|Kanal D
+12|9|MNG|TV8 2013’te kime satıldı?|Acun Ilıcalı’nın Acun Medya’sına|Turkuvaz’a|Doğuş Grubu’na|Ciner Grubu’na|Acun Ilıcalı 2016’da TV 8,5’i de açtı.|Çukurova Grubu’na
 `;

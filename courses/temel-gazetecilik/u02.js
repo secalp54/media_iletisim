@@ -133,7 +133,7 @@ export const rows = `
 2|4|İşlevler|Kültür mirasının korunmasıyla ilgili işlev hangisidir?|Kültürün gelişmesine katkı|Eğlendirme|Güdüleme|Haber sağlama|Kültürün tanıtımı, geliştirilmesi ve mirasın korunması bu işleve girer.
 2|4|İşlevler|Bunalan bireylere ucuz ve çeşitli dinlenme olanakları sunan işlev hangisidir?|Eğlendirme|Eğitim|Güdüleme|Bütünleştirme|Bu, eğlendirme işlevidir.
 2|4|İşlevler|Bireylerin ve grupların birbirini tanıyıp anlamasını sağlayan işlev hangisidir?|Bütünleştirme|Eğlendirme|Güdüleme|Haber sağlama|Diğer işlevler yerine geldikçe bütünleştirme işlevi ortaya çıkar.
-2|4|Malzemeler|Kitle iletişim araçları haber dışında hangi malzemeleri kullanır?|Söyleşi, röportaj ve köşe yazıları|Sadece reklamlar|Sadece haberler|Yalnızca ilanlar|Söyleşi, röportaj, köşe yazıları, yorumlar ve görseller de kullanılır.
+2|4|Malzemeler|Kitle iletişim araçları haber dışında hangi malzemeleri kullanır?|Söyleşi, röportaj ve köşe yazıları|Basın bültenleri ve ham haber notları|Yalnız ilan ve reklam spotları|Haber başlıkları, ara başlıklar ve manşetler|Söyleşi, röportaj, köşe yazıları, yorumlar ve görseller de kullanılır.|Ham telefon kayıtları ve ajans dosya kodları
 2|4|Malzemeler|Kitle iletişim araçlarının kullandığı görsel tasarımlar arasında hangisi sayılır?|Grafikler|Şarkılar|Kokular|Tatlar|Fotoğraf, görüntü, grafik ve tablo gibi görseller kullanılır.
 2|4|Araçlar|“Mass media” teriminin Türkçe karşılığı nedir?|Kitle iletişim araçları|Kişisel iletişim|Basın özgürlüğü|Halkla ilişkiler|Mass media Türkçeye kitle iletişim araçları olarak çevrilir.
 2|4|Araçlar|Medyanın temel işlevi nedir?|Kişilere haber vererek onları bilgilendirmek|Ürün satmak|Vergi toplamak|Yasa yapmak|Medyanın temel işlevi kişileri bilgilendirmektir.

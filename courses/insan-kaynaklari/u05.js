@@ -153,7 +153,7 @@ export const rows = `
 5|2|Giriş|İnsan kaynakları planlaması kadrolama sürecinin kaçıncı adımıdır?|İlk|Son|Üçüncü|Beşinci|İKP kadrolama sürecinin ilk adımıdır.
 5|2|Giriş|Örgütün her kademesindeki pozisyonlara insan akışıyla sonuçlanan olaylar bütününe ne denir?|Kadrolama süreci|Bütçeleme|Denetim|Pazarlama|Bu süreç kadrolama sürecidir.
 5|2|Giriş|İKP şirketin hangi planlama sürecinin bir parçasıdır?|Stratejik planlama|Tatil planlaması|Reklam planı|Üretim bandı|İKP stratejik planlama sürecinin bütünleşmiş bir parçasıdır.
-5|3|Tanım|İKP işgücünü hangi yönlerden sağlamayı amaçlar?|Nitelik ve nicelik|Sadece sayı|Sadece maaş|Sadece yaş|İKP işgücünü nitelik ve nicelik yönünden sağlar.
+5|3|Tanım|İKP işgücünü hangi yönlerden sağlamayı amaçlar?|Nitelik ve nicelik|Yalnız işgücü sayısı ve çalışma saatleri|Yalnız ücret düzeyi ve bordro maliyetleri|İşletmenin sermaye tutarı ve fiziki alanı|İKP işgücünü nitelik ve nicelik yönünden sağlar.|Yalnız kıdem dağılımı ve terfi bekleme süresi
 5|4|Amaç|Aşağıdakilerden hangisi İKP’nin iki amacından biridir?|Optimum düzeyde eleman istihdam etmek|En pahalı elemanı almak|Hiç eleman almamak|Tüm çalışanları çıkarmak|İKP’nin amaçlarından biri optimum düzeyde istihdamdır.
 5|4|Amaç|İKP’nin ikinci amacı nedir?|Çalışanlardan azami derecede yararlanmak|Bütçeyi artırmak|Rakipleri izlemek|Ürün satmak|İkinci amaç çalışanlardan azami yararlanmaktır.
 5|4|Neden|Aşağıdakilerden hangisi İKP’nin nedenlerinden biridir?|Yasal düzenlemelere göre hareket etmek|Reklam yapmak|Fiyat belirlemek|Ürün tasarlamak|Yasal düzenlemelere göre hareket etmek İKP’nin nedenlerindendir.
@@ -186,7 +186,7 @@ export const rows = `
 5|16|Denge|İşgücü arz eksikliğinde alınabilecek önlem hangisidir?|Esnek çalışma saatleri sunmak|İşçi çıkarmak|Ücretleri düşürmek|İlanları kaldırmak|Esnek çalışma gibi çekici önlemler arzı artırabilir.
 5|17|Denge|İçsel işgücü arz fazlalığında son çözüm yolu nedir?|İşgücünün bir kısmını işten çıkarmak|Yeni işçi almak|Maaşları artırmak|Reklam yapmak|Son çözüm yolu işgücünün bir kısmını işten çıkarmaktır.
 5|17|Bütçe|İşgücü maliyeti bütçeyi aşarsa ne yapılır?|Sayı düşürülür ya da daha az nitelikli kişi alınır|Bütçe yok sayılır|Plan iptal edilir|Herkes terfi ettirilir|Talep durumu bütçeye uyarlanır.
-5|18|Onay|Üst yönetimce onaylanan İK planı kimlere iletilir?|Birim yöneticilerine ve sendikalara|Sadece rakiplere|Sadece müşterilere|Basına|Plan birim yöneticilerine ve sendikalara ya da işçi temsilcilerine iletilir.
+5|18|Onay|Üst yönetimce onaylanan İK planı kimlere iletilir?|Birim yöneticilerine ve sendikalara|Satış müşterilerine ve taşeron dağıtıcılara|Basın temsilcilerine ve tüketici derneklerine|Yalnızca işe çağrılan adaylara ve aracı firmalara|Plan birim yöneticilerine ve sendikalara ya da işçi temsilcilerine iletilir.|Rakip işletmelerin yöneticilerine ve iş ortaklarına
 5|19|Kontrol|Aşağıdakilerden hangisi planlamayı değerlendirmenin ölçüm kriterlerinden biridir?|Bütçelere karşı işgücü maliyetleri|Ofis dekorasyonu|Logo rengi|Reklam sayısı|Bütçeye karşı maliyetler bir ölçüm kriteridir.
 5|19|Sorun|İKP’de önemli bir sorun olarak belirtilen durum hangisidir?|Üst yönetimin desteğinin eksikliği|Çok fazla destek|Fazla bütçe|Az teknoloji|Üst yönetimin desteğinin eksikliği önemli bir sorundur.
 5|20|Sorun|Aşağıdakilerden hangisi İKP’yi sınırlayan faktörlerden biridir?|Geriye yönelik doğru personel kayıtlarının olmaması|Tam kayıt tutmak|Üst yönetim desteği|Yavaş teknoloji|Eksik personel kayıtları planlamayı sınırlar.

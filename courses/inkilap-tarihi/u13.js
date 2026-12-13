@@ -220,7 +220,7 @@ export const rows = `
 13|10|Lozan|Lozan’da sınırlar konusunda en çok tartışılan mesele hangisidir?|Musul|Hatay|Kars|Edirne|Türkiye-Irak sınırı yani Musul en çok tartışıldı.
 13|10|Lozan|Türkiye Musul’u hangi gerekçelerle istedi?|Tarihi ve etnik nedenlerle|Petrol bulunduğu için|Denize kıyısı olduğu için|Sovyetler istediği için|Musul’da önemli Türk nüfusu vardı.
 13|10|Lozan|İngiltere Musul’u nasıl işgal etmişti?|Mondros’a aykırı bir şekilde|Sevr’e göre|Halkoylamasıyla|Satın alarak|Musul Mondros’a aykırı işgal edilmişti.
-13|10|Lozan|İtilaf devletleri kapitülasyonlar konusunda ne istiyordu?|Devam etmesini ve tüm müttefiklerin yararlanmasını|Tamamen kalkmasını|Sadece İngiltere’ye verilmesini|Türkiye’nin karar vermesini|Kapitülasyonların sürmesini istediler.
+13|10|Lozan|İtilaf devletleri kapitülasyonlar konusunda ne istiyordu?|Devam etmesini ve tüm müttefiklerin yararlanmasını|Kapitülasyonların bütün devletler için hemen kaldırılmasını|İmtiyazların yalnız İngiltere’ye tanınmasını|Tüm imtiyazların ikili anlaşmalarla yalnızca Türkiye tarafından belirlenmesini|Kapitülasyonların sürmesini istediler.|İmtiyazların sadece savaşta tarafsız kalan devletlere tanınmasını
 13|10|Lozan|Türk heyeti Osmanlı borçları konusunda ne istedi?|Sadece Türkiye’ye düşen payın ödenmesini|Hiç borç ödenmemesini|Tüm borcun ödenmesini|Borçların İngiltere’ye devrini|Türkiye kendi payını ödemekte direndi.
 13|11|Lozan|Müttefikler anlaşma maddelerini Türk heyetine hangi tarihte teslim etti?|31 Ocak 1923|4 Şubat 1923|20 Kasım 1922|23 Nisan 1923|31 Ocak 1923’te teslim ettiler.
 13|11|Lozan|“Ben bu doğuluları bilirim, pazarlık ederler ama en sonunda dediğinize gelirler.” sözü kime aittir?|Lord Curzon|Lloyd George|Horace Rumbold|Venizelos|Lord Curzon böyle demişti.
@@ -244,7 +244,7 @@ export const rows = `
 13|14|Kapitülasyon|Lozan’da kapitülasyonlar ne oldu?|Her türlü sonuçlarıyla birlikte kaldırıldı|Devam etti|Sadece İngiltere için kaldı|Askıya alındı|Kapitülasyonlar tamamen kaldırıldı.
 13|14|Kapitülasyon|Lozan’a göre gümrük tarifelerinde hangi yıla kadar değişiklik yapılamayacaktı?|1929|1923|1936|1954|Ticaret sözleşmesi nedeniyle 1929’a kadar değişiklik yoktu.
 13|15|Azınlık|Lozan’a göre Türkiye’deki azınlıkların durumu nedir?|Türk vatandaşı kabul edildiler|Avrupa’nın korumasına verildiler|Ayrı devlet kurdular|Sürgün edildiler|Azınlıklar Türk vatandaşı sayıldı.
-13|15|Azınlık|Lozan’a göre hangi Rumlar Yunanistan’a gönderilecekti?|İstanbul dışında yaşayan bütün Rumlar|İstanbul’daki Rumlar|Sadece Ege’deki Rumlar|Hiçbiri|İstanbul dışındaki Rumlar mübadeleye tabi tutuldu.
+13|15|Azınlık|Lozan’a göre hangi Rumlar Yunanistan’a gönderilecekti?|İstanbul dışında yaşayan bütün Rumlar|İstanbul’da yerleşik Rumlar|Sadece Doğu Trakya’daki Rumlar|İstanbul ve Batı Trakya’daki Rumlar|İstanbul dışındaki Rumlar mübadeleye tabi tutuldu.|Mübadeleden bağımsız olarak yalnız Ege’de yaşayan Rumlar
 13|15|Azınlık|Yunanistan’daki hangi Türkler mübadele dışında tutuldu?|Batı Trakya Türkleri|Girit Türkleri|Atina Türkleri|Selanik Türkleri|Batı Trakya’daki Türkler hariç tutuldu.
 13|15|Borç|Düyun-u Umumiye İdaresi hangi yıl kuruldu?|1881|1923|1854|1908|1881’de kuruldu.
 13|15|Borç|Türkiye kendi payına düşen borcu ne kadardı?|15 milyon altın lira|143 milyon altın lira|2 milyar frank|1 milyon sterlin|15 milyon altın lira borç Türkiye’ye düştü.

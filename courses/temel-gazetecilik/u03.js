@@ -151,7 +151,7 @@ export const rows = `
 3|4|FIJ|FIJ’nin açılımı nedir?|Uluslararası Gazetecilik Federasyonu|Fransız İletişim Birliği|Uluslararası Film Jürisi|Fransız Gazete Birliği|FIJ, Uluslararası Gazetecilik Federasyonu’dur.
 3|4|Gazeteci|Gazeteci okurun güvenini nasıl kazanır?|Doğru ve dürüst haber vererek|Çok reklam vererek|Sansasyon yaparak|Yorum yapmayarak|Gazeteci doğru ve dürüst haber vermek zorundadır.
 3|4|Kitle|Kitle haberleşme araçları bilgiyi nasıl bir hâle getirmiştir?|Taşınabilir ve saklanabilir|Gizli|Pahalı|Yavaş|Kitle araçları bilgiyi taşınabilir ve saklanabilir hâle getirdi.
-3|4|Kitle|Kitle haberleşme araçlarının çalışabilmek için neye ihtiyacı vardır?|Örgütlenmeye|Hiçbir şeye|Sadece kâğıda|Sadece tek kişiye|Kitle araçları örgütlenmeye ihtiyaç duyar.
+3|4|Kitle|Kitle haberleşme araçlarının çalışabilmek için neye ihtiyacı vardır?|Örgütlenmeye|Yalnız bireysel üretime|Tek yönlü teknik iletime|İzleyici araştırmasına gerek kalmadan bir vericiye|Kitle araçları örgütlenmeye ihtiyaç duyar.|Yalnız kapalı bir kişisel dağıtım ağına
 3|4|Rol|Gazetelerin büyük bir güç olması neyle gerçekleşti?|Okuma yazma oranının artmasıyla|Radyonun icadıyla|Savaşlarla|Göçlerle|Okuma yazma oranı arttıkça gazeteler güçlendi.
 3|4|Rol|Radyo hangi dönemden sonra yaygınlaştı?|I. Dünya Savaşı’ndan sonra|II. Dünya Savaşı’ndan sonra|18. yüzyılda|15. yüzyılda|Radyo I. Dünya Savaşı’ndan sonra yaygınlaştı.
 3|4|Rol|Televizyon hangi dönemden sonra yaygınlaştı?|II. Dünya Savaşı’ndan sonra|I. Dünya Savaşı’ndan sonra|19. yüzyıl ortasında|17. yüzyılda|Televizyon II. Dünya Savaşı’ndan sonra yaygınlaştı.
@@ -163,6 +163,6 @@ export const rows = `
 3|5|Yazılı basın|Yazılı basın radyo ve televizyona göre nasıldır?|Daha ayrıntılı ama daha yavaş|Daha hızlı ama yüzeysel|Daha uçucu|Daha kısa|Yazılı basın daha ayrıntılı ama daha az hızlıdır.
 3|5|Sözlü basın|Radyo hangi duyuya hitap eder?|Yalnız kulağa|Yalnız göze|Hem göze hem kulağa|Dokunmaya|Radyo yalnız kulağa hitap eder.
 3|5|Sözlü basın|Kitle araçları içinde haberi en hızlı ulaştıran araç hangisidir?|Radyo|Gazete|Dergi|Kitap|Radyo en hızlı haber ulaştıran araçtır.
-3|5|Sözlü basın|Televizyon hangi duyulara hitap eder?|Hem göze hem kulağa|Yalnız göze|Yalnız kulağa|Hiçbirine|Televizyon hem göze hem kulağa hitap eder.
+3|5|Sözlü basın|Televizyon hangi duyulara hitap eder?|Hem göze hem kulağa|Göze ve dokunma duyusuna|Kulağa ve dokunma duyusuna|Yalnızca görmeye, sese dayanmadan|Televizyon hem göze hem kulağa hitap eder.|Yalnızca işitmeye, görüntüye dayanmadan
 3|5|Sözlü basın|Radyo ve televizyonun yayın süresi neyle sınırlıdır?|Günün 24 saatiyle|Sayfa sayısıyla|Kâğıt miktarıyla|Okur sayısıyla|Radyo ve televizyon 24 saat sınırı içinde kalır.
 `;
